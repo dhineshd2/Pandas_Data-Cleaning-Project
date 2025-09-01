@@ -1,0 +1,2001 @@
+Country,Gadget,Price,Quantity,Total_Sale,Customer_Name,Sale_Date,Customer_Age,Payment_Method,Review_Rating
+France,Smartphone,573.66,7,4015.62,Tiffany Perez,5/9/2024,43,Paypal,2
+Usa,Headphones,1341.17,8,10729.36,Andrew Miller,3/24/2025,43,Paypal,2
+France,Tablet,836.55,8,6692.4,Joshua Ford,7/25/2025,43,Wire Transfer,3
+Brazil,Laptop,1647.92,7,11535.44,Christopher King,12/18/2024,42,Cash,3
+Brazil,Tablet,1510.03,5,7550.15,Larry Cruz,1/26/2025,43,Credit Card,3
+Australia,Smartphone,1886.27,4,7545.08,Tammy Joyce,9/26/2023,43,Debit Card,1
+Canada,Smartwatch,539.65,1,539.65,Jacob Estrada,2/16/2024,50,Debit Card,3
+India,Tablet,133.49,1,133.49,Thomas Cole,9/19/2023,43,Credit Card,5
+Brazil,Smartphone,259.99,8,2079.92,Gary Martin,3/15/2024,62,Wire Transfer,4
+Uk,Camera,390.4,1,390.4,Daniel Butler,2/11/2025,43,Paypal,2
+China,Smartphone,825.04,10,8250.4,Amber Miller,11/4/2023,21,Cash,2
+Canada,Headphones,65.71,5,328.55,Jonathan Wilson,12/28/2023,43,Credit Card,2
+Uk,Laptop,94.92,5,474.6,Natalie Harvey,12/11/2023,39,Paypal,2
+Uk,Headphones,738.26,1,738.26,Jennifer Hamilton,2/28/2025,43,Debit Card,4
+Australia,Smartphone,476.15,1,476.15,Mr. Edward Chang,3/7/2025,43,Wire Transfer,3
+France,Smartwatch,1497.75,3,4493.25,James Baker,8/27/2024,43,Paypal,4
+Uk,Headphones,1774.39,10,17743.9,Tracy Fowler,5/9/2025,43,Cash,2
+Uk,Laptop,785.46,8,6283.68,Jack Cisneros,11/13/2024,43,Wire Transfer,2
+Australia,Smartphone,1370.33,2,2740.66,Stephen Diaz,8/23/2023,43,Cash,2
+Germany,Camera,1572.11,5,7860.55,Benjamin Warner,9/22/2024,43,Paypal,1
+Uk,Laptop,492.13,9,4429.17,Margaret Rodriguez,5/30/2024,39,Credit Card,3
+Japan,Headphones,1954.14,1,1954.14,Stephanie Stewart,2/14/2024,43,Debit Card,2
+India,Camera,201.99,2,403.98,Heather Johnson,3/1/2024,43,Debit Card,3
+Canada,Headphones,558.33,9,5024.97,Lisa Galvan,8/10/2023,43,Debit Card,1
+Australia,Tablet,1623.2,5,8116,Michael Hart,2/22/2024,43,Credit Card,1
+Australia,Smartwatch,550.97,3,1652.91,William Eaton,2/8/2025,44,Wire Transfer,1
+Germany,Headphones,905.13,8,7241.04,Tiffany Bauer,8/1/2024,43,Paypal,2
+Brazil,Headphones,849.16,9,7642.44,David Edwards,10/25/2024,43,Debit Card,1
+Canada,Headphones,65.25,3,195.75,Emily Jackson,1/23/2025,50,Paypal,1
+India,Smartphone,1313.67,7,9195.69,Julie Bass,9/3/2024,43,Credit Card,4
+Usa,Laptop,1855.84,7,12990.88,Taylor Allen,12/25/2023,43,Cash,2
+France,Smartphone,1933.13,2,3866.26,Matthew Gutierrez,3/9/2024,43,Cash,3
+Germany,Camera,1140.19,7,7981.33,Steven Cross,2/2/2024,43,Paypal,1
+Uk,Tablet,1336.62,1,1336.62,Dwayne Steele,5/20/2025,43,Debit Card,3
+Brazil,Laptop,938.45,10,9384.5,Deborah Hill,12/26/2024,58,Cash,5
+Uk,Headphones,1880.83,6,11284.98,Amber Olsen,10/18/2024,43,Wire Transfer,4
+India,Tablet,1486.75,8,11894,James Williams,1/8/2025,44,Wire Transfer,5
+Brazil,Camera,393.02,5,1965.1,Mike Allen,5/9/2024,43,Wire Transfer,1
+Uk,Camera,90.74,6,544.44,Michelle Espinoza,11/21/2023,43,Wire Transfer,4
+Canada,Camera,468.94,2,937.88,Susan Gray Dvm,10/4/2024,49,Debit Card,2
+Canada,Smartwatch,1942.73,6,11656.38,Stephanie Pacheco,2/27/2025,43,Credit Card,3
+Usa,Tablet,717.08,4,2868.32,April Morgan,5/2/2025,18,Paypal,3
+Brazil,Camera,979.89,8,7839.12,Amanda Crawford,6/3/2025,43,Cash,5
+Germany,Tablet,1933.41,1,1933.41,Amanda Jones,9/21/2024,68,Credit Card,2
+Canada,Camera,79.56,4,318.24,Alicia Moore,3/13/2025,43,Paypal,2
+India,Laptop,1166.24,8,9329.92,David Nielsen,3/9/2025,43,Debit Card,4
+Uk,Smartwatch,452.59,2,905.18,Kimberly Gill,4/22/2025,49,Cash,3
+Australia,Smartwatch,1732.51,10,17325.1,Tiffany Williams,3/5/2024,43,Cash,4
+Germany,Smartwatch,929.32,9,8363.88,Bobby Castillo,1/31/2024,25,Paypal,3
+Uk,Smartwatch,1314.48,10,13144.8,Daniel Bridges,8/31/2024,43,Debit Card,4
+Canada,Camera,272.07,10,2720.7,Gina Flores,2/1/2025,43,Cash,2
+France,Tablet,1036.61,10,10366.1,Justin Oneal,7/29/2025,43,Debit Card,5
+France,Smartphone,1394.85,9,12553.65,Shelly Sanchez,4/13/2024,31,Credit Card,4
+Canada,Smartwatch,491.08,7,3437.56,Monica Diaz,8/5/2023,58,Paypal,2
+France,Smartwatch,1358.12,3,4074.36,Robin Washington,7/23/2024,43,Wire Transfer,3
+Brazil,Headphones,1897.34,6,11384.04,Rebecca Bright,1/9/2025,23,Wire Transfer,2
+Australia,Headphones,1360.65,7,9524.55,Kevin Williams,5/17/2024,34,Paypal,1
+Australia,Smartphone,1515.94,5,7579.7,Tiffany Joseph,10/1/2023,22,Wire Transfer,4
+Canada,Laptop,1227.37,2,2454.74,Susan Sharp,7/27/2024,58,Credit Card,4
+France,Smartphone,428.29,8,3426.32,Tonya Hartman,11/25/2024,22,Wire Transfer,5
+Japan,Camera,491.73,10,4917.3,Aaron Kemp,5/30/2025,43,Paypal,5
+Uk,Smartwatch,719.45,9,6475.05,William Collins,5/20/2025,43,Cash,3
+Brazil,Smartphone,1036.19,1,1036.19,Bradley Mack,12/21/2023,64,Cash,3
+Usa,Camera,1450.37,4,5801.48,Mark Brown,1/4/2024,20,Paypal,3
+Japan,Headphones,1956.15,3,5868.45,Kristina Davis,12/4/2023,43,Wire Transfer,1
+Brazil,Headphones,136.68,2,273.36,Raymond Thompson,9/5/2023,43,Wire Transfer,2
+France,Camera,1296.49,7,9075.43,Jacob Gonzalez,11/30/2023,43,Credit Card,3
+China,Smartwatch,1046.56,1,1046.56,Joseph Garcia,2/5/2025,42,Wire Transfer,3
+Japan,Smartphone,1467.61,7,10273.27,Tyler Brown,12/20/2024,43,Debit Card,5
+Australia,Headphones,1132.04,5,5660.2,Taylor Jenkins,10/8/2023,35,Wire Transfer,1
+Australia,Headphones,429.32,7,3005.24,Courtney Brady,11/24/2023,43,Wire Transfer,2
+India,Camera,424.52,10,4245.2,Leslie Macias,3/3/2024,60,Wire Transfer,1
+Japan,Smartphone,627.78,2,1255.56,Christopher Williams,11/28/2024,43,Debit Card,3
+Germany,Smartphone,1906.7,2,3813.4,Eddie Thompson,10/13/2024,43,Credit Card,3
+Uk,Smartwatch,1829.15,1,1829.15,Eddie Bush,9/7/2024,43,Debit Card,3
+Australia,Smartphone,103.3,7,723.1,Kelly Costa,4/15/2024,43,Cash,1
+Japan,Smartwatch,994.39,3,2983.17,Matthew Johnson,7/11/2024,43,Paypal,4
+France,Laptop,1441.31,2,2882.62,Richard Johnson,7/15/2024,43,Debit Card,2
+Usa,Tablet,1926.85,8,15414.8,David Bishop,6/26/2024,43,Paypal,5
+Brazil,Tablet,250.92,4,1003.68,Joseph Dougherty,8/9/2023,50,Cash,1
+Canada,Camera,552.61,5,2763.05,John Meyer,8/16/2023,43,Paypal,5
+Australia,Laptop,1422.43,5,7112.15,Ms. Laura Howard,11/10/2024,37,Wire Transfer,5
+Australia,Tablet,1667.93,7,11675.51,Shelley Bishop,10/17/2023,46,Debit Card,5
+Canada,Smartwatch,1862.21,1,1862.21,Sabrina Mathis,9/23/2024,46,Wire Transfer,2
+Australia,Headphones,1453.65,10,14536.5,Robert Ingram,9/27/2024,43,Paypal,2
+Australia,Tablet,1981.6,9,17834.4,Michelle Owens,6/12/2025,43,Cash,2
+France,Smartwatch,1229.2,3,3687.6,Angela Rhodes,9/19/2023,43,Credit Card,1
+Germany,Smartphone,1057.9,9,9521.1,Antonio Elliott,1/24/2024,58,Paypal,1
+Japan,Smartphone,685.07,7,4795.49,Keith Woodard,4/18/2025,33,Debit Card,4
+Usa,Headphones,471.7,9,4245.3,Alicia Edwards,2/27/2024,43,Debit Card,1
+Australia,Laptop,1624.65,10,16246.5,Jennifer Smith,2/16/2025,25,Cash,4
+China,Headphones,179.67,7,1257.69,Adam Richard,12/23/2023,28,Wire Transfer,2
+France,Headphones,355.71,9,3201.39,Melinda Blackwell,1/7/2025,43,Debit Card,4
+India,Smartwatch,274.34,2,548.68,Patricia Chapman,9/30/2024,47,Credit Card,2
+India,Tablet,1022.43,5,5112.15,Aaron Valdez,8/24/2023,43,Paypal,2
+India,Smartphone,1073.53,7,7514.71,Paul Powell,1/29/2025,43,Cash,5
+India,Headphones,1763.55,3,5290.65,Malik Delacruz,5/21/2025,28,Debit Card,5
+Brazil,Laptop,835.14,5,4175.7,Tiffany Lloyd,12/15/2023,43,Credit Card,2
+France,Smartphone,1285.97,3,3857.91,Ricky Payne Jr.,11/28/2023,61,Debit Card,4
+Japan,Tablet,95.91,1,95.91,Ronald Gibbs,6/20/2024,43,Debit Card,5
+Brazil,Laptop,1440.2,9,12961.8,Amy Hernandez,11/25/2024,29,Wire Transfer,4
+Uk,Laptop,1477.77,4,5911.08,Robert Robinson,6/18/2025,55,Wire Transfer,4
+Germany,Headphones,1700.69,1,1700.69,Angela Matthews,1/25/2025,43,Wire Transfer,2
+Australia,Laptop,118.22,3,354.66,Jason Schwartz,2/14/2024,65,Cash,5
+Brazil,Smartphone,260.2,5,1301,Meredith Garcia,5/27/2025,43,Wire Transfer,4
+Germany,Smartphone,326.99,6,1961.94,Steven Campbell,2/15/2025,43,Cash,1
+Uk,Headphones,1718.91,1,1718.91,Adam Marshall,9/10/2024,40,Paypal,2
+China,Laptop,1865.73,4,7462.92,Travis Gordon,6/25/2024,38,Paypal,5
+Australia,Camera,716.14,1,716.14,Christian Lee,3/2/2024,43,Wire Transfer,2
+Usa,Camera,1919.31,1,1919.31,Kelly Stevens,8/5/2023,43,Credit Card,3
+Usa,Headphones,1772.39,1,1772.39,Allen Soto,6/26/2024,43,Debit Card,4
+Canada,Camera,839.91,9,7559.19,Autumn Morris,9/12/2023,60,Wire Transfer,3
+China,Smartphone,692.3,4,2769.2,Samantha Juarez,1/24/2025,43,Cash,1
+Japan,Laptop,1287.55,2,2575.1,Jenny Foster,12/31/2023,21,Paypal,1
+China,Smartwatch,1187.93,7,8315.51,George Griffin,3/29/2025,43,Debit Card,2
+France,Headphones,1300.1,1,1300.1,Michelle Caldwell,10/4/2024,43,Debit Card,2
+Brazil,Headphones,1573.03,5,7865.15,Joseph Erickson,11/6/2024,67,Wire Transfer,5
+Canada,Tablet,1666.77,3,5000.31,Kathy Shelton,7/15/2024,47,Credit Card,5
+Brazil,Camera,767.69,7,5373.83,Martha Mueller,11/2/2023,43,Wire Transfer,2
+Australia,Smartphone,544.26,5,2721.3,Donna Short,6/21/2024,43,Wire Transfer,3
+Japan,Smartwatch,1082.28,1,1082.28,Sharon Hall,7/2/2024,28,Paypal,5
+Uk,Laptop,1523.57,9,13712.13,Briana Hughes,7/19/2024,43,Paypal,1
+Usa,Smartphone,1083.55,8,8668.4,Danielle Trujillo,3/7/2025,43,Wire Transfer,3
+Japan,Smartphone,1623.09,10,16230.9,Frank Thompson,3/23/2025,25,Debit Card,1
+Australia,Smartphone,1527.07,7,10689.49,Kevin Taylor,2/9/2024,43,Debit Card,1
+Uk,Headphones,1540.27,1,1540.27,Ronnie Parker,11/11/2023,43,Credit Card,2
+Japan,Headphones,948.2,3,2844.6,Zachary Cooper,12/28/2023,43,Wire Transfer,4
+China,Laptop,1373.87,10,13738.7,Joanna Wolfe,4/11/2025,27,Cash,2
+Uk,Camera,759.79,10,7597.9,Leon Lara,12/29/2024,43,Debit Card,3
+China,Smartphone,1463.11,2,2926.22,Jeffery Matthews,7/17/2025,18,Paypal,3
+Canada,Camera,493.83,2,987.66,Anthony Deleon,6/13/2024,43,Wire Transfer,4
+China,Tablet,764.74,6,4588.44,Deanna Green,6/3/2025,43,Wire Transfer,3
+Germany,Smartwatch,1487.7,3,4463.1,Amber Osborne,2/23/2025,56,Wire Transfer,5
+Canada,Headphones,604.58,3,1813.74,Susan Butler,2/23/2025,43,Cash,2
+Australia,Smartphone,1362.73,2,2725.46,Juan Harrison,11/5/2023,20,Paypal,1
+Usa,Tablet,1741.69,2,3483.38,Brianna Joseph,12/6/2024,43,Cash,5
+India,Camera,1897.48,10,18974.8,Tiffany Black,8/15/2024,43,Credit Card,4
+Australia,Headphones,624.38,10,6243.8,Russell Wilson,12/16/2023,52,Credit Card,2
+Canada,Laptop,1564.37,2,3128.74,Brandon Anderson,1/24/2025,32,Cash,5
+Usa,Camera,581.21,9,5230.89,Ruth Cummings Dvm,7/18/2024,67,Debit Card,4
+Canada,Tablet,1922.98,1,1922.98,Danny Black,2/3/2025,68,Cash,4
+Japan,Laptop,1558.81,3,4676.43,Michelle Krueger,6/11/2025,43,Wire Transfer,4
+Usa,Laptop,1946.19,3,5838.57,Brian Pena,6/30/2025,43,Paypal,3
+Japan,Laptop,1629.86,3,4889.58,Omar Coleman,1/4/2024,43,Cash,3
+India,Smartwatch,963.96,8,7711.68,Sarah Bentley,5/25/2025,43,Debit Card,2
+Canada,Laptop,1648.48,8,13187.84,Mark Hernandez,8/15/2023,49,Paypal,2
+Brazil,Smartphone,1042.63,3,3127.89,Denise Mcdonald,1/16/2024,41,Wire Transfer,1
+India,Smartwatch,356.77,3,1070.31,Joyce Blackwell,11/29/2023,43,Credit Card,2
+Canada,Headphones,1682.56,4,6730.24,Samantha Wood,1/5/2024,43,Wire Transfer,2
+Australia,Laptop,1845.06,3,5535.18,Alison Hoffman,12/19/2023,56,Credit Card,1
+France,Headphones,867.55,8,6940.4,Frank Miller,7/13/2025,55,Debit Card,5
+Brazil,Camera,436.61,7,3056.27,Jodi Hughes,6/17/2025,43,Credit Card,5
+France,Laptop,1735.77,6,10414.62,Robert Whitaker,1/10/2024,43,Debit Card,3
+Japan,Smartwatch,434.64,3,1303.92,Andrew Bowen,4/28/2024,43,Wire Transfer,4
+Uk,Headphones,947.97,8,7583.76,Joshua Maddox,2/12/2024,40,Paypal,4
+Usa,Laptop,784.78,6,4708.68,Jason Phillips,11/26/2023,43,Credit Card,2
+India,Camera,1586.51,7,11105.57,Michael Clements,10/10/2024,43,Cash,4
+Japan,Headphones,1246.33,7,8724.31,Crystal Peterson,3/14/2024,43,Wire Transfer,4
+Japan,Smartphone,1274.88,7,8924.16,Bradley Walker,7/27/2025,43,Credit Card,5
+Germany,Smartwatch,766.42,3,2299.26,Dawn Gardner,8/22/2023,21,Debit Card,4
+Germany,Headphones,1554.92,7,10884.44,Ana Smith,1/25/2024,43,Credit Card,5
+Germany,Tablet,219.79,1,219.79,Kristina Tate,1/1/2024,43,Credit Card,2
+Canada,Smartwatch,915.35,7,6407.45,Eric Jackson,9/1/2023,55,Wire Transfer,2
+France,Tablet,783.16,6,4698.96,Nathan Leonard,5/26/2024,43,Credit Card,2
+China,Laptop,1668.03,9,15012.27,Ashley Allison,2/23/2024,43,Cash,4
+Usa,Camera,1647.03,2,3294.06,Jeremy Baldwin,11/22/2023,43,Cash,4
+Uk,Tablet,1988.6,9,17897.4,Madeline Higgins,9/8/2023,38,Cash,1
+Uk,Camera,302.51,9,2722.59,William Alvarez,10/11/2023,66,Cash,5
+Usa,Camera,1177.24,9,10595.16,Tony Taylor,10/22/2023,43,Credit Card,4
+Japan,Smartwatch,1897.11,10,18971.1,Lisa Roth,11/16/2024,43,Credit Card,4
+Japan,Smartphone,1971.64,7,13801.48,Tiffany Rivera,1/27/2024,46,Cash,2
+China,Headphones,1927.59,1,1927.59,Randy Sanchez,1/24/2024,45,Cash,2
+Usa,Headphones,1630.09,9,14670.81,Cory Michael,7/27/2024,43,Credit Card,5
+Brazil,Tablet,435.14,1,435.14,Kayla Baker,1/28/2024,43,Cash,5
+Canada,Camera,147.79,8,1182.32,Justin Cruz,5/28/2024,37,Paypal,4
+Usa,Headphones,1106.52,1,1106.52,Rita Randolph,1/29/2024,58,Wire Transfer,3
+China,Smartphone,1669.99,10,16699.9,Nicole Black,1/28/2024,43,Cash,2
+Usa,Camera,1257.26,4,5029.04,Matthew Chavez,7/5/2025,43,Debit Card,2
+Japan,Camera,486.45,10,4864.5,Margaret Wilson,11/22/2023,44,Wire Transfer,1
+Japan,Tablet,1317.84,9,11860.56,Ruth Boyle,10/4/2023,32,Wire Transfer,2
+Germany,Tablet,1731.09,3,5193.27,David Pierce,8/1/2023,43,Wire Transfer,5
+Canada,Tablet,681.52,6,4089.12,Tony Horton,5/25/2024,43,Credit Card,4
+Australia,Laptop,141.24,7,988.68,Taylor Martin,10/8/2023,65,Cash,5
+Brazil,Tablet,980.46,1,980.46,Emily Fitzpatrick,10/12/2024,43,Debit Card,3
+Germany,Headphones,145.94,2,291.88,Julie Villanueva,4/11/2025,69,Credit Card,2
+Australia,Camera,1974.49,7,13821.43,Amanda Reed,1/6/2025,44,Paypal,2
+Canada,Tablet,1399.99,7,9799.93,Curtis Hansen,12/5/2023,43,Paypal,2
+Japan,Laptop,991.72,3,2975.16,Ann Bell,2/28/2024,22,Paypal,3
+Brazil,Smartphone,163.66,8,1309.28,Erin Taylor,12/20/2024,48,Cash,3
+India,Tablet,159.44,5,797.2,Christine Frye,4/6/2024,33,Cash,2
+India,Camera,1934.03,1,1934.03,David Johnson,7/17/2024,51,Wire Transfer,2
+Usa,Laptop,1456.73,8,11653.84,Edward Flores,3/31/2025,43,Wire Transfer,3
+France,Headphones,550.71,3,1652.13,Kyle Guerrero,11/15/2024,43,Debit Card,2
+China,Smartwatch,1213.27,8,9706.16,Robert Lara,7/27/2024,43,Paypal,2
+Canada,Camera,595.25,10,5952.5,Kathryn Stevenson,4/1/2025,43,Cash,4
+Canada,Smartphone,1066.53,7,7465.71,Rebecca Fox,7/31/2024,50,Paypal,2
+Uk,Smartwatch,1810.76,8,14486.08,Denise Maddox,6/16/2024,63,Credit Card,2
+Germany,Smartwatch,966.62,9,8699.58,Katherine Guerrero,1/13/2024,53,Paypal,2
+China,Tablet,1760.64,9,15845.76,Kathleen Shaw,12/2/2024,43,Credit Card,2
+China,Tablet,1052.42,7,7366.94,Paula Acosta,1/28/2024,43,Wire Transfer,3
+France,Headphones,1589.96,1,1589.96,Dean Weaver,2/29/2024,51,Wire Transfer,5
+China,Camera,394.29,7,2760.03,David Moore,12/13/2024,53,Wire Transfer,2
+China,Headphones,1878.69,5,9393.45,Luis Norman,2/3/2025,58,Credit Card,5
+Japan,Headphones,1060.48,7,7423.36,Elizabeth Brown,10/9/2024,48,Paypal,2
+Australia,Headphones,817.16,9,7354.44,Katherine Brown,3/25/2024,27,Credit Card,5
+Germany,Headphones,565.76,2,1131.52,Isaac Walker,10/1/2024,43,Cash,4
+Canada,Smartwatch,421.84,9,3796.56,Melissa Olsen,1/5/2024,44,Wire Transfer,1
+Usa,Camera,151.8,3,455.4,Benjamin Hunt,5/25/2025,43,Credit Card,1
+Japan,Tablet,1783.44,5,8917.2,Stephanie Roberson,6/20/2024,43,Credit Card,4
+Japan,Laptop,1366.43,3,4099.29,Kevin Fisher,12/22/2023,43,Cash,5
+Germany,Laptop,1424.05,5,7120.25,Beth Bird,5/5/2024,43,Credit Card,3
+Japan,Camera,499.48,1,499.48,Jordan Riley,6/30/2025,33,Paypal,1
+Canada,Camera,1913.15,3,5739.45,Robert Peters,5/13/2025,61,Paypal,1
+Germany,Tablet,1576.17,3,4728.51,Patricia Kelley,6/18/2024,43,Wire Transfer,4
+China,Camera,1859.07,5,9295.35,Brandon Foster,10/5/2024,43,Debit Card,5
+Usa,Smartwatch,342.86,3,1028.58,Leslie Mullen,2/6/2025,43,Debit Card,3
+France,Tablet,175.36,7,1227.52,Jason Washington,12/12/2023,43,Debit Card,3
+Brazil,Smartphone,462.64,2,925.28,Daniel Hill,4/23/2024,43,Cash,5
+Australia,Smartwatch,362.72,5,1813.6,Susan Adams,1/7/2024,35,Paypal,2
+France,Laptop,1714.67,4,6858.68,Robert Lang,8/7/2023,30,Cash,5
+Japan,Laptop,546.84,10,5468.4,James Simpson,8/31/2023,61,Paypal,2
+Japan,Smartwatch,296.76,5,1483.8,Jennifer Fitzpatrick,1/4/2024,33,Credit Card,2
+Uk,Tablet,1418.17,2,2836.34,Timothy Walters,2/25/2024,43,Cash,5
+Usa,Smartphone,1927.81,1,1927.81,Joseph Gregory,3/1/2024,43,Wire Transfer,2
+Uk,Headphones,135.29,5,676.45,Shelly Barnes,11/8/2023,48,Debit Card,1
+Australia,Smartwatch,198.43,10,1984.3,Stacey Shields,12/3/2023,43,Debit Card,4
+Brazil,Laptop,1441.07,8,11528.56,Kenneth Rosario,7/24/2025,43,Credit Card,3
+France,Headphones,362.26,1,362.26,Jeanette Wu,10/29/2024,43,Wire Transfer,2
+Brazil,Camera,309.9,5,1549.5,Miguel Fisher,4/24/2025,43,Wire Transfer,3
+Usa,Smartwatch,50.72,8,405.76,Austin Page,3/30/2024,43,Cash,2
+Japan,Tablet,1892.51,8,15140.08,Laura Wilson,2/23/2025,43,Wire Transfer,5
+Usa,Smartphone,178.51,2,357.02,Alexandria Orozco Dds,7/20/2024,69,Wire Transfer,2
+China,Smartphone,62.14,10,621.4,Amy Duran,9/21/2024,43,Credit Card,3
+Usa,Laptop,826.26,10,8262.6,Alex Cain,10/29/2023,43,Credit Card,1
+France,Laptop,1792.17,9,16129.53,David Scott,6/4/2025,41,Cash,2
+Japan,Tablet,1118.05,1,1118.05,Lindsey Conner,10/8/2023,43,Paypal,5
+China,Laptop,246.87,10,2468.7,Kyle Vasquez,10/26/2024,43,Debit Card,4
+Brazil,Smartwatch,1857.61,7,13003.27,Julie Duncan,10/9/2023,54,Credit Card,2
+Usa,Headphones,609.19,6,3655.14,Julian Stanley,5/30/2024,49,Cash,5
+Germany,Laptop,1636.57,3,4909.71,David Matthews,5/16/2024,29,Wire Transfer,2
+France,Laptop,1886.06,10,18860.6,Susan Maddox,3/26/2025,43,Cash,3
+China,Headphones,1742.15,2,3484.3,Tina Graham,6/14/2025,30,Cash,3
+India,Smartwatch,279.68,6,1678.08,Darren Serrano,9/1/2023,43,Paypal,1
+Japan,Headphones,1923.73,5,9618.65,Melissa Hays,1/29/2024,31,Debit Card,1
+India,Smartwatch,1376.28,4,5505.12,Timothy Gonzalez,8/10/2024,40,Cash,1
+Uk,Smartphone,1723.06,8,13784.48,Joanna Mccarthy,9/12/2024,23,Debit Card,4
+Brazil,Camera,142.48,5,712.4,Katherine Miller,10/7/2023,43,Debit Card,4
+Japan,Headphones,1977.71,2,3955.42,Albert Buckley,4/4/2025,43,Paypal,5
+Uk,Laptop,1463.07,7,10241.49,Misty Patterson,5/7/2025,43,Paypal,5
+Usa,Camera,1813.06,4,7252.24,Julian Green,1/27/2025,43,Paypal,1
+Germany,Headphones,1916.59,7,13416.13,Melissa Gonzalez,8/9/2024,43,Cash,4
+France,Smartphone,1741.61,7,12191.27,Matthew Garcia,11/19/2024,43,Credit Card,5
+Canada,Laptop,228.17,8,1825.36,Daniel Smith,7/23/2024,70,Debit Card,2
+France,Smartphone,1359.51,3,4078.53,James Smith,4/13/2024,43,Cash,2
+Australia,Laptop,613.97,5,3069.85,Alyssa Cain,7/6/2025,24,Cash,3
+Canada,Tablet,711.24,2,1422.48,Robert Evans,7/8/2024,43,Debit Card,5
+Japan,Smartwatch,1512.78,5,7563.9,Mark Hunt,12/1/2024,43,Credit Card,2
+Japan,Headphones,1041.35,7,7289.45,Raven Francis,4/13/2024,43,Cash,4
+Usa,Laptop,1909.22,6,11455.32,Linda Collins,12/16/2023,43,Debit Card,3
+China,Smartwatch,1048.5,1,1048.5,Kelsey Evans,10/20/2023,43,Credit Card,4
+Usa,Laptop,1214.39,7,8500.73,Jean Edwards,10/20/2023,26,Paypal,1
+Brazil,Smartphone,1055.61,3,3166.83,Shawn Robinson,11/14/2024,35,Paypal,2
+Usa,Smartphone,1980.31,8,15842.48,Kelly Melton,10/24/2023,43,Debit Card,5
+France,Headphones,162.55,9,1462.95,Jeffrey Sherman,5/29/2025,43,Wire Transfer,2
+China,Tablet,1533.86,2,3067.72,Michelle Walter,4/25/2024,36,Cash,2
+Germany,Headphones,399.07,8,3192.56,Jacob Frey,4/18/2024,43,Cash,4
+Germany,Laptop,875.8,7,6130.6,Robert Brown,7/18/2024,52,Credit Card,5
+Usa,Camera,1005.31,5,5026.55,Jeffery Robertson,4/11/2025,43,Cash,4
+Japan,Headphones,1857.7,5,9288.5,Colleen Meadows,9/8/2023,43,Paypal,3
+China,Camera,1455.8,1,1455.8,Duane Hancock,11/28/2023,24,Debit Card,2
+Australia,Camera,1117.17,5,5585.85,Jay Garcia,4/6/2025,55,Wire Transfer,3
+France,Tablet,151.22,7,1058.54,Lauren Morales,9/26/2024,43,Debit Card,5
+China,Smartphone,87.15,4,348.6,Devon Rodriguez,3/23/2024,43,Paypal,5
+Canada,Headphones,1589.94,2,3179.88,Matthew Black,2/19/2024,43,Paypal,5
+Brazil,Camera,1008.8,8,8070.4,Adrian Becker,12/31/2024,43,Credit Card,1
+Brazil,Laptop,1989,4,7956,Sabrina Moore,4/15/2024,43,Debit Card,1
+Germany,Smartphone,263.32,7,1843.24,Patricia Houston,2/3/2024,43,Cash,2
+China,Tablet,902.25,4,3609,Colton Morrow,5/7/2024,43,Cash,3
+Usa,Headphones,1220.26,3,3660.78,Stephanie Booker,11/11/2023,28,Credit Card,5
+Uk,Headphones,1802.07,9,16218.63,Brent Thompson,2/22/2025,70,Credit Card,2
+Japan,Headphones,760.34,4,3041.36,Rebecca Silva,8/17/2023,39,Cash,2
+Canada,Camera,346.21,3,1038.63,Marcus Gross,11/19/2023,43,Debit Card,2
+Brazil,Headphones,1080.97,2,2161.94,Jesus Medina,4/10/2025,55,Cash,3
+India,Smartphone,737.56,10,7375.6,Terry Smith,10/29/2024,40,Cash,2
+Australia,Camera,594.47,3,1783.41,Victoria Cameron,11/11/2023,43,Debit Card,2
+Germany,Tablet,890.67,6,5344.02,Terri Wilson,3/9/2024,43,Debit Card,1
+Brazil,Laptop,1345.23,8,10761.84,Tara Myers,1/23/2025,22,Paypal,3
+Japan,Smartphone,1475.76,2,2951.52,Gabriel Cook,10/3/2023,62,Debit Card,3
+China,Smartwatch,154.87,9,1393.83,Christine Oliver,8/21/2023,27,Cash,3
+Germany,Camera,1441.55,5,7207.75,Ronald Robinson,9/13/2024,43,Paypal,2
+Canada,Tablet,472.43,3,1417.29,Lisa Elliott,11/2/2024,70,Wire Transfer,5
+Canada,Camera,941.72,4,3766.88,Jennifer Chavez,12/10/2024,44,Debit Card,3
+China,Smartphone,1101.57,5,5507.85,Kelsey Hawkins,11/24/2024,43,Wire Transfer,2
+India,Camera,416.85,3,1250.55,Brian Owens,3/1/2025,26,Wire Transfer,3
+Japan,Camera,1956.67,5,9783.35,Maurice Alexander,4/11/2025,43,Credit Card,3
+India,Headphones,1905.11,2,3810.22,Alan Mcmahon,2/10/2025,57,Debit Card,3
+France,Smartphone,141.82,9,1276.38,Ashley Lynch,6/1/2024,31,Paypal,5
+Usa,Camera,889.44,10,8894.4,Douglas Vargas,3/12/2025,43,Cash,1
+Uk,Camera,1307.97,10,13079.7,Ryan Long,10/15/2023,43,Wire Transfer,1
+Germany,Smartwatch,653.52,8,5228.16,Amy Miller,10/22/2024,42,Paypal,2
+Brazil,Smartwatch,155,8,1240,Christopher Morrison,2/14/2024,43,Paypal,2
+Uk,Camera,502.83,6,3016.98,Angela Hughes,4/27/2024,25,Cash,1
+Usa,Tablet,1382.53,1,1382.53,Michael Fisher,2/18/2024,61,Debit Card,2
+Canada,Smartwatch,1926.51,1,1926.51,Ronald Hawkins,7/5/2025,43,Wire Transfer,5
+Canada,Camera,1088.26,6,6529.56,Glenn Hudson,10/28/2024,43,Debit Card,1
+Brazil,Tablet,1415.92,5,7079.6,Michael Harris,9/2/2024,43,Paypal,2
+Canada,Camera,747.12,6,4482.72,Lori Burton,3/9/2025,43,Credit Card,4
+Brazil,Smartwatch,146.73,6,880.38,Richard Cross,4/16/2025,23,Wire Transfer,1
+Uk,Headphones,1898.23,8,15185.84,Kelly Sherman,8/10/2024,23,Paypal,2
+Germany,Camera,510.16,4,2040.64,Jennifer Simon,8/21/2023,43,Wire Transfer,2
+Usa,Camera,219.66,9,1976.94,Anthony Olsen,2/10/2025,43,Wire Transfer,2
+Japan,Smartphone,1124.37,6,6746.22,Elizabeth Bradshaw,4/16/2025,44,Cash,5
+Brazil,Headphones,241.64,10,2416.4,William Wilson,3/18/2024,43,Credit Card,2
+India,Smartphone,254.72,4,1018.88,Matthew Yang,7/28/2024,43,Wire Transfer,1
+Canada,Smartwatch,175.61,3,526.83,Heather Reynolds,12/15/2023,43,Paypal,2
+Usa,Headphones,349.73,9,3147.57,Victoria Brown,6/29/2025,37,Cash,4
+Usa,Tablet,691.61,5,3458.05,Richard Salinas,1/2/2025,18,Paypal,4
+India,Laptop,1920.2,4,7680.8,Paula Ayers,3/10/2024,43,Debit Card,2
+Usa,Headphones,629.75,2,1259.5,David Johnson,3/28/2024,43,Credit Card,1
+Australia,Smartphone,396.81,1,396.81,Joseph Cunningham,11/11/2023,43,Paypal,4
+Brazil,Smartwatch,1019.17,3,3057.51,Robin Rivera,11/27/2024,43,Wire Transfer,4
+Canada,Laptop,448.64,4,1794.56,Jeremiah Lopez,1/4/2025,43,Wire Transfer,2
+Canada,Laptop,1496.22,7,10473.54,Christopher Allen,2/24/2025,43,Credit Card,5
+Usa,Smartwatch,1194.74,6,7168.44,Thomas Leonard,4/8/2024,21,Paypal,2
+Germany,Tablet,756.93,3,2270.79,Raymond Clark,9/30/2023,43,Paypal,3
+France,Headphones,1533.81,9,13804.29,Angela Wilkins,11/19/2024,43,Wire Transfer,5
+Canada,Laptop,1678.08,6,10068.48,Amber Holland,3/1/2024,30,Wire Transfer,2
+France,Tablet,1100.07,9,9900.63,Julie Hicks,2/27/2024,24,Credit Card,5
+India,Camera,1327.72,4,5310.88,Deborah Mcgee,6/3/2025,21,Debit Card,4
+France,Smartphone,177.43,3,532.29,John Carey,3/19/2024,25,Debit Card,4
+Usa,Smartphone,1147.37,5,5736.85,Joe Jones,3/14/2025,43,Wire Transfer,5
+France,Camera,664.23,6,3985.38,Joann Dunn,10/25/2023,60,Cash,1
+China,Laptop,96.98,3,290.94,Diane Bentley,1/15/2024,56,Debit Card,2
+France,Smartwatch,1629.98,2,3259.96,Juan Johnson,5/7/2025,43,Wire Transfer,2
+Usa,Tablet,1537.4,8,12299.2,Amy Stephens,6/12/2025,43,Credit Card,2
+Canada,Headphones,1991.93,6,11951.58,Melissa Johnson,9/4/2024,61,Credit Card,4
+China,Tablet,1446,3,4338,Frank Fowler,8/3/2024,69,Credit Card,4
+Japan,Laptop,57.35,5,286.75,Mrs. Sandra Moore Md,1/29/2024,69,Debit Card,2
+India,Tablet,1780.89,3,5342.67,Corey Jensen,8/6/2023,42,Paypal,4
+Germany,Smartwatch,371.05,10,3710.5,Tammy Fleming,4/14/2025,43,Cash,5
+Usa,Smartwatch,1287.68,5,6438.4,Brittany Pena,8/7/2024,33,Debit Card,5
+France,Smartphone,656.88,6,3941.28,Michael Brooks,10/18/2024,35,Paypal,2
+Usa,Tablet,554.02,10,5540.2,Linda Cooper,8/9/2023,43,Credit Card,2
+Uk,Laptop,1045.61,10,10456.1,Amy Evans,11/14/2024,43,Debit Card,3
+India,Laptop,401.51,7,2810.57,Joshua Perez,7/4/2024,68,Cash,5
+Germany,Smartwatch,1018.86,3,3056.58,Megan Moore,1/3/2024,59,Debit Card,5
+Germany,Smartphone,181.38,9,1632.42,Kevin Dawson,1/25/2024,70,Paypal,2
+Japan,Headphones,1967.94,9,17711.46,Rachael Sanchez,11/4/2024,43,Debit Card,5
+Japan,Smartwatch,402.18,10,4021.8,Joseph Obrien,11/28/2023,24,Debit Card,1
+Japan,Smartphone,1382.51,10,13825.1,Melissa Olson,9/18/2023,43,Debit Card,3
+Germany,Smartwatch,410.24,10,4102.4,Tina Perez,4/8/2024,43,Cash,4
+Usa,Smartphone,1967.49,9,17707.41,Beth Rojas,12/15/2024,27,Wire Transfer,2
+Australia,Laptop,348.19,8,2785.52,Travis Lopez,10/4/2023,43,Paypal,2
+Germany,Headphones,1711.06,8,13688.48,Sarah Harrington,8/16/2024,21,Credit Card,3
+France,Tablet,1828.5,4,7314,Amy Schmidt,3/20/2024,63,Paypal,2
+China,Smartphone,1303.19,9,11728.71,Dawn Lopez,2/12/2025,41,Wire Transfer,1
+Australia,Camera,1156.29,9,10406.61,Hayden Simon,12/26/2024,41,Cash,2
+Brazil,Smartwatch,953.77,1,953.77,Kelly Chambers,1/19/2025,43,Debit Card,1
+Germany,Camera,82.45,9,742.05,Ross Cole,3/2/2025,43,Credit Card,4
+Usa,Smartwatch,838.98,9,7550.82,Kerri Odonnell,7/20/2024,46,Wire Transfer,1
+Australia,Headphones,1946.86,10,19468.6,Gary Rodriguez Dds,3/21/2025,43,Credit Card,3
+Usa,Smartwatch,1872.37,5,9361.85,Michael Peterson,8/20/2023,43,Debit Card,1
+Australia,Camera,1977.2,7,13840.4,Sherry Alexander,6/21/2024,24,Credit Card,1
+France,Smartphone,167.39,7,1171.73,Travis Gonzalez,2/24/2025,43,Wire Transfer,1
+Australia,Laptop,519.03,6,3114.18,Nicholas Brown,4/5/2024,54,Paypal,2
+Canada,Smartwatch,829.64,9,7466.76,Courtney Golden,3/30/2025,20,Debit Card,5
+India,Smartphone,832.76,4,3331.04,Gwendolyn Morris,9/24/2023,43,Debit Card,1
+Brazil,Tablet,957.78,3,2873.34,Lisa Mcclain,6/13/2025,65,Paypal,2
+Japan,Tablet,1982.49,10,19824.9,Gary Johnson,1/11/2024,43,Debit Card,1
+India,Laptop,1772.73,6,10636.38,Karen Powell,1/14/2024,20,Debit Card,3
+Germany,Tablet,1460.12,5,7300.6,Angel Perez,6/28/2024,43,Paypal,4
+Brazil,Headphones,1946.26,3,5838.78,Dana Allen,5/27/2025,43,Wire Transfer,1
+Uk,Headphones,703.86,3,2111.58,Aaron Garcia,8/29/2023,36,Debit Card,1
+Canada,Smartphone,1289.09,4,5156.36,Mark Miller,3/27/2025,43,Cash,4
+Japan,Smartwatch,733.24,10,7332.4,Frances Cross,4/10/2025,41,Wire Transfer,5
+Canada,Smartphone,759.08,5,3795.4,Loretta Thomas,5/12/2025,40,Debit Card,1
+Australia,Laptop,1127.63,8,9021.04,Ashley Evans,7/11/2024,50,Debit Card,3
+India,Tablet,1152.44,9,10371.96,Dr. Teresa Kennedy,12/20/2023,50,Credit Card,2
+Usa,Headphones,437.27,7,3060.89,Megan Clark,10/31/2023,43,Debit Card,2
+Brazil,Tablet,1793.95,7,12557.65,Carolyn Leblanc,12/26/2024,52,Wire Transfer,2
+Usa,Smartphone,1916.81,7,13417.67,Pamela Thomas Dvm,12/4/2023,43,Cash,5
+Australia,Tablet,1038.63,3,3115.89,Tyler Schultz,9/25/2024,24,Wire Transfer,1
+Canada,Tablet,1636.51,9,14728.59,Ashley Garner,2/27/2025,43,Credit Card,2
+Uk,Tablet,1999.06,5,9995.3,Savannah Brennan,3/8/2025,57,Paypal,1
+Usa,Camera,733.45,6,4400.7,Jennifer Palmer,11/24/2023,61,Wire Transfer,5
+Australia,Smartphone,1021.1,8,8168.8,Jody Price,9/6/2023,28,Wire Transfer,5
+Japan,Headphones,351.7,10,3517,Alexandra Clark,1/13/2025,19,Wire Transfer,3
+Japan,Headphones,892.4,6,5354.4,Danielle Taylor,5/21/2025,68,Debit Card,4
+Brazil,Headphones,1699.22,1,1699.22,Douglas Cline,8/13/2024,39,Paypal,3
+Brazil,Smartwatch,1885.21,9,16966.89,Dr. Joe Munoz,8/16/2024,43,Wire Transfer,3
+Uk,Camera,1222.82,9,11005.38,Bailey Chen,10/14/2023,22,Credit Card,1
+France,Laptop,531.93,5,2659.65,Henry Strong,3/21/2024,67,Paypal,5
+France,Smartwatch,610.71,8,4885.68,Spencer Lee,4/24/2024,24,Debit Card,1
+Canada,Smartwatch,1584.07,10,15840.7,Anthony Reed Phd,4/8/2024,43,Cash,4
+Australia,Laptop,797.13,8,6377.04,William Walton,3/19/2025,23,Cash,3
+Brazil,Camera,182.87,8,1462.96,James Green,4/7/2025,42,Paypal,2
+Germany,Smartphone,72.64,6,435.84,Angela Sanchez,6/27/2025,43,Cash,2
+Uk,Headphones,171.57,2,343.14,Michelle Peters,6/6/2025,24,Cash,2
+India,Laptop,799.1,3,2397.3,Michael Reyes,8/15/2024,64,Credit Card,4
+Australia,Laptop,1402.61,7,9818.27,Justin Reynolds,1/4/2025,43,Wire Transfer,3
+India,Laptop,1534.38,5,7671.9,Sarah Cole,8/12/2024,43,Wire Transfer,2
+China,Smartphone,803.86,7,5627.02,Michael Romero,12/15/2023,26,Credit Card,4
+Usa,Smartphone,913.94,7,6397.58,Patrick Martinez,10/25/2023,69,Debit Card,4
+Canada,Smartwatch,184.54,1,184.54,Melissa Anderson,7/11/2024,54,Cash,2
+Canada,Headphones,1908.97,1,1908.97,Sandra Lewis,2/17/2025,43,Paypal,1
+Canada,Headphones,1233.63,4,4934.52,Gregory Carey,5/16/2024,59,Credit Card,2
+France,Tablet,1735.06,9,15615.54,Audrey Anderson,1/8/2024,31,Cash,5
+China,Smartwatch,1576.55,4,6306.2,Laura Jones,12/23/2024,43,Wire Transfer,2
+Japan,Laptop,1102.03,8,8816.24,Jody Adams,1/2/2024,43,Paypal,3
+India,Tablet,700.96,4,2803.84,Dr. John Olson,3/17/2024,43,Cash,2
+Japan,Laptop,632.87,5,3164.35,Brianna Daugherty,12/31/2024,65,Credit Card,2
+Usa,Smartwatch,1929.98,8,15439.84,Jamie Cooper,4/15/2024,26,Cash,2
+China,Camera,236.09,5,1180.45,Michael Bailey,10/23/2023,43,Wire Transfer,3
+Usa,Smartwatch,284.18,2,568.36,Carl Underwood,6/21/2024,38,Debit Card,2
+Brazil,Camera,823.18,6,4939.08,Brenda Gonzales,12/10/2024,43,Wire Transfer,2
+Australia,Laptop,220.69,10,2206.9,Ronnie Macias,7/16/2024,31,Credit Card,2
+China,Smartphone,1535.39,6,9212.34,Annette Knox,1/23/2025,24,Paypal,4
+China,Tablet,358.64,7,2510.48,Heather Ryan,8/11/2024,46,Credit Card,2
+India,Smartwatch,1620.8,1,1620.8,Richard Forbes,4/21/2025,43,Cash,1
+France,Tablet,753.41,2,1506.82,Tiffany Harris,1/21/2025,37,Paypal,1
+Usa,Smartphone,213.89,8,1711.12,Michael Davis,12/23/2024,22,Paypal,5
+Australia,Headphones,1932.21,1,1932.21,Eric Brown,7/13/2025,44,Debit Card,5
+Japan,Laptop,1622.01,9,14598.09,Jacob Smith,2/16/2024,57,Paypal,2
+France,Camera,724.4,3,2173.2,Duane Mcdonald,10/22/2024,43,Paypal,4
+China,Headphones,675.38,6,4052.28,Timothy Acosta,4/7/2025,43,Wire Transfer,3
+Germany,Laptop,1081.31,10,10813.1,James Nunez,3/13/2025,43,Paypal,1
+France,Headphones,530.05,3,1590.15,Kevin Thomas,11/9/2023,62,Paypal,1
+Japan,Camera,470.14,4,1880.56,John Burnett,8/28/2024,41,Credit Card,2
+Usa,Smartphone,1198.65,2,2397.3,John Cummings,6/1/2024,29,Debit Card,2
+Canada,Camera,1945.14,6,11670.84,Michelle Hanson,1/17/2024,43,Paypal,2
+Uk,Tablet,511.09,10,5110.9,James Bass,7/3/2024,43,Wire Transfer,5
+China,Laptop,88.26,2,176.52,Mr. Donald Hoffman Dds,9/22/2024,43,Paypal,5
+Uk,Smartwatch,1594.75,10,15947.5,Gina Sweeney,1/4/2024,43,Debit Card,2
+Japan,Headphones,1304.42,2,2608.84,Patricia Scott,5/3/2025,43,Credit Card,2
+Uk,Smartwatch,178.24,3,534.72,Chad Chapman,6/12/2025,43,Wire Transfer,5
+China,Smartwatch,289.82,9,2608.38,Terri Keller,6/3/2024,64,Credit Card,5
+Australia,Camera,1340.47,8,10723.76,Christopher Wilson,2/22/2025,43,Paypal,3
+Japan,Tablet,886.96,3,2660.88,Ian Fisher,6/27/2025,43,Credit Card,1
+Australia,Headphones,403.27,8,3226.16,Tanya Sims,6/12/2025,43,Paypal,2
+Germany,Headphones,1168.09,10,11680.9,Daniel Carter,5/21/2025,43,Paypal,4
+China,Headphones,356.15,9,3205.35,Angela Kelley,2/16/2025,43,Wire Transfer,3
+Usa,Camera,1766.41,10,17664.1,Marcus Hines,8/12/2024,43,Debit Card,4
+Germany,Tablet,608.17,9,5473.53,Walter Williams,2/1/2025,59,Wire Transfer,4
+Australia,Camera,1696.48,8,13571.84,Sierra Lane,11/21/2024,40,Wire Transfer,1
+Usa,Smartphone,377.29,1,377.29,Mary Pierce,7/7/2025,43,Paypal,5
+India,Tablet,1880.1,10,18801,Robert Cohen,3/31/2025,38,Paypal,1
+France,Headphones,657.75,2,1315.5,Donald White,10/24/2023,43,Debit Card,3
+India,Laptop,1952.31,7,13666.17,Jacob Simmons,11/23/2024,32,Paypal,4
+India,Camera,1605.74,7,11240.18,Diane Smith,12/24/2023,55,Credit Card,3
+Japan,Headphones,1508.86,10,15088.6,Regina Gray,5/24/2024,43,Debit Card,4
+France,Smartphone,440.05,7,3080.35,Robert Byrd Md,11/19/2024,43,Credit Card,5
+Uk,Laptop,968.99,3,2906.97,Mark Robertson,8/27/2023,43,Debit Card,2
+Uk,Smartphone,1696.99,10,16969.9,Tabitha Hendrix,5/10/2025,43,Debit Card,5
+Brazil,Tablet,1818.3,6,10909.8,Cheryl Bautista,4/23/2024,57,Cash,1
+Australia,Tablet,1567.6,9,14108.4,David Cook,6/22/2025,47,Debit Card,5
+India,Smartwatch,1226.41,3,3679.23,John Austin,2/14/2025,27,Debit Card,2
+Canada,Smartphone,1197.16,10,11971.6,Jonathan Ochoa,7/31/2024,43,Paypal,2
+Canada,Tablet,1779.13,6,10674.78,Samantha Clayton,9/1/2023,52,Credit Card,1
+Canada,Headphones,1642.95,8,13143.6,Tonya Flores,11/25/2023,43,Debit Card,3
+Uk,Smartwatch,450.48,5,2252.4,Christopher Parker,11/11/2023,43,Debit Card,5
+Germany,Laptop,1120.35,3,3361.05,Rachael Davis,3/21/2025,33,Cash,5
+China,Laptop,1519.03,6,9114.18,Andrea Macias,9/28/2023,29,Credit Card,3
+Germany,Headphones,672.42,3,2017.26,Jeffery Brock,6/26/2024,61,Paypal,1
+Germany,Laptop,979.85,1,979.85,James Haynes,4/15/2024,43,Cash,2
+Australia,Tablet,362.99,8,2903.92,Emily Hall,6/2/2024,43,Paypal,2
+Brazil,Tablet,1703.44,3,5110.32,Casey Johnson,4/22/2025,43,Paypal,3
+India,Headphones,119.76,8,958.08,Tyler Kelley,4/6/2024,43,Debit Card,2
+Uk,Tablet,1576.53,10,15765.3,Debra Cooke,2/23/2025,69,Debit Card,4
+Usa,Tablet,278.14,6,1668.84,Angela Scott,3/26/2024,43,Cash,2
+Australia,Smartwatch,278.44,5,1392.2,John Colon,8/29/2023,43,Paypal,2
+Australia,Smartwatch,1299.27,10,12992.7,Kelli Zavala,7/1/2024,38,Credit Card,1
+Canada,Laptop,1981.92,6,11891.52,Nicole Russell,1/21/2025,59,Debit Card,4
+India,Laptop,935.98,4,3743.92,Morgan Douglas,3/5/2025,40,Paypal,1
+Uk,Smartwatch,1217.79,3,3653.37,Timothy Barton,7/29/2025,49,Wire Transfer,5
+Canada,Camera,1553.23,5,7766.15,Melanie Richard Dds,12/18/2023,52,Paypal,5
+Japan,Tablet,285.49,6,1712.94,John Stone,6/24/2025,70,Wire Transfer,5
+France,Smartwatch,1537.2,10,15372,Carrie Pineda,1/13/2024,43,Credit Card,5
+Usa,Laptop,560.9,5,2804.5,David Pratt,8/22/2023,43,Paypal,2
+Usa,Tablet,639.72,5,3198.6,Stephen Young,5/16/2025,51,Debit Card,2
+Canada,Camera,337.81,1,337.81,Kelly Lucero,7/28/2025,70,Credit Card,3
+China,Smartphone,1064.81,1,1064.81,Jamie Garcia,11/15/2024,36,Wire Transfer,2
+Brazil,Headphones,407.42,7,2851.94,Jennifer Wu,10/27/2023,38,Wire Transfer,4
+Australia,Headphones,157.38,8,1259.04,Jennifer Webb,12/31/2023,43,Wire Transfer,2
+Germany,Headphones,1936.89,8,15495.12,Ashley Burns,4/29/2024,53,Paypal,2
+Japan,Laptop,360.56,7,2523.92,Nicholas White,6/8/2025,43,Credit Card,1
+Brazil,Smartwatch,940.46,1,940.46,Brad Moses,3/23/2025,43,Debit Card,2
+Brazil,Smartwatch,619.21,9,5572.89,Philip Nelson,6/7/2025,70,Cash,2
+Brazil,Tablet,957.44,8,7659.52,Melissa Hodge,9/4/2024,43,Paypal,3
+Germany,Headphones,1256.98,7,8798.86,Steven Sanders,1/6/2024,59,Paypal,1
+Japan,Tablet,633.15,8,5065.2,Sharon Avila,9/21/2024,43,Paypal,2
+Brazil,Smartwatch,96.19,7,673.33,Ashley Baldwin,11/25/2024,20,Cash,2
+France,Tablet,1106.47,10,11064.7,William Howard,6/27/2024,18,Cash,2
+China,Camera,1758.71,2,3517.42,Charles Johnson,8/10/2023,43,Debit Card,5
+Australia,Smartwatch,78.07,4,312.28,Elizabeth Robertson,9/15/2024,43,Paypal,1
+Australia,Smartphone,1458.5,1,1458.5,Gina Powell,10/27/2023,46,Paypal,2
+China,Laptop,1217.3,5,6086.5,Justin Moran,6/11/2024,25,Paypal,4
+China,Smartphone,1419.99,9,12779.91,Patricia Johnson,10/10/2024,59,Cash,5
+China,Smartwatch,1255.1,9,11295.9,Samantha Johnson,4/27/2024,43,Wire Transfer,5
+Australia,Smartwatch,1396.65,10,13966.5,Patricia Chapman,2/23/2024,58,Cash,2
+China,Smartphone,806.14,5,4030.7,Matthew Costa,1/19/2025,43,Paypal,2
+India,Laptop,1294.71,4,5178.84,Russell Chen,4/2/2024,32,Debit Card,3
+Germany,Camera,1408.58,4,5634.32,Dawn Shaw,12/24/2023,52,Debit Card,3
+Australia,Headphones,1378.38,10,13783.8,Melissa Vargas,2/14/2024,38,Credit Card,3
+Usa,Smartwatch,98.83,7,691.81,Joseph Brennan,10/30/2024,43,Credit Card,4
+Germany,Laptop,267.06,7,1869.42,Sheila Williams,2/23/2025,37,Credit Card,4
+Brazil,Camera,930.97,9,8378.73,Victoria Johnson,11/19/2023,64,Cash,2
+Brazil,Camera,1667.29,10,16672.9,Anne Zavala,11/6/2023,43,Debit Card,1
+Japan,Smartphone,579.61,9,5216.49,Christopher Morgan,9/13/2024,63,Credit Card,2
+Canada,Laptop,1819.58,7,12737.06,Cathy Spencer,12/27/2024,38,Paypal,5
+Usa,Headphones,1842.81,6,11056.86,Stephen Vaughan,3/29/2025,26,Debit Card,2
+Germany,Smartphone,427.54,4,1710.16,Catherine Taylor,11/24/2023,21,Debit Card,2
+Uk,Tablet,992.33,10,9923.3,April Johnson,5/1/2024,43,Debit Card,4
+India,Headphones,1583.59,8,12668.72,David Nguyen,6/28/2025,43,Paypal,4
+India,Tablet,1256.78,8,10054.24,Jason Turner,8/19/2024,43,Credit Card,4
+Australia,Tablet,1331.95,8,10655.6,Michael George,11/6/2024,46,Paypal,2
+France,Tablet,520.71,3,1562.13,Destiny Smith,4/26/2025,43,Credit Card,5
+Canada,Headphones,1523.12,2,3046.24,Cindy Schroeder Phd,1/16/2025,47,Cash,2
+Australia,Tablet,223.02,10,2230.2,James Williams,6/30/2025,43,Cash,2
+India,Camera,1338.12,8,10704.96,Stacey Owens,11/12/2023,43,Wire Transfer,5
+Australia,Smartwatch,800.01,9,7200.09,Kevin Wolf,8/27/2023,59,Cash,3
+Usa,Smartphone,1813.98,4,7255.92,Erika Martin,10/1/2023,54,Wire Transfer,2
+Brazil,Smartwatch,1411.71,3,4235.13,Andrew Chang,11/17/2024,18,Wire Transfer,1
+Australia,Tablet,1718.82,1,1718.82,Steven Huffman,5/22/2025,37,Paypal,1
+China,Camera,1770.4,2,3540.8,Scott Smith,2/26/2025,43,Credit Card,5
+India,Laptop,1107.26,10,11072.6,Rebecca Young,7/6/2024,50,Wire Transfer,2
+France,Smartwatch,809.95,8,6479.6,Jane Cardenas,2/4/2024,41,Cash,2
+France,Headphones,563.79,9,5074.11,Nancy Johnson,7/13/2025,68,Paypal,2
+Japan,Headphones,480.39,10,4803.9,Misty Burton,1/14/2025,19,Paypal,5
+Uk,Tablet,530.73,8,4245.84,Rhonda Mullins,4/10/2025,50,Paypal,5
+Brazil,Headphones,936.11,7,6552.77,Jenny Gomez,7/22/2025,43,Debit Card,1
+France,Laptop,291.96,5,1459.8,David Flowers,6/20/2025,43,Debit Card,4
+France,Smartphone,1289.2,7,9024.4,Kevin Nelson,10/14/2023,43,Credit Card,2
+Usa,Smartwatch,70.35,9,633.15,Alyssa Chavez,10/21/2024,43,Paypal,2
+France,Smartwatch,1078.93,2,2157.86,Alfred Scott,8/30/2023,43,Credit Card,1
+Usa,Laptop,1681.01,1,1681.01,Christopher Luna,3/9/2024,43,Debit Card,3
+China,Smartwatch,1616.37,9,14547.33,Michael Fitzpatrick,6/16/2025,43,Cash,2
+China,Headphones,955.69,4,3822.76,Joseph Zhang,10/21/2023,19,Debit Card,2
+Uk,Tablet,646.46,6,3878.76,Stacie Leon,5/19/2025,43,Paypal,3
+Australia,Smartphone,300.23,7,2101.61,Kaylee Deleon,2/13/2024,36,Credit Card,2
+Brazil,Smartphone,531.54,5,2657.7,Amanda Pierce,3/3/2024,36,Paypal,1
+Australia,Camera,246.34,9,2217.06,Brian Mccarthy,8/9/2024,43,Cash,4
+India,Tablet,1424.86,1,1424.86,Kelli Ford,2/7/2025,43,Cash,2
+China,Laptop,1470.77,2,2941.54,Ethan Rollins,11/22/2023,43,Cash,1
+Germany,Camera,372.56,7,2607.92,Tiffany Burke,7/27/2024,43,Cash,2
+France,Camera,558.72,6,3352.32,Tom Rivera,3/25/2024,43,Wire Transfer,2
+China,Smartphone,1934.55,9,17410.95,Samuel Ray,5/10/2025,34,Credit Card,4
+Canada,Headphones,1633.56,1,1633.56,Julie Sharp,8/26/2024,43,Cash,3
+Germany,Camera,1608.54,6,9651.24,Jason Butler,4/15/2025,23,Credit Card,2
+Brazil,Tablet,544.19,6,3265.14,Scott Ramirez,1/10/2025,43,Cash,5
+Canada,Headphones,1765.08,4,7060.32,Kelly Hamilton,7/21/2024,64,Wire Transfer,5
+France,Smartwatch,831.3,1,831.3,Alexis Smith,3/13/2025,43,Paypal,5
+Japan,Camera,1655.07,5,8275.35,Timothy Grimes,6/19/2025,43,Cash,1
+China,Smartwatch,198.44,6,1190.64,Michael Scott,11/15/2024,39,Debit Card,5
+Uk,Smartphone,1973.15,6,11838.9,Diana Holloway,9/10/2023,28,Wire Transfer,5
+Brazil,Laptop,290.61,9,2615.49,Jessica Brown,10/24/2024,20,Credit Card,2
+Canada,Smartphone,819.2,2,1638.4,Joseph Rodriguez,2/6/2025,43,Debit Card,4
+Australia,Smartwatch,420.07,3,1260.21,Robert Wilcox,6/14/2025,43,Cash,2
+China,Laptop,953.78,7,6676.46,Katherine Carpenter,8/9/2024,41,Credit Card,5
+Germany,Smartwatch,1078.07,9,9702.63,Brandon Rodriguez,8/1/2024,41,Wire Transfer,2
+Uk,Smartwatch,1774.27,2,3548.54,Steven Li,4/1/2024,43,Credit Card,2
+Brazil,Tablet,56.98,10,569.8,Christian Martinez,8/5/2024,65,Paypal,5
+Canada,Camera,1856.72,5,9283.6,James Rodriguez,4/26/2025,49,Paypal,2
+China,Smartphone,348,9,3132,Danielle Jackson,8/15/2023,43,Debit Card,2
+India,Smartwatch,353.69,1,353.69,Aaron Leonard,12/1/2023,45,Cash,4
+Australia,Laptop,625.6,1,625.6,Matthew Buchanan,8/4/2024,33,Credit Card,4
+France,Tablet,1580.24,9,14222.16,Catherine Stevens,12/28/2024,43,Wire Transfer,5
+Canada,Camera,804.15,3,2412.45,Stephanie York,9/24/2024,63,Debit Card,5
+Canada,Camera,1178.24,7,8247.68,Amy Vargas,10/22/2024,43,Credit Card,1
+Uk,Tablet,1795.7,3,5387.1,Ernest Bell,2/27/2025,67,Credit Card,2
+India,Tablet,739.08,6,4434.48,Julie Rhodes,12/20/2024,62,Cash,2
+Brazil,Smartphone,405.15,6,2430.9,Susan Rose,6/27/2025,43,Paypal,2
+France,Camera,1385.96,5,6929.8,Beth Bass,7/30/2024,47,Cash,5
+Canada,Smartphone,1540.91,3,4622.73,Brenda Brennan,6/30/2025,43,Cash,4
+Uk,Tablet,1416.08,9,12744.72,Tanya Jones,11/28/2024,36,Debit Card,1
+Usa,Camera,195.43,3,586.29,Manuel Moran,10/6/2024,32,Credit Card,1
+Germany,Smartphone,973.52,3,2920.56,Kelly Reynolds,8/27/2024,40,Wire Transfer,2
+Brazil,Smartwatch,1664.07,2,3328.14,Judy Thompson,12/15/2023,61,Credit Card,3
+India,Tablet,1938.67,4,7754.68,Steven Haas,11/29/2024,45,Credit Card,1
+Germany,Headphones,1213.47,4,4853.88,Jeremiah Davis,11/28/2024,43,Wire Transfer,4
+China,Smartphone,1339.83,9,12058.47,Ronald Parker,6/16/2025,43,Paypal,5
+Canada,Smartwatch,1724.51,1,1724.51,Penny Grant,1/29/2024,56,Paypal,2
+Australia,Tablet,662.74,3,1988.22,Brenda Matthews,11/26/2024,68,Credit Card,4
+Japan,Smartwatch,853.15,10,8531.5,Susan Perez,6/8/2025,61,Credit Card,2
+China,Smartphone,1587.92,8,12703.36,Brandon Atkins,1/2/2025,48,Wire Transfer,4
+Germany,Headphones,1182.2,3,3546.6,William Anderson,12/4/2023,43,Wire Transfer,2
+Canada,Tablet,1583.82,8,12670.56,Daniel Willis,12/12/2024,43,Wire Transfer,3
+Usa,Laptop,1073.28,1,1073.28,Luis Bennett,3/14/2025,43,Cash,1
+Canada,Camera,85.83,5,429.15,Debbie Barajas,2/26/2025,50,Paypal,1
+Canada,Headphones,1935.37,5,9676.85,Richard Armstrong,1/8/2024,43,Paypal,3
+Brazil,Smartwatch,1594.06,3,4782.18,Virginia Kent,4/23/2025,69,Cash,3
+China,Laptop,1567.58,6,9405.48,Melissa Hernandez,1/29/2024,43,Paypal,4
+India,Headphones,1481.77,8,11854.16,Chad Carr,6/15/2024,19,Credit Card,2
+India,Camera,1776.66,5,8883.3,Brandon Brown,8/30/2023,31,Cash,2
+China,Camera,198.75,5,993.75,Amanda Lee,4/12/2025,43,Paypal,2
+France,Smartphone,1269.41,4,5077.64,Cindy Romero,3/26/2024,59,Paypal,5
+China,Camera,869.49,7,6086.43,Brandi Wilson,2/21/2025,25,Credit Card,4
+Brazil,Headphones,252.11,5,1260.55,Megan Goodman,5/4/2025,43,Credit Card,3
+Germany,Laptop,952.48,4,3809.92,Savannah Odonnell,6/12/2024,43,Wire Transfer,2
+Usa,Smartwatch,1841.93,2,3683.86,Tracy Shaw,12/3/2023,43,Cash,1
+Brazil,Smartphone,1047.92,9,9431.28,Patricia Stevens,7/29/2025,58,Cash,2
+Australia,Smartwatch,840.69,5,4203.45,Jason Ward,10/19/2024,43,Paypal,2
+China,Laptop,1406.75,9,12660.75,Amy Eaton,10/26/2023,43,Debit Card,3
+Canada,Tablet,1115.86,5,5579.3,Stephanie Douglas,6/15/2024,43,Credit Card,3
+Brazil,Laptop,398.06,10,3980.6,Levi Turner,8/18/2024,66,Cash,3
+Canada,Camera,1419.4,10,14194,Mary Gardner,12/6/2024,43,Debit Card,3
+Australia,Smartphone,1682.14,8,13457.12,Veronica Berry,12/9/2024,42,Credit Card,4
+Usa,Smartphone,444.56,7,3111.92,Karen Riley,11/12/2023,43,Debit Card,2
+India,Camera,1587.79,1,1587.79,Tracy Daniels,3/5/2024,43,Credit Card,1
+Japan,Laptop,1261.26,7,8828.82,Ashley Robinson,5/20/2024,37,Paypal,1
+Japan,Headphones,1025.08,3,3075.24,Christopher Marshall,5/3/2024,68,Cash,5
+Japan,Laptop,103.41,1,103.41,Adam Spencer,5/18/2025,43,Wire Transfer,2
+Uk,Smartphone,302.96,9,2726.64,Lauren Murphy,12/8/2024,60,Paypal,2
+Japan,Tablet,1192.8,1,1192.8,David Evans,2/14/2025,33,Paypal,2
+Australia,Tablet,136.86,6,821.16,Lee Harris,1/25/2024,68,Cash,2
+India,Camera,1350.42,3,4051.26,Ashlee Peters,12/15/2024,52,Paypal,2
+Japan,Smartphone,750.43,7,5253.01,Kelly Roberts,8/9/2024,43,Paypal,5
+France,Smartwatch,1200.23,10,12002.3,David Patterson,8/18/2024,67,Cash,5
+Uk,Headphones,592.58,10,5925.8,Vincent Campbell,10/19/2024,62,Credit Card,2
+India,Headphones,525.68,6,3154.08,Rebecca Hubbard,8/24/2023,43,Wire Transfer,1
+France,Smartphone,1223.56,4,4894.24,Timothy Glass,1/24/2025,43,Paypal,1
+Usa,Camera,285.81,1,285.81,Joe Greene,6/11/2025,69,Wire Transfer,4
+Canada,Laptop,86.5,10,865,Malik Martinez,6/1/2025,43,Debit Card,1
+Australia,Smartwatch,1150.74,9,10356.66,Gabriel Thompson,1/27/2024,43,Wire Transfer,4
+Uk,Smartphone,1058.96,4,4235.84,Tricia Ruiz,7/13/2024,57,Paypal,4
+China,Camera,471.96,10,4719.6,Eric Garza,1/28/2025,28,Wire Transfer,3
+France,Camera,1302.47,2,2604.94,Rebecca Buck,9/4/2024,56,Credit Card,1
+Canada,Headphones,598.88,5,2994.4,Alexa Watkins,10/21/2023,43,Cash,2
+Uk,Camera,331.85,6,1991.1,Katie Allen,3/5/2025,20,Paypal,4
+Usa,Camera,1488.91,6,8933.46,Cynthia Porter,7/26/2024,43,Credit Card,3
+Canada,Smartphone,1129.81,1,1129.81,Johnny Jones,11/22/2024,42,Wire Transfer,2
+Australia,Headphones,1925.36,7,13477.52,Lisa Johnson,8/28/2024,43,Paypal,2
+China,Camera,398.81,3,1196.43,Amanda Manning,8/27/2023,33,Wire Transfer,2
+Usa,Smartwatch,514.01,8,4112.08,Jenna Bullock,4/28/2024,24,Paypal,4
+Japan,Laptop,1212.01,5,6060.05,Kaitlyn Kramer,6/15/2025,62,Paypal,2
+Japan,Smartphone,698.91,7,4892.37,Victor Anderson,3/23/2025,40,Cash,2
+Usa,Smartwatch,1117.1,6,6702.6,Daniel Shields,1/15/2024,60,Paypal,2
+Brazil,Camera,1197.39,1,1197.39,Ian Figueroa,5/24/2025,43,Paypal,4
+Japan,Tablet,905.51,2,1811.02,Dr. Teresa Brown,2/11/2025,25,Credit Card,2
+China,Laptop,1109.59,2,2219.18,David Miller,5/11/2024,43,Debit Card,5
+Canada,Tablet,809.88,1,809.88,Dr. Eric Barron,4/11/2024,39,Debit Card,3
+France,Smartphone,711.23,4,2844.92,Derek Meyer,5/2/2025,43,Paypal,2
+India,Smartwatch,1341.79,7,9392.53,Christina Arnold,8/10/2023,29,Paypal,2
+Uk,Laptop,55.8,3,167.4,Joseph Perkins,10/31/2024,34,Paypal,1
+Canada,Laptop,1402.34,9,12621.06,Cassandra Key,10/30/2023,43,Credit Card,1
+France,Smartphone,581.81,1,581.81,Sabrina Gill,9/25/2024,42,Paypal,1
+Japan,Headphones,1038.39,5,5191.95,Paul Nelson,6/16/2024,70,Debit Card,3
+Japan,Tablet,1062.37,10,10623.7,Kenneth Pitts,3/30/2024,27,Credit Card,2
+Germany,Headphones,887.23,9,7985.07,Theresa Simpson,1/10/2025,43,Credit Card,3
+Australia,Smartphone,1681.45,3,5044.35,Rebecca Turner,11/14/2024,46,Wire Transfer,3
+Germany,Laptop,1075.99,8,8607.92,Judith Mueller,6/3/2025,20,Credit Card,4
+Canada,Laptop,1598.39,2,3196.78,Samantha Lee,4/9/2025,33,Debit Card,3
+Canada,Tablet,1982.56,3,5947.68,Adam Woodard,12/11/2024,42,Debit Card,2
+Japan,Smartwatch,1548.01,2,3096.02,Michael Miller,1/5/2025,43,Wire Transfer,5
+France,Headphones,1802,3,5406,Ethan Hurst,8/21/2023,26,Cash,2
+France,Tablet,1938.6,4,7754.4,Douglas Lowery,5/5/2024,43,Cash,2
+Australia,Camera,1280.6,6,7683.6,Mandy Pruitt,4/30/2024,43,Paypal,5
+France,Laptop,53.89,4,215.56,Lisa Kane,12/20/2024,43,Wire Transfer,2
+Australia,Laptop,1484.21,8,11873.68,Mrs. Jasmin Solis,10/6/2023,43,Wire Transfer,4
+Canada,Smartwatch,300.5,3,901.5,Daniel Munoz,7/7/2024,43,Wire Transfer,4
+Germany,Camera,170.62,6,1023.72,Jennifer Love,12/24/2023,58,Cash,4
+Usa,Laptop,1654.66,10,16546.6,John Smith,10/12/2024,43,Wire Transfer,2
+Canada,Camera,591.07,5,2955.35,Dave Wolfe,6/2/2024,43,Debit Card,2
+Australia,Headphones,731.65,3,2194.95,Robin Goodman,2/15/2025,61,Cash,4
+Brazil,Camera,1997.39,3,5992.17,David Brown,2/26/2024,43,Wire Transfer,2
+China,Laptop,903.46,6,5420.76,Crystal Meyer,12/25/2024,43,Credit Card,2
+India,Smartphone,1210.04,6,7260.24,Jason Casey,4/15/2024,54,Cash,1
+Usa,Tablet,1134.45,7,7941.15,Scott Tran,3/2/2024,36,Paypal,1
+Uk,Laptop,813.54,1,813.54,Alvin Martinez,11/15/2023,43,Wire Transfer,2
+Germany,Tablet,1037.22,9,9334.98,Elizabeth Moreno,4/30/2025,43,Paypal,2
+Japan,Smartwatch,1398.9,8,11191.2,Lori Cruz,1/23/2025,43,Wire Transfer,5
+Usa,Headphones,535.17,1,535.17,Austin Mckinney,2/11/2025,43,Cash,2
+China,Smartphone,284.62,2,569.24,Michael Cruz,12/22/2023,69,Paypal,2
+Usa,Smartphone,1162.16,2,2324.32,Randall Morris,6/14/2024,27,Paypal,1
+Australia,Smartwatch,344.2,5,1721,Jennifer Nichols,5/10/2025,53,Paypal,4
+Canada,Headphones,1388.64,6,8331.84,Jillian Patrick,8/4/2024,43,Wire Transfer,2
+China,Camera,1532.5,5,7662.5,David Rush,11/8/2023,43,Cash,5
+China,Smartwatch,830.98,1,830.98,Kristie Aguilar,1/23/2025,29,Paypal,1
+Australia,Smartwatch,1690.9,6,10145.4,Terry Miller,8/12/2023,54,Cash,3
+Australia,Smartwatch,1326.43,1,1326.43,Steven Williams,1/1/2025,43,Debit Card,2
+France,Smartphone,899.73,5,4498.65,Michael Warren,12/1/2024,43,Credit Card,1
+Canada,Tablet,1028.27,8,8226.16,Tamara Nixon,1/2/2024,43,Debit Card,2
+Usa,Headphones,1359.02,4,5436.08,Kevin Jennings,7/6/2025,24,Cash,1
+Australia,Tablet,1748.57,10,17485.7,Brett Weeks,5/13/2024,19,Credit Card,2
+India,Camera,1809.7,8,14477.6,Alexander Barnes,3/12/2024,43,Wire Transfer,2
+Usa,Headphones,119.39,6,716.34,Meghan Richard,3/10/2025,35,Credit Card,3
+Australia,Laptop,1806.26,10,18062.6,Lindsay Wright,4/22/2024,43,Wire Transfer,2
+Japan,Tablet,87.72,8,701.76,Virginia Carpenter,5/31/2025,43,Cash,2
+Japan,Headphones,1761.69,1,1761.69,Michael Simon,11/11/2023,31,Wire Transfer,4
+France,Smartphone,183.59,1,183.59,Randy Bradley,1/10/2024,43,Debit Card,2
+Australia,Camera,409.32,8,3274.56,Amanda Dixon,2/2/2024,43,Credit Card,2
+Uk,Tablet,1367.53,4,5470.12,Taylor Bryant,4/28/2025,43,Cash,2
+Usa,Laptop,1865.13,3,5595.39,Barbara Collins,8/2/2024,63,Wire Transfer,3
+Australia,Camera,1872.79,7,13109.53,Amy Dunlap,8/7/2024,42,Debit Card,5
+China,Camera,376.23,8,3009.84,April Berry,9/28/2023,43,Debit Card,2
+Uk,Smartwatch,825.05,6,4950.3,James Kelley,4/21/2024,35,Credit Card,4
+France,Smartwatch,496.19,9,4465.71,Kyle Clark,4/26/2025,43,Credit Card,5
+Australia,Camera,861.4,7,6029.8,Abigail Blake,4/5/2025,44,Wire Transfer,4
+Usa,Smartphone,768.21,9,6913.89,Jennifer Yoder,3/11/2025,43,Paypal,1
+Australia,Camera,1119.18,9,10072.62,Christopher Miller,12/7/2024,43,Credit Card,1
+Australia,Headphones,175.81,5,879.05,Stephen Washington,10/15/2023,26,Cash,2
+Usa,Smartwatch,1975.63,6,11853.78,Rhonda Stone,1/21/2025,43,Wire Transfer,3
+Usa,Laptop,1640.23,8,13121.84,Robert Johnson,12/6/2024,43,Paypal,3
+Germany,Camera,1088.55,1,1088.55,Michael Jones,8/24/2023,43,Wire Transfer,5
+India,Camera,1544.36,2,3088.72,James Reed,8/7/2024,43,Cash,5
+Germany,Smartwatch,1934.51,9,17410.59,Timothy Wells,9/21/2024,43,Cash,3
+Australia,Tablet,1239.26,3,3717.78,Stacey Jones,5/22/2024,40,Credit Card,5
+Usa,Headphones,1406.27,8,11250.16,Joseph Nash,10/20/2024,21,Wire Transfer,4
+Japan,Headphones,1832.69,5,9163.45,Deborah Hill,7/6/2025,43,Paypal,2
+Uk,Camera,1682.57,3,5047.71,Lisa Parker,5/4/2024,25,Credit Card,2
+Uk,Smartwatch,1636.67,4,6546.68,Mr. Daniel Hamilton,3/5/2025,69,Debit Card,1
+Brazil,Camera,755.08,2,1510.16,Samantha Contreras,5/6/2025,43,Cash,2
+Brazil,Camera,323.51,7,2264.57,Jared Lara,8/18/2023,36,Paypal,1
+Usa,Camera,1223.74,2,2447.48,Greg Price,9/19/2023,43,Debit Card,1
+China,Smartphone,163.54,1,163.54,Katherine Zuniga,10/21/2023,42,Wire Transfer,2
+Japan,Smartphone,949.47,9,8545.23,Angel Kelley,10/17/2024,40,Credit Card,4
+France,Headphones,1435.89,10,14358.9,Carol Baker,11/19/2023,69,Paypal,4
+Canada,Smartwatch,136.44,6,818.64,Susan Simmons,6/14/2024,43,Debit Card,2
+Uk,Smartwatch,1296.53,9,11668.77,Jonathan Hill,1/18/2025,43,Wire Transfer,3
+Australia,Headphones,695.37,8,5562.96,Kimberly Bailey,2/8/2025,43,Wire Transfer,1
+France,Camera,1785.25,3,5355.75,Daniel Robinson,3/23/2024,43,Paypal,3
+France,Laptop,1607.31,6,9643.86,Kelly Phillips,11/6/2024,43,Debit Card,4
+Brazil,Tablet,1880.19,4,7520.76,Andrew Schwartz,11/30/2024,29,Wire Transfer,5
+Brazil,Laptop,618.05,1,618.05,Mathew Shaw,10/15/2024,43,Credit Card,5
+India,Smartwatch,1414.59,4,5658.36,Christina Cox,3/18/2024,43,Credit Card,2
+India,Tablet,1916.7,2,3833.4,James Robinson Jr.,10/6/2024,56,Paypal,2
+Japan,Headphones,1487.01,10,14870.1,Jimmy Boyer,7/9/2025,18,Debit Card,2
+Canada,Laptop,1191.88,2,2383.76,Sierra Giles,6/24/2025,43,Credit Card,3
+Germany,Laptop,502.72,7,3519.04,Lisa Owen,8/4/2023,43,Debit Card,2
+Usa,Smartwatch,884.78,10,8847.8,Laura Young,7/18/2024,43,Credit Card,1
+India,Headphones,639.52,10,6395.2,Brittany Lee,11/12/2024,43,Credit Card,3
+Australia,Headphones,131.68,5,658.4,Carlos Orr,6/15/2025,43,Wire Transfer,2
+Canada,Camera,1377.43,1,1377.43,Nathaniel Patel,7/24/2024,63,Debit Card,2
+China,Camera,796.11,1,796.11,Colleen West,8/1/2024,43,Cash,2
+India,Camera,968.01,8,7744.08,Michelle Martin,6/25/2025,43,Cash,1
+India,Smartphone,1064.12,10,10641.2,Megan Morgan,8/10/2024,43,Debit Card,2
+France,Headphones,873.4,4,3493.6,Harold Coleman,7/3/2024,19,Credit Card,1
+India,Smartphone,629.89,7,4409.23,Kara Bass,4/19/2025,39,Cash,2
+Germany,Headphones,776.89,10,7768.9,Angela Santos,11/9/2023,26,Cash,2
+China,Tablet,1906.89,4,7627.56,Joel Price,9/8/2023,43,Paypal,5
+India,Laptop,1824.65,10,18246.5,Cynthia Watson,10/15/2023,19,Debit Card,1
+France,Smartphone,659.27,5,3296.35,Michael Gomez,12/3/2023,43,Cash,3
+Uk,Smartwatch,490.72,2,981.44,Peter Odonnell,2/6/2024,43,Cash,1
+Canada,Smartphone,630.74,1,630.74,Thomas Bell,12/10/2024,43,Debit Card,1
+France,Laptop,1830.55,4,7322.2,Erin Harvey,8/20/2024,43,Paypal,1
+Japan,Tablet,236.58,3,709.74,Jenna Hines,5/3/2024,61,Cash,3
+Uk,Tablet,89.2,3,267.6,Cynthia Macias,8/7/2023,43,Wire Transfer,1
+Germany,Tablet,1227.97,6,7367.82,Troy Anderson,8/17/2023,43,Credit Card,1
+India,Smartwatch,282.02,9,2538.18,Charles Schroeder,12/23/2024,43,Wire Transfer,5
+Brazil,Camera,1116.79,1,1116.79,Adriana Dawson,12/17/2024,43,Paypal,5
+China,Headphones,864.79,3,2594.37,Frances Warren,7/2/2025,43,Credit Card,2
+Uk,Camera,549.73,8,4397.84,Joseph Kerr,1/13/2024,43,Paypal,3
+France,Laptop,483.81,6,2902.86,Timothy Andrews,8/31/2024,43,Credit Card,4
+Japan,Camera,793.04,1,793.04,Raymond Fitzgerald,6/13/2025,24,Wire Transfer,3
+Australia,Headphones,935.35,3,2806.05,Katherine Hammond,12/31/2024,43,Cash,5
+Usa,Tablet,492.53,6,2955.18,Ronald Greene,1/6/2025,43,Paypal,2
+Japan,Tablet,1256.09,2,2512.18,Wendy Clayton,3/29/2025,43,Debit Card,5
+Uk,Smartwatch,239.46,9,2155.14,Brandon Martin,2/10/2025,58,Credit Card,2
+China,Camera,1380.04,8,11040.32,Emma Jackson,7/30/2024,70,Wire Transfer,2
+Canada,Tablet,259.19,7,1814.33,Brandy Guzman,3/18/2025,65,Debit Card,1
+Germany,Headphones,1505.26,7,10536.82,Jennifer Branch,5/14/2024,43,Credit Card,2
+Japan,Camera,1745.18,7,12216.26,Nicholas Thompson Jr.,11/13/2023,43,Paypal,2
+Brazil,Laptop,1499.92,7,10499.44,Cody Atkinson,4/30/2024,43,Debit Card,2
+France,Camera,1411.8,7,9882.6,Loretta Wilson,7/27/2024,43,Paypal,2
+Uk,Camera,433.75,8,3470,William Sanders,2/17/2024,43,Paypal,1
+Uk,Laptop,159.13,5,795.65,Dr. Mark Berry,8/10/2024,28,Wire Transfer,4
+Australia,Headphones,576.37,3,1729.11,Barbara Flores,5/19/2024,43,Paypal,5
+Canada,Camera,1797.97,2,3595.94,Robert Pena,9/30/2023,28,Credit Card,2
+Usa,Laptop,112.01,4,448.04,Wendy Harris,8/13/2023,21,Cash,2
+Australia,Smartphone,1003.71,7,7025.97,Mrs. Carrie Petersen,4/8/2024,43,Debit Card,2
+China,Headphones,1024.66,5,5123.3,Ryan Blackburn,9/23/2024,43,Wire Transfer,3
+Uk,Camera,264.75,10,2647.5,Kelly Rodriguez,4/24/2024,43,Paypal,4
+Brazil,Camera,750.04,7,5250.28,Eduardo Oliver,6/2/2024,43,Debit Card,2
+India,Camera,496.51,9,4468.59,Christopher Roberson,1/2/2024,70,Wire Transfer,4
+Usa,Laptop,960.63,4,3842.52,Kathleen Choi,1/29/2025,70,Paypal,2
+Uk,Smartphone,131.26,4,525.04,David Taylor,4/24/2024,43,Debit Card,2
+China,Tablet,1347.62,1,1347.62,Manuel Mcdonald,5/16/2024,43,Paypal,2
+Japan,Smartphone,643.83,6,3862.98,Michael Russell,5/31/2025,43,Debit Card,2
+Germany,Camera,1752.34,6,10514.04,Katrina Brewer,12/7/2023,54,Debit Card,2
+Australia,Tablet,348.01,8,2784.08,David Noble,6/4/2025,43,Debit Card,3
+Usa,Headphones,1244.45,10,12444.5,Daniel Byrd,2/2/2025,32,Cash,3
+Japan,Tablet,1090.07,3,3270.21,Luis Garrett,4/2/2024,43,Debit Card,4
+Usa,Smartphone,331.8,6,1990.8,Natalie Blankenship,4/12/2025,43,Paypal,3
+France,Laptop,396.04,6,2376.24,Samantha Larson,11/18/2023,43,Paypal,5
+Brazil,Tablet,674.05,7,4718.35,Julie Bailey,1/20/2024,43,Paypal,1
+Brazil,Laptop,1757.36,10,17573.6,Justin Stewart,10/9/2024,20,Paypal,5
+France,Smartphone,1792.3,4,7169.2,Richard Armstrong,7/31/2023,43,Debit Card,1
+China,Smartwatch,1231.92,7,8623.44,Dawn Mcdonald,8/10/2024,50,Wire Transfer,1
+France,Smartwatch,454.83,1,454.83,Haley Simpson,2/3/2024,43,Cash,1
+Japan,Tablet,75.66,2,151.32,Michael Esparza,8/22/2024,31,Credit Card,3
+Australia,Headphones,1157.64,9,10418.76,David Ward,5/27/2024,43,Credit Card,5
+China,Headphones,247.99,3,743.97,Jacob Howard,8/18/2024,43,Wire Transfer,4
+Uk,Smartphone,1088.54,3,3265.62,Bradley Weeks,11/18/2023,18,Cash,2
+Canada,Tablet,853.99,2,1707.98,Ryan Brooks,3/28/2025,34,Credit Card,2
+Germany,Smartphone,379.79,5,1898.95,Stephanie Alexander,5/23/2024,57,Wire Transfer,3
+Usa,Camera,1641.18,5,8205.9,Lynn Taylor,7/21/2024,52,Credit Card,5
+Uk,Smartwatch,1956.18,6,11737.08,Michael Larsen,3/15/2025,55,Paypal,2
+Canada,Smartwatch,1364.17,3,4092.51,Laurie Thompson,5/30/2024,64,Paypal,5
+Uk,Headphones,1352.32,9,12170.88,Sophia Cole,5/14/2024,43,Wire Transfer,2
+Brazil,Tablet,1254.4,1,1254.4,Patricia Johnson,8/13/2024,33,Paypal,2
+Usa,Smartphone,603.5,8,4828,Larry Saunders,9/22/2023,25,Debit Card,3
+Japan,Smartwatch,1721.63,10,17216.3,Laura Craig,8/26/2024,43,Wire Transfer,2
+Brazil,Laptop,141.6,3,424.8,Danny Park,1/6/2025,43,Wire Transfer,1
+Brazil,Laptop,1077.29,9,9695.61,Jessica Martinez,3/29/2024,34,Cash,4
+India,Laptop,1484.92,8,11879.36,Vicki Yang,7/6/2025,19,Debit Card,5
+China,Smartwatch,327.57,3,982.71,Darren Scott,7/25/2025,43,Wire Transfer,3
+Usa,Smartphone,1677.33,2,3354.66,Meghan Myers,7/26/2025,29,Debit Card,3
+Usa,Camera,852.45,4,3409.8,Nicole Rodriguez,1/30/2024,21,Paypal,2
+Canada,Tablet,453.37,3,1360.11,Ethan Escobar,4/12/2024,43,Wire Transfer,2
+Japan,Camera,427.35,4,1709.4,Desiree Smith,10/24/2024,43,Credit Card,1
+Brazil,Headphones,463.01,10,4630.1,Michelle Barrett,10/5/2023,34,Debit Card,1
+Germany,Smartphone,775.79,6,4654.74,Amanda Sanford,6/10/2025,44,Debit Card,2
+Germany,Camera,736.73,5,3683.65,Lauren Gonzalez,9/24/2024,69,Debit Card,4
+France,Smartphone,248.84,2,497.68,Christian Kerr,11/26/2024,28,Credit Card,3
+Japan,Tablet,541.48,8,4331.84,Edward Hodge,9/13/2023,43,Paypal,1
+China,Smartphone,1154.33,4,4617.32,Scott Hamilton,6/7/2025,43,Wire Transfer,4
+India,Smartwatch,76.92,4,307.68,Felicia Marsh,11/29/2023,43,Paypal,4
+Brazil,Camera,1251.25,3,3753.75,Kimberly Lewis Md,10/31/2023,51,Credit Card,1
+Germany,Laptop,1750.47,1,1750.47,Scott Green,9/20/2023,43,Paypal,2
+Australia,Smartphone,251.2,4,1004.8,Amanda Gibson,3/8/2025,25,Credit Card,1
+Australia,Smartwatch,157.63,7,1103.41,Debbie Gonzalez,7/5/2024,27,Credit Card,3
+India,Camera,272.02,4,1088.08,Anita Lynch,3/21/2024,44,Wire Transfer,2
+China,Tablet,377.02,2,754.04,Andrew Morris,11/15/2023,56,Debit Card,2
+Australia,Tablet,1104.08,3,3312.24,Angela Preston,1/26/2024,67,Debit Card,2
+Canada,Laptop,1956.71,6,11740.26,Danielle Johnson,3/7/2025,57,Paypal,5
+Canada,Laptop,970.2,10,9702,Lisa Gomez,11/6/2023,24,Credit Card,3
+France,Smartwatch,1173.84,6,7043.04,Crystal Dillon,12/3/2024,49,Debit Card,4
+India,Headphones,1429.43,5,7147.15,Cynthia Harris,8/25/2023,43,Wire Transfer,3
+China,Headphones,1063.48,6,6380.88,Amber Lawrence,7/19/2025,60,Paypal,5
+Brazil,Smartwatch,1923.03,1,1923.03,Paige Caldwell,5/26/2024,43,Cash,2
+Brazil,Headphones,971.25,4,3885,Mark Davis,5/15/2025,43,Credit Card,1
+Canada,Headphones,1161.44,4,4645.76,Francisco Williams,4/5/2024,63,Wire Transfer,3
+Uk,Smartphone,899.12,7,6293.84,Kelly Miller,2/10/2025,43,Paypal,5
+India,Headphones,1397.14,6,8382.84,Jared Sutton,1/27/2024,43,Credit Card,3
+Germany,Laptop,1364.12,2,2728.24,Jennifer Grant,8/12/2023,43,Debit Card,2
+Usa,Smartwatch,1132.24,6,6793.44,Amber Neal,1/15/2025,43,Credit Card,5
+Usa,Smartwatch,1955.74,2,3911.48,Dr. Sara Robertson Dds,1/21/2024,19,Debit Card,2
+Uk,Camera,1194.04,10,11940.4,James Walker,6/23/2025,43,Credit Card,2
+Japan,Tablet,1629.34,9,14664.06,Mr. Andrew Bridges Phd,3/19/2025,43,Credit Card,5
+France,Camera,1448.16,10,14481.6,Tony Walton,11/14/2023,29,Credit Card,2
+Australia,Tablet,1240.33,10,12403.3,Katherine Daniels,7/23/2024,43,Debit Card,3
+Uk,Smartphone,1006.75,1,1006.75,Carla Klein,10/27/2024,43,Credit Card,4
+Usa,Laptop,252.92,4,1011.68,Virginia James,9/11/2024,62,Cash,2
+India,Tablet,1908.79,10,19087.9,Joseph Pierce,6/20/2025,43,Cash,3
+Japan,Camera,1505.46,8,12043.68,Allison Montgomery,3/1/2024,43,Debit Card,1
+Brazil,Tablet,1704.82,6,10228.92,Travis Moore,10/5/2023,69,Cash,2
+Uk,Tablet,1403.71,6,8422.26,Stacey Smith,7/3/2025,43,Wire Transfer,3
+Uk,Tablet,1559.73,1,1559.73,Candice Sweeney,10/8/2023,43,Debit Card,2
+Germany,Smartwatch,665.37,7,4657.59,Paul Kennedy,6/2/2024,66,Paypal,5
+Uk,Tablet,1319.62,2,2639.24,Shawn Powell,6/23/2025,43,Wire Transfer,2
+Germany,Smartphone,113.93,8,911.44,Brian Schultz,4/3/2024,43,Cash,3
+Germany,Camera,1759.56,7,12316.92,Jesse Williams,9/18/2023,43,Cash,2
+Usa,Camera,1829.53,9,16465.77,Eric Lewis,5/31/2025,26,Paypal,1
+Australia,Laptop,393.09,6,2358.54,Alexis Garcia,11/23/2024,64,Paypal,3
+Uk,Tablet,1142.84,7,7999.88,Melissa Woodard,11/1/2023,44,Debit Card,3
+Canada,Tablet,844.74,7,5913.18,Joanna Brown,4/10/2024,33,Credit Card,3
+Australia,Smartwatch,921.08,1,921.08,Linda Hall,2/8/2024,68,Credit Card,1
+Usa,Camera,1358.05,2,2716.1,Katrina Thompson,1/12/2024,43,Paypal,2
+Australia,Smartphone,1744.9,5,8724.5,Tonya Avila,4/1/2025,66,Credit Card,2
+France,Laptop,217.93,6,1307.58,Amanda Burton,10/27/2023,64,Credit Card,4
+Brazil,Tablet,1594.79,1,1594.79,Sarah Thomas,6/12/2025,43,Debit Card,1
+China,Camera,1904.76,5,9523.8,Brian Patton,7/1/2024,43,Credit Card,1
+France,Tablet,1181.64,8,9453.12,Melissa Salinas,8/6/2024,43,Paypal,2
+Uk,Laptop,396.32,8,3170.56,Don Lloyd,5/18/2025,46,Paypal,2
+Canada,Smartwatch,963.87,2,1927.74,Alexis Reyes,9/10/2023,43,Debit Card,2
+Japan,Smartphone,359.48,4,1437.92,Cheryl Duke,12/17/2024,43,Paypal,1
+India,Smartwatch,1141.87,6,6851.22,Jose Castaneda,8/5/2024,19,Paypal,1
+India,Camera,463.18,1,463.18,Jasmin Moreno,5/17/2024,67,Paypal,1
+Usa,Camera,1726.54,10,17265.4,Christy Hernandez,11/22/2023,43,Wire Transfer,3
+Brazil,Tablet,1346.21,3,4038.63,Margaret Poole,3/12/2025,63,Debit Card,2
+Brazil,Smartwatch,763.96,4,3055.84,Angela Barnes,7/15/2025,64,Wire Transfer,5
+Brazil,Smartwatch,1258.77,10,12587.7,Sharon Spence,5/9/2024,19,Debit Card,2
+Japan,Headphones,1257.64,4,5030.56,Stephanie Anderson,6/4/2025,43,Wire Transfer,5
+Usa,Smartwatch,672.35,8,5378.8,Jonathan Reeves,1/25/2025,33,Debit Card,2
+Usa,Tablet,329.15,10,3291.5,Kayla Greer,6/21/2025,67,Paypal,4
+Germany,Camera,846.42,8,6771.36,Richard Wood,8/20/2024,61,Debit Card,2
+India,Laptop,1545.88,4,6183.52,James Rosales,9/9/2023,43,Cash,2
+Brazil,Tablet,1661.18,3,4983.54,Joseph Bennett,4/1/2025,43,Paypal,2
+Uk,Tablet,354.76,4,1419.04,Jamie Alvarez,7/2/2025,22,Debit Card,5
+Australia,Smartwatch,1289.47,2,2578.94,Joanna Roberts,2/4/2024,43,Paypal,2
+Canada,Smartwatch,83.65,6,501.9,Stephanie Williams,1/23/2024,43,Paypal,3
+Uk,Tablet,1979.68,8,15837.44,Rebecca Johnson,11/5/2024,43,Debit Card,1
+Canada,Camera,1817.94,1,1817.94,Michael Castro,3/20/2024,69,Debit Card,2
+Brazil,Tablet,167.38,5,836.9,James Moore,2/1/2024,26,Wire Transfer,3
+Usa,Laptop,1500.46,3,4501.38,Ashley Schultz,11/12/2024,70,Debit Card,4
+India,Camera,443.47,8,3547.76,James Arnold,8/10/2023,48,Debit Card,4
+India,Smartwatch,297.07,7,2079.49,Benjamin Castaneda,11/2/2023,61,Cash,3
+Usa,Tablet,745.42,3,2236.26,Daniel Manning,9/9/2024,26,Cash,5
+Brazil,Headphones,603.1,5,3015.5,Wanda Miller,5/22/2024,31,Paypal,2
+Canada,Headphones,1784.1,9,16056.9,Sarah Colon Dvm,5/16/2025,43,Credit Card,5
+Usa,Camera,1165.62,8,9324.96,David Reid,11/6/2023,43,Cash,2
+Usa,Tablet,579.41,9,5214.69,Mark Mullen,6/6/2025,61,Cash,5
+China,Tablet,787.44,5,3937.2,Theresa Gardner,1/10/2025,43,Debit Card,4
+Uk,Headphones,1176.67,10,11766.7,Todd Bush,10/13/2023,58,Credit Card,1
+China,Camera,1279.36,8,10234.88,Brandi Landry,7/9/2025,34,Credit Card,2
+Australia,Laptop,1183.34,10,11833.4,James Brewer,7/22/2024,63,Paypal,5
+Germany,Smartphone,269.59,6,1617.54,Colton Brock,4/29/2025,59,Cash,1
+India,Tablet,972.21,6,5833.26,Natasha Sellers,1/16/2024,27,Wire Transfer,2
+China,Camera,1397.41,3,4192.23,Trevor Jones,9/16/2024,43,Paypal,2
+Canada,Headphones,751.59,3,2254.77,Sean Allen,8/2/2023,42,Debit Card,1
+France,Laptop,429.04,8,3432.32,John Miller,6/24/2024,22,Cash,3
+Canada,Headphones,953.69,4,3814.76,Claire Coleman,3/29/2024,59,Paypal,2
+Australia,Headphones,1953.63,6,11721.78,Michael Williams,3/31/2025,43,Credit Card,5
+France,Smartwatch,719.11,4,2876.44,Mariah Manning,7/17/2025,43,Paypal,2
+Brazil,Camera,1679.44,5,8397.2,Amanda Smith,2/26/2025,36,Debit Card,1
+Australia,Camera,1318.72,6,7912.32,Austin Greene,1/23/2025,33,Cash,1
+Japan,Laptop,784.94,9,7064.46,Kelli Turner,11/21/2024,43,Credit Card,1
+India,Tablet,1107.74,7,7754.18,Mary Luna,6/12/2024,68,Wire Transfer,2
+Germany,Camera,1416.79,9,12751.11,Lisa Hernandez,12/31/2023,43,Wire Transfer,3
+Australia,Smartphone,887.77,4,3551.08,Maria Moore,9/23/2023,43,Debit Card,5
+Canada,Smartwatch,888.56,4,3554.24,Taylor Hawkins,4/23/2025,43,Debit Card,2
+Uk,Smartwatch,945.73,9,8511.57,Tina Robertson,5/25/2024,43,Paypal,3
+Japan,Camera,1229.41,8,9835.28,Michael Moore,1/27/2024,29,Cash,2
+Australia,Smartwatch,964.09,3,2892.27,Amber Wilson,6/30/2024,43,Credit Card,3
+Uk,Headphones,1968.82,1,1968.82,Brittany Patrick,12/2/2023,36,Wire Transfer,5
+China,Camera,1041.26,3,3123.78,Melody Lee,1/9/2025,43,Debit Card,5
+India,Headphones,962.38,10,9623.8,Cynthia Peterson,7/20/2025,43,Paypal,2
+France,Tablet,123.12,1,123.12,Larry Burns,1/23/2024,43,Cash,3
+Australia,Headphones,838.53,3,2515.59,Dawn Davis,2/10/2025,43,Paypal,3
+Germany,Smartphone,1956.96,10,19569.6,Mr. Tony Hernandez,5/26/2024,23,Paypal,2
+France,Tablet,1935.71,2,3871.42,Kendra Taylor,7/14/2024,43,Paypal,3
+China,Smartwatch,1226.14,7,8582.98,Kara Nicholson,1/2/2025,43,Wire Transfer,2
+Uk,Smartphone,1775.9,5,8879.5,Sandra Wright,8/5/2023,43,Cash,2
+Germany,Headphones,648.47,3,1945.41,Hannah White,8/15/2023,56,Debit Card,1
+Usa,Camera,1181.46,6,7088.76,Melanie Stone,5/21/2024,43,Credit Card,2
+Usa,Headphones,834.65,4,3338.6,Mary Hunter,6/10/2025,58,Paypal,5
+Canada,Laptop,1164.62,4,4658.48,Jacob Henderson,9/18/2023,25,Debit Card,5
+Australia,Camera,718.58,8,5748.64,Mary Glover,6/11/2024,58,Credit Card,3
+Brazil,Tablet,1640.54,7,11483.78,Kaylee Ponce,6/20/2025,46,Credit Card,5
+India,Headphones,750.55,1,750.55,Barbara Mcmillan,3/31/2024,43,Credit Card,5
+Japan,Smartphone,445.36,9,4008.24,Hunter Cortez,1/13/2025,43,Wire Transfer,2
+Japan,Laptop,105.89,9,953.01,Amanda Cross,7/25/2024,43,Credit Card,5
+Japan,Headphones,307.69,5,1538.45,Mary Garcia,8/26/2024,43,Credit Card,4
+India,Smartwatch,983.15,4,3932.6,Richard Patel,7/17/2024,43,Cash,3
+France,Tablet,919.28,5,4596.4,Brad Hall,4/2/2025,43,Credit Card,4
+Usa,Tablet,1722.54,7,12057.78,Lindsay Estrada,9/29/2024,43,Paypal,2
+Canada,Headphones,1409.95,5,7049.75,Joshua Sullivan,1/2/2025,43,Cash,4
+France,Headphones,944.38,7,6610.66,Richard Dudley,3/20/2024,21,Credit Card,2
+China,Laptop,1644.65,7,11512.55,Gregory Smith,5/7/2025,32,Cash,2
+France,Tablet,1712.61,9,15413.49,Laurie Figueroa,11/15/2024,36,Cash,2
+Uk,Smartwatch,769.83,8,6158.64,Jay Shelton,8/26/2024,45,Credit Card,4
+Australia,Laptop,624.9,9,5624.1,Joshua Buchanan Phd,5/13/2024,35,Wire Transfer,3
+Australia,Tablet,273.24,10,2732.4,Tamara Barron,11/3/2023,51,Paypal,1
+India,Headphones,1142.09,4,4568.36,Justin Johnson,11/25/2023,43,Cash,2
+France,Smartwatch,1710.06,2,3420.12,Robin Martinez,1/22/2025,43,Paypal,1
+Uk,Smartwatch,283.66,3,850.98,Cynthia Mann,5/3/2024,31,Credit Card,2
+Australia,Smartwatch,552.73,7,3869.11,Jonathan Barnes,11/29/2024,43,Paypal,2
+France,Tablet,1730.69,5,8653.45,Mrs. Ariel Blair,5/13/2024,43,Debit Card,5
+China,Headphones,409.94,4,1639.76,Veronica Davis,1/31/2025,43,Debit Card,3
+Usa,Smartwatch,813.11,4,3252.44,Brittany Bernard,3/13/2025,45,Wire Transfer,2
+Australia,Headphones,208.58,2,417.16,Deborah Duncan,2/24/2024,43,Cash,5
+India,Laptop,1010.39,5,5051.95,Richard Cisneros,3/10/2024,43,Cash,2
+Brazil,Smartphone,1216.87,7,8518.09,Crystal Thomas,9/20/2024,43,Cash,3
+Japan,Laptop,319.51,2,639.02,Erin Singleton,10/7/2024,43,Wire Transfer,3
+Usa,Smartphone,318.2,10,3182,Natasha Taylor,12/6/2024,27,Debit Card,3
+Japan,Camera,193.41,8,1547.28,Patricia Williams,8/22/2024,46,Wire Transfer,2
+Japan,Headphones,1871.15,2,3742.3,Melinda Morgan,10/14/2023,66,Cash,2
+Germany,Camera,1272.1,10,12721,David Nicholson,7/29/2025,43,Credit Card,2
+Germany,Smartwatch,1379.96,10,13799.6,Tiffany Parker,6/28/2025,41,Credit Card,4
+China,Tablet,1528.61,4,6114.44,Eric Cooke,8/4/2023,43,Wire Transfer,5
+Japan,Tablet,1861.43,6,11168.58,Jody Thompson,6/28/2024,43,Cash,5
+Australia,Camera,198.31,10,1983.1,Meagan Thomas,2/16/2025,43,Cash,2
+Japan,Camera,1291.09,2,2582.18,Michael Phillips,2/15/2025,43,Credit Card,2
+China,Laptop,507.65,8,4061.2,Amanda Jones,5/11/2024,43,Wire Transfer,3
+Germany,Headphones,530.93,5,2654.65,Evelyn Gentry,1/9/2025,43,Cash,3
+Uk,Smartwatch,1192.85,8,9542.8,Tara Garcia,4/12/2025,69,Wire Transfer,5
+Canada,Camera,327.18,6,1963.08,Crystal Blackwell,12/21/2023,43,Debit Card,2
+Usa,Headphones,1440.58,7,10084.06,Amanda Chen,10/3/2023,21,Credit Card,2
+Usa,Smartphone,1175.69,7,8229.83,Gina Smith,1/26/2024,43,Debit Card,2
+Australia,Smartwatch,1312.01,2,2624.02,Thomas Morrison,9/3/2024,43,Credit Card,3
+Australia,Tablet,250.43,8,2003.44,Kimberly Baker,8/19/2023,43,Debit Card,5
+Japan,Smartphone,1825.37,2,3650.74,Cynthia Bryant,8/4/2024,23,Credit Card,2
+Germany,Laptop,586.04,3,1758.12,Shelly Alexander,5/22/2025,43,Debit Card,2
+Japan,Tablet,1980.44,2,3960.88,Alexander Lucas,1/31/2024,33,Paypal,5
+Uk,Camera,1253.32,10,12533.2,Danielle Davis,11/15/2023,55,Credit Card,2
+Canada,Headphones,1607.4,8,12859.2,Danny Delgado,6/15/2025,51,Credit Card,4
+France,Camera,1508.43,5,7542.15,Mary Castillo,8/29/2023,43,Wire Transfer,3
+Australia,Tablet,1882.41,3,5647.23,Deanna Davis,11/10/2024,43,Credit Card,3
+Uk,Smartphone,1355.02,8,10840.16,Sheryl Martinez,7/15/2024,69,Cash,3
+Japan,Camera,1286.52,3,3859.56,Antonio Moore,12/13/2024,43,Debit Card,1
+India,Smartphone,1903.2,8,15225.6,Kevin Sandoval,3/22/2025,43,Debit Card,1
+Uk,Laptop,379.2,3,1137.6,Anthony Wilson,1/29/2024,27,Cash,2
+Uk,Headphones,377.96,3,1133.88,Lori Daniels,7/14/2024,23,Wire Transfer,2
+Australia,Camera,1620.51,7,11343.57,Eric Salinas,10/27/2024,43,Debit Card,5
+Japan,Tablet,58.64,4,234.56,Matthew Moore,12/3/2023,38,Credit Card,2
+India,Laptop,769.41,2,1538.82,Gregory Garza,3/4/2025,64,Debit Card,2
+India,Tablet,756,3,2268,Todd Graham,12/26/2024,31,Credit Card,2
+Australia,Camera,578.87,9,5209.83,Tammy Roberts,10/29/2024,43,Debit Card,5
+Canada,Headphones,835.35,5,4176.75,Monica Hanna,5/20/2025,43,Cash,3
+France,Tablet,700.84,7,4905.88,Hannah Johnston,6/20/2024,60,Cash,4
+Brazil,Tablet,1752.67,4,7010.68,Jessica Rice,12/23/2024,52,Debit Card,2
+France,Tablet,1767.86,9,15910.74,Heather Schmidt,2/4/2025,43,Wire Transfer,4
+Germany,Smartwatch,466.12,4,1864.48,Jorge Bell,3/5/2024,22,Debit Card,2
+Brazil,Headphones,1843.48,6,11060.88,Lisa Carter,9/23/2024,31,Credit Card,5
+India,Smartwatch,1301.99,1,1301.99,Mary Woodward,3/20/2025,43,Credit Card,3
+Brazil,Camera,718.34,3,2155.02,Alison Brown,6/16/2025,43,Credit Card,3
+Uk,Smartwatch,562.73,9,5064.57,Amy Long,10/7/2023,39,Wire Transfer,4
+Australia,Smartphone,1336.66,4,5346.64,Susan Neal,3/8/2024,43,Debit Card,5
+Usa,Smartphone,1096.08,7,7672.56,Erin Rivers,4/25/2024,48,Wire Transfer,1
+Uk,Smartphone,329.15,4,1316.6,Ann Larsen,4/15/2024,19,Cash,1
+Australia,Smartwatch,422.67,4,1690.68,Stephanie Farmer,7/1/2024,33,Credit Card,3
+Australia,Camera,1504.88,8,12039.04,Brian Ayers,4/20/2025,43,Credit Card,4
+Brazil,Smartphone,1287.48,4,5149.92,Deanna Smith,3/8/2025,63,Wire Transfer,2
+Australia,Laptop,1506.5,5,7532.5,Stacey Pearson,3/19/2024,43,Wire Transfer,5
+India,Camera,143.54,9,1291.86,Lauren Conley,11/24/2024,43,Debit Card,1
+Germany,Camera,1443,5,7215,Timothy Mitchell,7/6/2024,38,Wire Transfer,2
+Australia,Camera,1624.76,4,6499.04,Brent Norman,2/25/2024,51,Wire Transfer,2
+China,Laptop,350.2,5,1751,Elizabeth Hogan,12/25/2024,43,Wire Transfer,2
+France,Tablet,105.04,7,735.28,Lisa Moore,5/31/2025,35,Credit Card,1
+France,Headphones,1623.31,5,8116.55,Laura Carter,9/7/2023,43,Debit Card,5
+France,Smartwatch,1388.86,7,9722.02,Maria Nolan,4/4/2024,54,Wire Transfer,3
+Germany,Headphones,597.81,10,5978.1,Robert Houston,11/6/2023,43,Paypal,5
+China,Camera,263.64,4,1054.56,Richard Dean,8/10/2024,56,Cash,1
+China,Smartwatch,1528.77,8,12230.16,John Aguirre,6/1/2024,57,Debit Card,1
+Uk,Smartwatch,1033.62,1,1033.62,Melissa Owens,11/27/2023,65,Debit Card,5
+China,Smartwatch,808.64,3,2425.92,Pamela Hudson,2/8/2025,69,Paypal,2
+Uk,Smartwatch,613.96,6,3683.76,Elizabeth Kirk,12/30/2023,43,Wire Transfer,5
+France,Laptop,159.58,9,1436.22,Kevin Baker,1/14/2024,43,Debit Card,2
+Uk,Camera,433.66,3,1300.98,Miss Tiffany Morris Md,4/14/2024,37,Cash,4
+Germany,Headphones,408.92,5,2044.6,Fernando Clark,12/6/2024,30,Debit Card,5
+Brazil,Headphones,144.98,9,1304.82,David Reed,10/26/2023,43,Cash,3
+China,Laptop,1099.96,3,3299.88,Heather Carlson Dds,4/30/2025,43,Cash,2
+China,Tablet,1560.32,6,9361.92,Rebecca Thomas,1/27/2024,37,Paypal,1
+Brazil,Tablet,1295.09,5,6475.45,Natalie Vargas,2/14/2025,43,Debit Card,3
+Australia,Headphones,1394.65,5,6973.25,Diane Green,12/10/2023,43,Credit Card,3
+Usa,Tablet,949.35,9,8544.15,Nicole Roman,6/6/2024,43,Wire Transfer,2
+China,Smartwatch,785.11,2,1570.22,Brenda Riddle,8/10/2024,22,Cash,3
+Australia,Smartphone,1456.84,4,5827.36,Lisa Gibbs,7/27/2024,62,Wire Transfer,3
+Uk,Camera,1049.95,10,10499.5,Craig Fischer,9/3/2023,43,Cash,2
+Canada,Smartwatch,977.13,6,5862.78,Jasmine Stewart,1/12/2024,43,Cash,2
+Brazil,Headphones,1924.31,2,3848.62,Julie Turner,3/28/2025,43,Cash,2
+Japan,Laptop,971.17,6,5827.02,Penny Garcia,3/8/2025,69,Credit Card,2
+India,Tablet,1718.31,1,1718.31,Nicole Luna,7/13/2025,43,Debit Card,4
+Japan,Tablet,1187.37,4,4749.48,Pamela Davidson,2/9/2024,43,Cash,2
+Canada,Tablet,601.41,5,3007.05,Jeffery Villa,10/12/2024,43,Debit Card,1
+Australia,Tablet,1916.39,2,3832.78,Katelyn Brown,8/10/2024,43,Credit Card,4
+India,Laptop,1473.69,4,5894.76,Robin Lloyd,2/8/2025,43,Wire Transfer,5
+Australia,Camera,1395.54,6,8373.24,Christine Wallace,6/7/2024,62,Cash,3
+China,Smartphone,1299.96,7,9099.72,Julie Morrow,2/3/2025,43,Credit Card,5
+Usa,Tablet,1239.16,1,1239.16,Peter Harris,8/7/2024,25,Credit Card,5
+Germany,Tablet,150.23,7,1051.61,Laura Lee,8/3/2024,43,Wire Transfer,4
+India,Smartphone,169.57,6,1017.42,Johnny Phelps,10/23/2024,49,Wire Transfer,3
+India,Headphones,1800.92,2,3601.84,John Miranda,5/2/2024,43,Wire Transfer,4
+Usa,Camera,1759.41,2,3518.82,Lindsay Alvarez,2/27/2024,22,Credit Card,5
+Usa,Headphones,1076.32,1,1076.32,Melissa Thompson,8/17/2024,19,Credit Card,2
+Uk,Smartwatch,497.48,6,2984.88,Samantha Sherman,2/25/2025,43,Credit Card,2
+Japan,Headphones,554.98,9,4994.82,Emily Brown,1/31/2025,51,Cash,1
+Usa,Tablet,1980.04,7,13860.28,Brandon Hill,8/28/2024,43,Paypal,2
+China,Smartwatch,491.12,7,3437.84,Megan Taylor,5/9/2025,43,Cash,2
+Australia,Smartphone,1079.56,3,3238.68,Cynthia Malone,9/3/2024,45,Credit Card,2
+Canada,Smartwatch,1415.85,9,12742.65,Kyle Johnston,11/16/2024,54,Credit Card,3
+China,Camera,1657.74,2,3315.48,Angela Hanson,4/8/2025,43,Debit Card,1
+Germany,Smartphone,952.9,10,9529,Micheal Jackson,9/27/2023,43,Cash,5
+Usa,Tablet,964.64,5,4823.2,Mrs. Julia Thomas,8/18/2024,43,Paypal,4
+Australia,Tablet,1644.96,8,13159.68,Benjamin Jacobs,8/2/2024,40,Paypal,5
+France,Tablet,1640.96,2,3281.92,Stephen Ramos,1/8/2025,36,Wire Transfer,1
+Germany,Headphones,350.15,7,2451.05,Andrew Watson,10/28/2024,24,Wire Transfer,5
+India,Smartwatch,1198.09,5,5990.45,Emily Nguyen,9/29/2024,31,Wire Transfer,1
+Uk,Camera,873.7,3,2621.1,Michael Turner,3/28/2024,46,Cash,3
+Uk,Laptop,1481.34,7,10369.38,Curtis Lewis,2/24/2024,43,Cash,4
+Brazil,Laptop,683.6,6,4101.6,Timothy Mcdonald,9/14/2023,19,Paypal,5
+Brazil,Laptop,1079.04,5,5395.2,Brianna Kemp,7/28/2024,70,Paypal,4
+China,Tablet,1672.09,5,8360.45,Mark Novak,7/20/2024,43,Paypal,4
+Japan,Laptop,1034.17,2,2068.34,Kylie Chavez,3/17/2025,70,Cash,2
+Germany,Headphones,817.06,10,8170.6,David Gray,5/30/2024,56,Cash,3
+France,Laptop,1806.47,5,9032.35,Richard Berger,9/29/2024,43,Paypal,3
+Japan,Tablet,947.16,9,8524.44,Brent Webb,12/10/2024,68,Wire Transfer,5
+France,Smartphone,1980.63,2,3961.26,Brandon Roberts,11/23/2024,28,Credit Card,5
+Usa,Laptop,1910.59,4,7642.36,Zachary Hughes,11/10/2024,43,Cash,4
+Usa,Smartwatch,985.42,9,8868.78,Jennifer Wall,8/3/2024,20,Cash,1
+China,Smartphone,1637.85,3,4913.55,Andrew Soto,7/23/2024,43,Cash,1
+India,Tablet,837.45,9,7537.05,Charles Rodriguez,1/28/2025,55,Wire Transfer,3
+Brazil,Tablet,1934.95,8,15479.6,Michael Mendoza,10/12/2023,46,Wire Transfer,5
+Japan,Camera,1739.4,6,10436.4,April Lee,12/2/2023,43,Credit Card,4
+France,Laptop,1711.52,3,5134.56,Colleen Sanders,2/28/2025,43,Cash,3
+Australia,Tablet,52.88,8,423.04,Richard Cooper,3/10/2024,65,Wire Transfer,3
+Uk,Headphones,140.96,7,986.72,Jennifer Hughes,11/9/2023,43,Debit Card,5
+France,Camera,1461.92,3,4385.76,Angela Hicks,12/20/2023,41,Credit Card,5
+China,Tablet,500.07,4,2000.28,Steve Mendoza,9/6/2023,48,Debit Card,5
+Japan,Tablet,886.4,5,4432,Jason Johnson,3/21/2024,43,Wire Transfer,3
+China,Camera,56.76,2,113.52,Gloria Dunn,4/6/2025,43,Wire Transfer,2
+France,Tablet,1322.17,3,3966.51,Allison Brown,8/23/2024,42,Wire Transfer,3
+Germany,Laptop,1763.86,6,10583.16,Michelle Wilkins,6/16/2024,29,Wire Transfer,3
+Uk,Camera,867.29,5,4336.45,Gregory Cummings,12/20/2024,43,Debit Card,2
+Uk,Laptop,744.79,6,4468.74,Thomas Davidson,9/24/2023,43,Credit Card,5
+Japan,Smartphone,571.05,7,3997.35,Timothy Cain,7/14/2024,43,Credit Card,4
+Usa,Laptop,1427.79,2,2855.58,Victor Alvarez,4/6/2025,43,Credit Card,2
+France,Smartphone,1632.09,1,1632.09,Kathleen Pugh,5/13/2025,43,Wire Transfer,2
+Canada,Headphones,1577.58,4,6310.32,Christopher Cox,2/28/2024,29,Credit Card,2
+Germany,Camera,1792.8,2,3585.6,William Freeman,7/9/2025,29,Paypal,4
+China,Tablet,519.23,4,2076.92,Jill Goodwin,7/26/2024,68,Debit Card,2
+Usa,Smartphone,1285.68,4,5142.72,Tonya Ramirez,7/30/2025,30,Cash,1
+France,Laptop,1199.57,2,2399.14,Jennifer Randall,12/23/2023,43,Credit Card,2
+Australia,Smartwatch,406.97,3,1220.91,Sarah Cooper,8/3/2023,24,Paypal,5
+Germany,Smartwatch,1180.52,3,3541.56,Aaron Thomas,4/20/2025,65,Credit Card,4
+Uk,Laptop,854.9,1,854.9,Martin Fisher,1/23/2024,47,Paypal,2
+China,Headphones,1107.35,6,6644.1,Susan Pham,12/16/2024,43,Cash,4
+Brazil,Tablet,224.44,1,224.44,Scott Myers,1/8/2024,43,Cash,2
+Canada,Laptop,889.41,10,8894.1,Robert Jones,1/21/2024,36,Cash,4
+Brazil,Smartphone,1309.03,6,7854.18,Ethan Higgins,9/29/2024,20,Credit Card,5
+India,Smartwatch,930.03,10,9300.3,Claudia Woodard,5/12/2024,43,Credit Card,2
+France,Laptop,1902.97,6,11417.82,Robert Hernandez,3/17/2024,44,Debit Card,3
+Uk,Smartphone,749.64,4,2998.56,Ryan Wood,12/12/2023,19,Credit Card,3
+Germany,Laptop,1060.43,7,7423.01,Ryan Kelly,5/6/2024,43,Paypal,4
+Canada,Tablet,1013.51,2,2027.02,Tina Huerta,3/19/2025,43,Cash,2
+Germany,Smartwatch,883.27,2,1766.54,Justin Boyle,3/4/2025,20,Credit Card,4
+Canada,Smartwatch,783.08,5,3915.4,Robert Davidson,2/8/2025,69,Paypal,3
+France,Smartwatch,1731.93,3,5195.79,Joe Gallegos,12/24/2023,43,Wire Transfer,2
+Australia,Tablet,714.88,1,714.88,Daniel Carpenter,10/18/2024,68,Wire Transfer,2
+Germany,Laptop,1446.7,4,5786.8,Frank Welch Md,8/26/2023,43,Credit Card,4
+China,Camera,163.49,10,1634.9,Michael Wilson,12/8/2023,38,Cash,2
+Germany,Tablet,583.45,3,1750.35,Felicia Sims,1/20/2024,43,Paypal,2
+Uk,Camera,1854.41,8,14835.28,Jessica Hebert,3/5/2024,43,Cash,2
+Germany,Tablet,533.72,5,2668.6,Jeffrey Porter,3/30/2024,43,Wire Transfer,3
+Australia,Laptop,1529.58,7,10707.06,Abigail Mclean,10/16/2024,60,Debit Card,4
+India,Laptop,1881.55,1,1881.55,Lisa Clark,8/30/2023,43,Paypal,1
+China,Camera,113.47,9,1021.23,Susan Miller,4/17/2025,25,Debit Card,5
+Japan,Tablet,1461.67,8,11693.36,Cheryl James,4/13/2024,43,Debit Card,4
+Usa,Tablet,756.51,6,4539.06,James Haney,5/21/2024,43,Credit Card,2
+Usa,Laptop,1309.78,2,2619.56,Jasmine Gonzales,7/17/2025,29,Paypal,1
+Japan,Tablet,1925.7,5,9628.5,Bryan Shaw,6/2/2025,61,Cash,5
+Brazil,Tablet,231.38,5,1156.9,Mark White,11/1/2024,63,Debit Card,4
+Australia,Camera,1854.09,8,14832.72,Scott Miller,12/17/2023,43,Debit Card,2
+Australia,Tablet,823.17,2,1646.34,Gregory Contreras,12/17/2024,43,Credit Card,4
+Japan,Camera,367.52,3,1102.56,Elizabeth Beasley,6/9/2024,43,Credit Card,2
+Canada,Smartwatch,978.23,3,2934.69,Lydia Campbell,5/22/2024,43,Credit Card,4
+India,Camera,1666.56,2,3333.12,Bobby Cook,10/6/2024,43,Debit Card,3
+France,Smartphone,1649.09,10,16490.9,Tara Esparza,3/22/2025,59,Wire Transfer,1
+Uk,Laptop,249.87,1,249.87,Brittany Warner,3/30/2024,43,Cash,3
+Brazil,Tablet,1190.42,6,7142.52,Paul Cooper Jr.,4/22/2025,31,Wire Transfer,3
+Australia,Headphones,1739.57,7,12176.99,Ashley Aguilar,3/14/2025,21,Paypal,3
+Germany,Laptop,1254.44,1,1254.44,Amanda Lewis,10/23/2023,43,Cash,5
+China,Laptop,1558.46,3,4675.38,Janet Villarreal,9/14/2024,43,Credit Card,4
+Australia,Laptop,420.08,8,3360.64,Caitlin Mann,5/5/2024,43,Wire Transfer,5
+Uk,Laptop,1555.61,9,14000.49,Jonathan Allen,1/18/2024,68,Cash,3
+India,Smartwatch,896.5,4,3586,Lee Silva,10/29/2024,18,Wire Transfer,2
+Canada,Smartphone,1207.96,2,2415.92,Melissa Moran,4/27/2024,49,Paypal,2
+China,Smartwatch,594.86,1,594.86,Joshua Atkins,7/4/2025,36,Wire Transfer,4
+India,Headphones,800.55,8,6404.4,Gary Richardson,8/27/2024,40,Debit Card,2
+Usa,Headphones,132.89,6,797.34,Jackson Woodward,9/9/2024,61,Paypal,4
+Australia,Camera,331.49,1,331.49,Anthony Ramirez,5/22/2025,43,Wire Transfer,5
+Usa,Headphones,788.56,8,6308.48,Cody Rivera,11/6/2024,43,Wire Transfer,1
+Usa,Laptop,944.65,1,944.65,Charles Edwards,2/8/2024,67,Credit Card,2
+Germany,Camera,1364.35,3,4093.05,John Thomas,3/21/2024,28,Paypal,2
+Usa,Headphones,1470.84,4,5883.36,Deborah Velazquez,9/2/2023,53,Wire Transfer,2
+France,Smartwatch,1704.96,1,1704.96,Eric Castillo,12/13/2024,61,Paypal,4
+Uk,Tablet,1694.53,5,8472.65,Emily Johnson,9/21/2023,34,Paypal,3
+Canada,Smartphone,1777.72,8,14221.76,Richard Miranda,10/18/2023,43,Debit Card,2
+Germany,Smartphone,1038.93,8,8311.44,Barbara Richardson,3/26/2024,43,Paypal,5
+France,Headphones,528.5,3,1585.5,Miguel Bridges,8/16/2024,43,Credit Card,3
+India,Smartwatch,1027.28,1,1027.28,Heather Rivas,10/5/2023,24,Cash,1
+Germany,Tablet,1309.67,10,13096.7,Ashley Henderson,8/16/2023,43,Debit Card,3
+India,Laptop,168.58,8,1348.64,Nicole Jordan,7/14/2024,26,Debit Card,1
+Uk,Camera,734.09,5,3670.45,Grant Hamilton,2/13/2025,43,Debit Card,4
+Brazil,Camera,1427.72,6,8566.32,Kimberly Hampton,12/26/2024,43,Debit Card,4
+India,Smartwatch,352.63,1,352.63,Tracy Fischer,2/24/2025,43,Credit Card,2
+China,Tablet,673.98,10,6739.8,Stephanie Stafford,10/6/2023,43,Wire Transfer,1
+China,Smartwatch,1327.72,6,7966.32,Shannon Gaines,11/2/2023,43,Credit Card,4
+India,Tablet,1738.43,10,17384.3,Joshua Garcia Dvm,1/6/2025,28,Credit Card,2
+Japan,Camera,1923.48,4,7693.92,Kevin Vincent,10/6/2023,43,Debit Card,4
+Germany,Smartphone,223.06,9,2007.54,Kathryn Johnson,7/21/2024,20,Credit Card,2
+Usa,Tablet,165.68,2,331.36,Stacey Fitzgerald Dds,9/16/2024,43,Cash,2
+France,Laptop,100.64,1,100.64,Judith Smith,7/2/2025,24,Debit Card,2
+China,Headphones,1144.97,3,3434.91,Diana Wright,8/29/2023,24,Wire Transfer,3
+Usa,Smartphone,1065.64,1,1065.64,Angela Hill,4/7/2025,43,Debit Card,3
+Brazil,Smartwatch,1708.54,6,10251.24,Deborah Baker,11/11/2023,45,Debit Card,3
+Canada,Smartphone,1224.39,7,8570.73,Kimberly Salazar,12/26/2024,43,Credit Card,2
+Australia,Smartphone,1577.17,3,4731.51,Ann Freeman,1/9/2025,60,Cash,4
+Germany,Laptop,1554.58,5,7772.9,Jordan Reilly,11/7/2024,43,Credit Card,5
+India,Laptop,534.48,10,5344.8,Donna Evans,6/14/2024,43,Wire Transfer,2
+Japan,Camera,1729.57,5,8647.85,Blake Taylor,8/1/2024,34,Cash,2
+Brazil,Camera,1038.31,2,2076.62,Courtney Bennett,10/6/2023,43,Paypal,2
+Usa,Laptop,1863.94,10,18639.4,Tracy Dunn,5/2/2024,20,Cash,5
+China,Tablet,1399.95,4,5599.8,Misty Moreno,1/4/2024,59,Credit Card,2
+Australia,Laptop,779.75,2,1559.5,Jessica Smith,7/30/2024,43,Credit Card,1
+Uk,Headphones,1782.31,6,10693.86,Daniel Hobbs,10/25/2023,30,Wire Transfer,3
+Germany,Tablet,496.41,3,1489.23,Joseph Fleming,7/21/2024,43,Paypal,5
+Australia,Camera,597.33,9,5375.97,Katherine Graham,5/16/2024,52,Wire Transfer,2
+India,Headphones,1175.88,6,7055.28,Richard Davis,7/2/2024,43,Debit Card,1
+Australia,Headphones,1481.34,3,4444.02,Julie Hodge,6/4/2024,43,Credit Card,5
+Uk,Camera,546.37,7,3824.59,Nicolas Moore,10/17/2023,43,Credit Card,2
+Brazil,Headphones,1724.37,6,10346.22,Mandy Martinez,7/10/2025,18,Wire Transfer,1
+Australia,Tablet,883.96,5,4419.8,James Cameron,8/11/2024,43,Debit Card,5
+Germany,Laptop,1816.11,1,1816.11,David Williams,11/27/2024,43,Paypal,1
+Japan,Tablet,741.14,2,1482.28,Melissa Merritt,8/10/2023,43,Credit Card,1
+Brazil,Headphones,187.02,5,935.1,Kristen Roberson,12/9/2023,35,Cash,3
+Germany,Smartwatch,1382.72,3,4148.16,Brandon Huff,8/23/2024,60,Cash,1
+Germany,Laptop,1621.01,10,16210.1,Bruce Lindsey,4/1/2024,44,Paypal,3
+Germany,Tablet,319.66,5,1598.3,Michael Arnold,8/4/2024,49,Wire Transfer,1
+Australia,Headphones,1971.91,9,17747.19,Caleb Sanchez,11/30/2024,34,Paypal,5
+Usa,Smartphone,1899.45,6,11396.7,James Benson,8/4/2024,23,Cash,3
+India,Smartwatch,1408.85,8,11270.8,Eric Simpson,9/9/2023,43,Cash,5
+Brazil,Headphones,1845.07,7,12915.49,Tiffany Welch,5/24/2024,67,Debit Card,5
+Brazil,Smartphone,1481.6,1,1481.6,Mariah Lopez,8/4/2023,43,Paypal,5
+Japan,Tablet,968.15,2,1936.3,Amanda Ballard,1/22/2024,43,Debit Card,5
+Australia,Smartphone,477.21,8,3817.68,Kimberly Adams,9/13/2023,37,Paypal,2
+India,Laptop,374.56,10,3745.6,Robin Ward,11/16/2023,38,Cash,3
+Usa,Camera,1680.29,8,13442.32,Shannon Dominguez,7/8/2025,33,Cash,1
+France,Laptop,1163.02,6,6978.12,Ronnie Thompson,12/11/2023,43,Debit Card,2
+Germany,Tablet,1393.71,8,11149.68,James Winters,3/3/2024,43,Credit Card,2
+Japan,Camera,153.49,1,153.49,Jamie Nelson,6/27/2024,43,Cash,4
+Germany,Smartwatch,1048.61,5,5243.05,Benjamin Reyes,5/20/2024,53,Debit Card,2
+Japan,Tablet,681.04,9,6129.36,Elizabeth Willis,3/19/2025,43,Credit Card,2
+France,Tablet,143.32,8,1146.56,Sally Wright,1/16/2025,48,Cash,3
+Uk,Laptop,1729.36,8,13834.88,Linda Vaughn,6/24/2025,18,Paypal,1
+Japan,Smartwatch,1408.28,2,2816.56,Jamie Mccoy,8/9/2024,43,Debit Card,3
+Uk,Camera,910.44,2,1820.88,Denise Lopez,12/15/2024,56,Debit Card,5
+Usa,Smartwatch,187.34,3,562.02,Matthew Christensen,8/24/2023,43,Debit Card,3
+Brazil,Tablet,1541.25,8,12330,Jessica Conner,1/29/2025,43,Cash,2
+India,Tablet,79.63,7,557.41,Kimberly Pierce,7/24/2024,43,Wire Transfer,2
+Germany,Tablet,246.34,5,1231.7,Sandra Patterson,12/22/2024,43,Credit Card,4
+Brazil,Headphones,1220.47,2,2440.94,Kathleen Smith,12/24/2023,33,Wire Transfer,2
+Australia,Camera,1806.12,9,16255.08,Ryan Bryant,10/9/2024,43,Credit Card,5
+Germany,Headphones,565.25,7,3956.75,Jacob Bryant,4/1/2024,43,Wire Transfer,2
+India,Headphones,90.94,9,818.46,Charles Harris,10/9/2024,43,Paypal,3
+Usa,Tablet,1433.25,4,5733,Renee Wright,2/5/2024,43,Debit Card,3
+Brazil,Tablet,1217.02,2,2434.04,Gina Conley,4/22/2024,34,Debit Card,1
+Uk,Tablet,719.77,8,5758.16,Shelley Stanley,5/30/2025,43,Debit Card,2
+India,Camera,1371.48,4,5485.92,Donald Howard,7/17/2024,20,Cash,2
+India,Smartwatch,1441.97,3,4325.91,Crystal Cobb,2/17/2024,48,Debit Card,2
+Canada,Tablet,1733.53,5,8667.65,Cody Wilson,12/18/2023,42,Debit Card,4
+Canada,Headphones,726.26,10,7262.6,Jennifer Wong,10/9/2024,60,Credit Card,2
+Japan,Headphones,1259.47,1,1259.47,Dawn Clark,1/17/2025,43,Debit Card,5
+Uk,Laptop,1915.76,9,17241.84,Kimberly Green,6/22/2024,43,Wire Transfer,2
+France,Headphones,298.74,9,2688.66,Mr. Jeremy Casey,7/19/2025,48,Wire Transfer,1
+Australia,Tablet,1030,2,2060,Cindy Clark,5/9/2025,58,Credit Card,2
+India,Laptop,1163.84,2,2327.68,Jamie Sloan,1/14/2024,42,Cash,2
+Australia,Smartphone,1037.08,3,3111.24,Sherri Andrade,11/30/2024,43,Debit Card,3
+China,Smartphone,1363.37,6,8180.22,Miss Joy Walker,11/28/2023,43,Cash,1
+Brazil,Camera,104.05,5,520.25,Thomas Kramer,8/22/2023,31,Paypal,4
+Usa,Smartwatch,1407.26,7,9850.82,Kendra Powell,12/28/2023,43,Debit Card,5
+China,Smartwatch,948.87,8,7590.96,Kathryn Crawford,7/22/2024,43,Debit Card,4
+India,Tablet,1537.39,10,15373.9,Samantha Davis,10/5/2023,43,Debit Card,5
+Usa,Laptop,851.27,7,5958.89,Michele Stein,9/13/2024,43,Credit Card,2
+Canada,Smartwatch,1936.27,6,11617.62,Randy Mejia,10/15/2024,47,Cash,3
+France,Tablet,544.14,10,5441.4,Karen Hamilton,10/10/2024,43,Wire Transfer,4
+China,Camera,193.93,6,1163.58,Edwin Acosta,3/5/2025,43,Debit Card,2
+Uk,Headphones,1415.93,8,11327.44,Nancy Smith,9/18/2023,43,Paypal,2
+China,Smartphone,1335.02,9,12015.18,Austin Lopez,2/28/2025,30,Debit Card,5
+Brazil,Laptop,650.22,1,650.22,Krista Crosby,9/17/2024,43,Cash,5
+Canada,Headphones,797.03,2,1594.06,Elizabeth Henderson,8/11/2023,43,Debit Card,2
+India,Smartwatch,1366.07,1,1366.07,Joseph Fox,10/25/2023,43,Wire Transfer,5
+Australia,Laptop,793.41,6,4760.46,Kayla Allison,6/29/2025,43,Debit Card,1
+India,Tablet,127.4,5,637,Alexandra Smith,9/16/2023,43,Cash,4
+France,Headphones,344.7,9,3102.3,Timothy Dudley,1/30/2025,50,Debit Card,4
+Germany,Tablet,838.86,8,6710.88,Kevin Gregory,1/18/2024,43,Paypal,4
+Uk,Smartphone,1066.39,9,9597.51,Elizabeth Villegas,1/14/2024,43,Credit Card,2
+Usa,Smartwatch,330.59,4,1322.36,Allison Oliver,8/14/2024,18,Wire Transfer,3
+China,Camera,411.15,2,822.3,Bianca Chandler,7/7/2025,43,Cash,5
+India,Headphones,505.32,4,2021.28,Maria Jackson,7/5/2024,66,Debit Card,2
+Uk,Laptop,1840.14,4,7360.56,Rodney Rice,2/29/2024,49,Cash,4
+Australia,Laptop,910.89,8,7287.12,Megan Flynn,3/21/2024,40,Cash,3
+Australia,Headphones,419.02,4,1676.08,Benjamin Cardenas,5/13/2024,43,Paypal,2
+Germany,Smartphone,264.76,6,1588.56,Mr. Jacob Glover Phd,12/16/2024,43,Debit Card,2
+Japan,Laptop,567.54,1,567.54,Mary Foley,5/2/2024,43,Paypal,5
+Germany,Smartphone,1386.34,2,2772.68,Edward Webb,7/1/2025,67,Cash,3
+Germany,Smartwatch,1843.17,5,9215.85,Dawn Singleton,10/10/2023,48,Credit Card,2
+Australia,Smartwatch,125.37,3,376.11,Jill Johnson,12/12/2023,43,Credit Card,5
+China,Headphones,1342.9,8,10743.2,Amanda Moore,5/9/2025,54,Credit Card,5
+Australia,Headphones,285.85,9,2572.65,Robin Rogers,10/11/2023,43,Credit Card,2
+Japan,Smartphone,552.5,2,1105,Dr. Natasha Gilbert Phd,6/6/2024,22,Debit Card,1
+China,Smartphone,153.84,3,461.52,Michael Edwards,6/28/2025,59,Debit Card,5
+Uk,Tablet,1484.67,6,8908.02,Sheri Lewis,7/10/2024,21,Credit Card,2
+Brazil,Tablet,568.72,10,5687.2,Phyllis Walker,7/27/2025,37,Debit Card,2
+France,Smartwatch,772.19,10,7721.9,Kimberly Garcia,3/4/2024,42,Debit Card,2
+France,Camera,321.87,4,1287.48,Taylor Faulkner,1/14/2024,43,Credit Card,1
+Uk,Smartwatch,1758.45,9,15826.05,Alicia Harrison,3/28/2025,50,Debit Card,3
+Usa,Laptop,438.84,7,3071.88,Cheryl Gonzalez,3/6/2024,25,Wire Transfer,4
+Canada,Laptop,1344.23,6,8065.38,Dennis Cohen,3/2/2025,69,Cash,4
+China,Smartphone,822.29,8,6578.32,David Griffith,7/17/2025,43,Paypal,2
+India,Tablet,579.54,8,4636.32,Lauren Powell,2/16/2025,43,Paypal,2
+France,Smartphone,615.48,1,615.48,Melissa Joseph,12/16/2024,43,Debit Card,5
+Brazil,Smartphone,1024.97,2,2049.94,Patrick White,7/13/2024,43,Debit Card,3
+India,Camera,1045.23,6,6271.38,Stephen Wright,8/11/2023,43,Paypal,5
+Brazil,Headphones,1954.66,7,13682.62,Brian Ashley,6/11/2024,56,Credit Card,2
+India,Smartphone,1944.85,10,19448.5,Harry Boyd,12/14/2023,19,Wire Transfer,2
+Canada,Smartphone,1936.93,9,17432.37,Jennifer Russell,4/4/2025,43,Wire Transfer,4
+Uk,Smartphone,1477.8,6,8866.8,Sherry Davis,3/16/2025,33,Credit Card,2
+China,Smartwatch,304.46,9,2740.14,Kimberly Johnson,8/10/2024,43,Wire Transfer,3
+France,Laptop,745.9,2,1491.8,Susan Smith,1/4/2024,43,Wire Transfer,4
+Australia,Smartphone,792.79,1,792.79,Justin Watts,6/10/2025,43,Cash,1
+Canada,Laptop,454.28,1,454.28,Frank Johnson,1/31/2025,32,Paypal,3
+Germany,Laptop,1570.65,6,9423.9,Angela Bond,5/16/2024,32,Credit Card,4
+Japan,Smartphone,1656.18,6,9937.08,Kimberly Gibson,2/8/2024,43,Credit Card,2
+Australia,Smartphone,505.66,6,3033.96,Evan Keller,8/26/2024,43,Debit Card,5
+Japan,Tablet,678.58,9,6107.22,Christina Roman,1/5/2024,22,Cash,2
+Japan,Camera,108.47,4,433.88,Eric Lee,7/17/2025,46,Debit Card,2
+India,Smartwatch,65.51,1,65.51,Alexandra Cooper,12/23/2024,55,Debit Card,2
+Uk,Camera,1412.09,3,4236.27,Beth Johnson,8/14/2023,54,Cash,2
+Brazil,Tablet,1608.45,7,11259.15,Jordan Burns,9/8/2023,43,Paypal,5
+India,Laptop,1614.23,7,11299.61,Sandra Lucas,9/16/2024,43,Wire Transfer,2
+Canada,Tablet,819,2,1638,Spencer Calderon,9/7/2024,43,Paypal,2
+Brazil,Camera,971.44,3,2914.32,Isaac Hobbs,8/22/2024,63,Wire Transfer,2
+Australia,Smartwatch,1156.44,3,3469.32,Sonya Miller,3/31/2024,63,Debit Card,2
+India,Smartwatch,1130.23,7,7911.61,Scott Coleman,6/29/2024,43,Debit Card,2
+France,Tablet,98.07,3,294.21,Christopher Hernandez,4/25/2025,43,Cash,2
+Uk,Smartwatch,406.6,4,1626.4,Curtis Wilson,10/20/2024,43,Paypal,2
+China,Tablet,1768.13,8,14145.04,Maureen Scott,7/8/2024,19,Credit Card,1
+India,Laptop,1354.16,8,10833.28,Eric Frost,11/6/2024,43,Debit Card,5
+Canada,Smartphone,512.39,3,1537.17,John Spencer,10/20/2023,43,Credit Card,2
+Usa,Camera,318.88,6,1913.28,Kathleen Mcdaniel,6/3/2025,39,Wire Transfer,2
+China,Laptop,454.59,8,3636.72,Phillip Hebert,1/5/2025,43,Credit Card,3
+India,Smartphone,1096.01,2,2192.02,Sierra Hicks,9/17/2024,43,Debit Card,4
+Germany,Smartwatch,494.39,1,494.39,Chase Ford Dvm,4/9/2025,43,Paypal,3
+Brazil,Smartphone,824.64,7,5772.48,Amanda Gaines,2/12/2025,34,Cash,2
+China,Smartphone,479.62,6,2877.72,Michelle Rojas,9/15/2023,43,Credit Card,2
+Uk,Headphones,1454.38,9,13089.42,Allen Petty,10/2/2024,40,Cash,4
+Usa,Laptop,113.23,2,226.46,Angela Thompson,7/9/2025,35,Credit Card,3
+Uk,Headphones,79.31,3,237.93,Timothy Williams,3/9/2024,20,Debit Card,2
+Australia,Camera,1585.12,5,7925.6,Mary Mckinney,10/5/2024,32,Debit Card,5
+Brazil,Smartphone,860.98,6,5165.88,Jack Roberts,2/15/2024,43,Cash,2
+Germany,Tablet,1675.51,9,15079.59,Dorothy Baker,6/29/2025,33,Credit Card,2
+Germany,Laptop,1900.49,9,17104.41,Jamie Walker,7/26/2025,28,Credit Card,1
+France,Smartwatch,1131.87,6,6791.22,Ashley Martinez,5/7/2025,43,Debit Card,4
+China,Laptop,662.6,3,1987.8,Shane Petersen,1/8/2024,38,Debit Card,1
+Usa,Camera,256.58,9,2309.22,Lisa Henderson,3/7/2024,43,Wire Transfer,2
+China,Smartphone,1059.49,9,9535.41,Jason Sullivan,11/6/2023,35,Paypal,1
+China,Laptop,1518.08,7,10626.56,Alyssa Williams,12/31/2023,32,Paypal,1
+Usa,Tablet,173.04,2,346.08,Lisa Murillo,12/26/2023,58,Wire Transfer,2
+China,Headphones,1430.04,8,11440.32,James Rodriguez,6/25/2024,64,Paypal,5
+India,Camera,1675.73,3,5027.19,Crystal Suarez,8/14/2023,57,Debit Card,4
+Uk,Smartphone,1645.51,7,11518.57,Angelica Everett,3/14/2025,43,Debit Card,2
+Usa,Camera,154.36,3,463.08,Christopher Thomas,2/6/2025,43,Cash,3
+Canada,Camera,908.81,1,908.81,Rebecca Johnson,11/20/2023,50,Credit Card,4
+Usa,Tablet,1835.99,2,3671.98,Natalie Vasquez,3/19/2024,56,Wire Transfer,3
+Usa,Laptop,1581.05,2,3162.1,Sierra Nelson,11/30/2023,39,Cash,3
+Australia,Laptop,1680.12,7,11760.84,Cathy Mosley,5/17/2025,67,Paypal,2
+Germany,Smartwatch,487.99,6,2927.94,Jill Martinez,4/13/2024,68,Credit Card,1
+Canada,Smartwatch,1301.68,9,11715.12,Misty Brown,11/2/2024,36,Cash,2
+Brazil,Headphones,1748.75,9,15738.75,Joshua Dyer,2/12/2024,43,Wire Transfer,4
+China,Laptop,1295.07,10,12950.7,Vanessa Hernandez,12/11/2024,43,Wire Transfer,1
+Usa,Camera,513.6,7,3595.2,Joshua Hall,1/26/2024,43,Debit Card,3
+Germany,Tablet,120.84,2,241.68,Danielle Kim,5/28/2024,43,Paypal,3
+Canada,Camera,598.11,1,598.11,Victoria Phillips,7/12/2024,35,Cash,5
+Germany,Headphones,956.5,3,2869.5,David Wagner,11/15/2023,43,Wire Transfer,1
+Usa,Smartwatch,328,6,1968,Joseph Robertson,7/13/2025,68,Paypal,4
+Japan,Camera,1721.9,2,3443.8,David Nelson,6/14/2025,43,Cash,5
+China,Camera,586.96,7,4108.72,Louis Kent,4/25/2025,32,Debit Card,2
+Usa,Camera,1962.79,4,7851.16,Joseph Owens,5/17/2025,23,Paypal,3
+Usa,Laptop,511.21,10,5112.1,Lisa Patterson,12/17/2023,43,Paypal,3
+Canada,Smartphone,870.41,6,5222.46,Kevin Shepard,1/8/2025,43,Wire Transfer,4
+Uk,Camera,922.32,1,922.32,Zachary Gray,2/28/2024,43,Cash,2
+Uk,Tablet,362.94,5,1814.7,Pamela Alvarez,8/10/2024,43,Credit Card,2
+Germany,Smartwatch,1521.87,5,7609.35,Charles Collins,2/20/2024,53,Debit Card,4
+Brazil,Smartphone,334.43,3,1003.29,Alice Osborn,7/4/2025,43,Debit Card,2
+Australia,Camera,370.84,8,2966.72,Carrie Moreno,11/9/2024,43,Debit Card,3
+Usa,Laptop,993.44,8,7947.52,Kevin Thomas,5/31/2024,43,Cash,1
+Germany,Headphones,1182.84,2,2365.68,Emily Garza,9/18/2024,52,Debit Card,1
+Japan,Laptop,1720.63,2,3441.26,Alexa Collins,2/17/2024,43,Wire Transfer,3
+Germany,Smartphone,58.59,5,292.95,Lucas Nunez,7/28/2025,43,Cash,2
+Japan,Camera,1494.58,2,2989.16,Ashlee Patton,7/26/2025,18,Wire Transfer,4
+Germany,Headphones,534.54,2,1069.08,Joseph Pope,7/29/2024,43,Paypal,2
+Australia,Smartwatch,68.11,7,476.77,Carrie Young,6/29/2024,43,Paypal,5
+Australia,Smartwatch,452.53,2,905.06,Russell Patel,12/1/2023,43,Cash,4
+India,Smartphone,1038.63,9,9347.67,Nicholas Miller,9/8/2023,43,Credit Card,1
+Usa,Camera,1433.43,3,4300.29,Alexis Vargas,11/16/2023,37,Wire Transfer,2
+France,Tablet,1429.37,4,5717.48,Courtney Jenkins,2/2/2024,43,Paypal,2
+Japan,Laptop,876.26,8,7010.08,Jesus Crawford,11/9/2023,43,Cash,1
+France,Camera,992.64,4,3970.56,Ms. Ashley Foster Dds,3/1/2025,30,Paypal,2
+Brazil,Tablet,434.58,3,1303.74,Kimberly Lewis,10/21/2023,20,Credit Card,1
+Canada,Tablet,630.24,4,2520.96,Shelia Sullivan,10/18/2024,43,Paypal,2
+China,Smartwatch,1055.01,7,7385.07,Rachel Walker,2/15/2025,43,Cash,5
+India,Smartwatch,1424.29,8,11394.32,John Williams,5/13/2024,43,Wire Transfer,1
+China,Smartphone,1574.22,2,3148.44,Rebecca Hull,2/9/2024,43,Paypal,5
+Germany,Laptop,524.42,1,524.42,Cody Olsen,2/23/2024,66,Paypal,1
+Brazil,Smartwatch,213.88,8,1711.04,Brady Saunders,7/17/2025,43,Paypal,1
+France,Camera,1069.08,5,5345.4,Shelly Gill,10/17/2023,56,Cash,1
+Germany,Camera,541.92,10,5419.2,Jorge Stewart,11/30/2023,43,Debit Card,4
+France,Smartwatch,102.66,4,410.64,James Green,5/26/2024,43,Debit Card,2
+Australia,Smartwatch,1290.01,3,3870.03,Michelle Scott,3/2/2025,43,Credit Card,2
+China,Smartwatch,1022.13,5,5110.65,Angela Marquez,5/21/2025,43,Wire Transfer,5
+Japan,Headphones,1896.45,6,11378.7,Elizabeth Russell,12/12/2024,43,Wire Transfer,2
+Japan,Smartphone,385.23,5,1926.15,Jose Moore,5/28/2025,43,Wire Transfer,5
+Brazil,Camera,1094.95,6,6569.7,Dr. Michael Bush,10/10/2024,46,Wire Transfer,1
+Usa,Smartwatch,741.63,9,6674.67,Erica Christensen,11/22/2023,26,Wire Transfer,1
+India,Smartwatch,1130,9,10170,Anita Park,10/16/2023,43,Debit Card,2
+Australia,Headphones,1814.61,5,9073.05,Krystal Gentry,8/1/2024,43,Wire Transfer,2
+Australia,Laptop,1545.55,8,12364.4,Brian Weber,6/1/2025,43,Debit Card,2
+India,Laptop,1291.88,6,7751.28,Brenda Larson Phd,2/2/2024,43,Credit Card,3
+Canada,Laptop,492.11,5,2460.55,William Schroeder,6/25/2025,70,Wire Transfer,4
+China,Tablet,462.01,5,2310.05,Eric Clarke,3/17/2024,26,Debit Card,5
+India,Smartphone,1178.35,5,5891.75,Jeffrey Chang,11/15/2023,47,Debit Card,5
+Australia,Headphones,979.01,2,1958.02,Anthony Robles,12/8/2023,30,Debit Card,2
+Brazil,Smartwatch,412.53,3,1237.59,Jose Green,6/6/2025,43,Cash,1
+Japan,Smartwatch,685.56,10,6855.6,Stephanie Anderson,2/6/2024,51,Credit Card,1
+Canada,Tablet,759.7,6,4558.2,Kristin Lopez,1/29/2025,56,Wire Transfer,1
+Japan,Smartphone,1685.49,8,13483.92,Rachel Henderson,1/26/2024,60,Wire Transfer,2
+Japan,Smartphone,564.26,8,4514.08,Rebecca Combs,7/5/2024,43,Cash,3
+Brazil,Smartphone,449.62,3,1348.86,Whitney Walker,4/25/2024,23,Cash,1
+France,Tablet,435.76,5,2178.8,Ashley Benson,12/23/2023,43,Credit Card,1
+Japan,Camera,245.09,1,245.09,Sara Peterson,2/25/2024,43,Cash,2
+Uk,Camera,1331.68,9,11985.12,Margaret Grimes,5/4/2025,43,Cash,2
+France,Camera,1865.76,2,3731.52,David Li,7/13/2025,43,Debit Card,2
+France,Tablet,1490.8,3,4472.4,Ashlee Jones,8/23/2023,47,Credit Card,2
+France,Headphones,869.91,7,6089.37,Jennifer Casey,2/3/2024,43,Wire Transfer,4
+Brazil,Smartwatch,1825.79,5,9128.95,Brenda Knight,1/27/2025,58,Credit Card,4
+India,Smartwatch,1691,4,6764,Angela Torres,12/5/2023,43,Debit Card,4
+Germany,Smartwatch,1466.68,1,1466.68,Thomas Clark,12/21/2024,43,Cash,5
+China,Smartphone,664.99,2,1329.98,Paul Arellano,7/10/2025,46,Debit Card,5
+China,Smartphone,1508.87,8,12070.96,Duane Adams,6/13/2025,43,Wire Transfer,2
+Usa,Smartwatch,608.44,8,4867.52,Brandon Howell,8/28/2024,63,Paypal,3
+India,Smartphone,141.36,8,1130.88,Steven Smith,8/18/2023,25,Wire Transfer,1
+China,Laptop,904.64,8,7237.12,Kyle Cruz,8/25/2024,50,Cash,3
+Uk,Smartphone,1574.12,7,11018.84,Robert Dixon,11/10/2023,69,Wire Transfer,3
+China,Camera,783.97,5,3919.85,Mark West,1/12/2024,43,Debit Card,3
+Brazil,Camera,296.88,3,890.64,Traci Vaughn,3/28/2024,43,Wire Transfer,2
+Germany,Tablet,1050.2,9,9451.8,Heather Morales,5/15/2024,43,Credit Card,4
+Uk,Smartwatch,340.33,8,2722.64,Douglas Hooper,9/29/2024,20,Wire Transfer,3
+France,Smartwatch,739.31,4,2957.24,Justin Martin,12/3/2024,49,Credit Card,3
+Germany,Smartwatch,1377.61,2,2755.22,Gary Rodriguez,3/2/2024,30,Debit Card,3
+France,Camera,1147.67,7,8033.69,Elizabeth Gonzalez,1/16/2025,43,Wire Transfer,2
+Usa,Smartwatch,1277.85,1,1277.85,Joseph Cole,12/13/2024,43,Cash,3
+Brazil,Camera,101.04,3,303.12,Tanner Lucas,1/27/2025,43,Wire Transfer,2
+China,Camera,1366.25,5,6831.25,Deborah Walters,2/9/2025,43,Cash,2
+Uk,Tablet,1773.27,6,10639.62,Erin Butler,6/10/2024,34,Cash,1
+Australia,Headphones,1759.01,1,1759.01,Stacy Ochoa,3/23/2025,43,Credit Card,4
+Canada,Tablet,1913.56,1,1913.56,Nicole King,10/21/2024,43,Paypal,4
+France,Smartwatch,1087.16,10,10871.6,Richard Reed,3/31/2024,43,Debit Card,3
+Usa,Camera,1810.2,6,10861.2,Chad Johnston,7/12/2024,43,Paypal,3
+Japan,Smartphone,1521.57,2,3043.14,Alison Crawford,7/24/2024,29,Debit Card,4
+Australia,Camera,1311.45,10,13114.5,Anthony Figueroa,6/22/2024,43,Debit Card,3
+India,Smartwatch,1493.61,7,10455.27,Carol Madden,7/26/2025,43,Debit Card,1
+Canada,Smartwatch,1216.21,2,2432.42,Karen Silva,9/15/2024,65,Cash,2
+Uk,Laptop,1196.35,8,9570.8,Amanda Owens,1/5/2024,58,Cash,2
+India,Laptop,1621.41,5,8107.05,Colton Franklin,2/29/2024,43,Cash,5
+Brazil,Smartwatch,1536.37,7,10754.59,Vincent Wright,9/4/2024,25,Credit Card,3
+Germany,Smartphone,480.63,7,3364.41,Travis Mendoza,6/29/2025,50,Wire Transfer,5
+Japan,Headphones,113.28,4,453.12,Dr. Brittany Jones Phd,2/4/2025,39,Debit Card,1
+Uk,Smartphone,380.3,9,3422.7,Linda Smith,2/7/2025,43,Debit Card,5
+Australia,Smartphone,1759.88,3,5279.64,Bridget Morris,12/1/2024,43,Paypal,1
+Australia,Smartphone,1568.35,10,15683.5,Stanley Martinez,1/7/2025,19,Wire Transfer,3
+India,Laptop,1512,8,12096,Steven Aguilar,3/1/2025,43,Debit Card,2
+Brazil,Tablet,1705.7,3,5117.1,Christine Adams,6/21/2025,58,Paypal,1
+Japan,Smartwatch,1483.36,4,5933.44,Mariah Campbell,1/13/2025,43,Credit Card,2
+Usa,Headphones,1645.54,7,11518.78,Traci Turner,2/28/2025,19,Cash,2
+Usa,Smartphone,1153.79,1,1153.79,Jeffery Acosta,7/14/2024,43,Credit Card,4
+Uk,Headphones,1197.76,1,1197.76,Dawn Walls,9/18/2024,55,Paypal,2
+France,Laptop,1661.7,7,11631.9,Ashley Miller,7/12/2024,26,Credit Card,1
+China,Tablet,363.35,5,1816.75,Robert Kirk,1/18/2024,51,Debit Card,2
+Germany,Laptop,180.86,2,361.72,Margaret Richards,3/2/2024,43,Credit Card,2
+India,Smartwatch,107.47,9,967.23,Jennifer Miller,9/13/2023,70,Paypal,2
+Brazil,Smartphone,476.93,6,2861.58,Amanda Boyer,7/1/2025,43,Wire Transfer,3
+Germany,Tablet,850.26,8,6802.08,Nicholas Hayes,10/16/2024,43,Cash,2
+Australia,Smartwatch,1526.18,4,6104.72,Kelly Palmer,1/12/2025,43,Credit Card,2
+France,Smartwatch,1673.09,2,3346.18,Stephanie Rodriguez,6/6/2024,18,Debit Card,2
+Brazil,Smartwatch,1841.25,7,12888.75,Gabrielle Gomez,4/24/2025,43,Credit Card,1
+Usa,Laptop,640.58,8,5124.64,Sarah Davis,7/21/2024,43,Wire Transfer,3
+Japan,Tablet,1133.51,7,7934.57,Brooke Porter,10/5/2023,43,Paypal,4
+Uk,Laptop,1399.35,6,8396.1,Thomas Edwards,2/23/2025,43,Wire Transfer,5
+China,Smartphone,1903.51,10,19035.1,Jay Walsh,5/1/2025,43,Credit Card,2
+China,Smartphone,443.49,5,2217.45,Maria Smith,5/31/2025,43,Debit Card,5
+Canada,Tablet,1611.27,1,1611.27,Scott Cobb,2/12/2024,48,Debit Card,2
+India,Camera,92.5,10,925,Marisa Brewer,8/6/2023,24,Debit Card,2
+France,Smartphone,134.63,10,1346.3,Tamara Burgess,2/29/2024,43,Debit Card,4
+Canada,Smartphone,765.87,4,3063.48,Jesse Arnold,8/20/2023,43,Paypal,2
+Australia,Tablet,1469.51,2,2939.02,Susan Powell,3/25/2025,43,Paypal,3
+Uk,Headphones,530.09,9,4770.81,Maureen Morgan,6/14/2024,31,Cash,2
+Australia,Camera,1727.83,7,12094.81,Lawrence Rice,10/6/2023,39,Cash,2
+Brazil,Smartwatch,983.86,8,7870.88,Jenna Smith,4/6/2025,43,Wire Transfer,1
+Australia,Tablet,1022.68,3,3068.04,Robert Reed,12/25/2023,43,Cash,3
+India,Camera,116.52,8,932.16,Alexander Cuevas,9/17/2024,43,Credit Card,3
+Australia,Smartwatch,756.64,10,7566.4,Amanda Gonzales,4/30/2024,43,Paypal,3
+France,Smartwatch,1588.51,6,9531.06,Beth Hall,7/7/2024,43,Paypal,2
+Japan,Smartphone,1374.47,2,2748.94,David Alvarado,9/8/2023,43,Debit Card,2
+Japan,Smartwatch,1022.5,4,4090,Paul Daniel,9/6/2023,46,Wire Transfer,2
+Uk,Camera,1103.93,5,5519.65,Crystal Reyes,3/9/2024,43,Wire Transfer,2
+India,Tablet,555.93,8,4447.44,Madison Garcia,1/27/2024,43,Cash,3
+Japan,Tablet,687.7,5,3438.5,Sarah Parks,11/5/2024,63,Wire Transfer,5
+Brazil,Headphones,1398.84,2,2797.68,William Powers,1/5/2025,43,Debit Card,2
+Australia,Camera,1731.91,4,6927.64,Paula Williams,6/7/2025,54,Wire Transfer,2
+Australia,Smartphone,623.72,4,2494.88,Amy Harris,2/6/2025,49,Debit Card,4
+France,Smartwatch,1370.57,3,4111.71,Amanda Keller,8/10/2023,24,Cash,1
+France,Laptop,1287.38,8,10299.04,Colleen Bishop,10/20/2023,59,Debit Card,2
+Japan,Laptop,1120.68,9,10086.12,Amber Mosley,2/17/2024,43,Paypal,2
+China,Smartphone,718.06,2,1436.12,Grace Johnson,6/22/2025,29,Cash,5
+Canada,Laptop,1996.66,1,1996.66,Angelica Baker,7/1/2024,43,Paypal,2
+Uk,Camera,701.31,10,7013.1,Danielle Pruitt,8/13/2024,58,Cash,5
+Japan,Headphones,167.16,10,1671.6,Monique Jenkins Md,5/28/2024,43,Paypal,2
+China,Camera,966.85,3,2900.55,Alyssa Gonzalez,2/19/2025,22,Cash,3
+Canada,Laptop,802.6,4,3210.4,Daniel Powell,5/23/2024,43,Cash,3
+Brazil,Smartwatch,1864.87,4,7459.48,Kimberly Durham,11/7/2024,43,Wire Transfer,2
+Australia,Smartphone,1937.84,9,17440.56,Luis Welch,10/20/2024,43,Paypal,5
+Usa,Camera,1118.52,10,11185.2,Patricia Cummings,12/9/2024,27,Cash,2
+Brazil,Camera,1784.48,7,12491.36,Renee Smith,10/18/2024,43,Wire Transfer,4
+India,Tablet,1132.6,3,3397.8,Janice Mclaughlin,12/20/2024,43,Paypal,4
+Germany,Smartwatch,1756.77,1,1756.77,Heather Shaw,7/10/2024,21,Paypal,5
+France,Laptop,1577.83,5,7889.15,Nicholas Dunn,10/24/2023,43,Debit Card,5
+Usa,Tablet,544.48,2,1088.96,Tanya Briggs,6/12/2024,30,Debit Card,4
+Brazil,Smartwatch,295.01,1,295.01,Rhonda Tucker,1/17/2025,43,Debit Card,1
+Usa,Smartphone,1761.74,7,12332.18,Robert Murphy,4/8/2025,69,Cash,1
+Usa,Tablet,53.95,10,539.5,Amber Wood,3/17/2025,61,Cash,4
+Australia,Smartwatch,588.03,10,5880.3,Benjamin Beck,3/18/2024,43,Wire Transfer,1
+India,Smartphone,720.23,4,2880.92,Hayden Wallace,1/23/2025,43,Debit Card,2
+Japan,Camera,1359.82,4,5439.28,Judy Weiss,10/23/2024,65,Cash,4
+Uk,Headphones,529.35,5,2646.75,Keith Brown,7/7/2024,52,Credit Card,2
+France,Tablet,1620.58,1,1620.58,Andrew Williams,9/10/2024,54,Paypal,2
+Uk,Smartphone,149.15,8,1193.2,David Wilkerson,5/3/2024,65,Debit Card,3
+France,Headphones,467.83,8,3742.64,Stephanie Johnson,9/6/2023,39,Cash,1
+Germany,Tablet,272.77,3,818.31,Adam Alvarez,6/26/2025,53,Debit Card,1
+Usa,Headphones,971.29,6,5827.74,Katherine Harding,2/19/2025,43,Paypal,4
+France,Tablet,1337.53,1,1337.53,Barry Parker,4/12/2025,31,Debit Card,2
+France,Laptop,1724.29,7,12070.03,Kenneth Logan,8/24/2023,51,Debit Card,2
+Germany,Smartwatch,1434.85,5,7174.25,Jennifer Reyes,12/23/2024,43,Cash,4
+Canada,Smartphone,333.71,10,3337.1,Olivia Jackson,7/28/2024,43,Credit Card,4
+Japan,Smartphone,578.04,3,1734.12,Andre Martinez,10/10/2024,43,Cash,3
+Usa,Smartwatch,786.81,8,6294.48,Joel Howell,11/1/2024,19,Cash,2
+Canada,Smartphone,808.08,10,8080.8,Dawn Golden,2/21/2024,45,Paypal,2
+France,Tablet,279.95,4,1119.8,Derek Zamora,8/7/2023,43,Debit Card,3
+Australia,Smartwatch,75.33,1,75.33,Arthur Strickland,10/23/2024,69,Debit Card,2
+China,Camera,1593.92,2,3187.84,Kevin Diaz,3/8/2024,43,Credit Card,4
+Germany,Tablet,940.9,9,8468.1,Tonya Mitchell,6/6/2024,43,Debit Card,3
+India,Smartwatch,885.79,4,3543.16,Duane Bell,11/17/2024,43,Wire Transfer,1
+Australia,Headphones,1327.83,1,1327.83,Carrie Castaneda,7/9/2024,43,Paypal,5
+China,Headphones,1885.01,4,7540.04,Gregory Williams,11/18/2024,69,Debit Card,1
+Japan,Headphones,123.66,9,1112.94,Bonnie Daniel,8/30/2024,40,Cash,2
+China,Smartwatch,1549.1,3,4647.3,Emily Ramos,9/17/2023,43,Paypal,5
+China,Headphones,725.2,4,2900.8,Edward Collins,11/19/2023,26,Credit Card,2
+Australia,Tablet,1120.2,9,10081.8,Whitney Davenport,8/30/2023,51,Debit Card,2
+Canada,Laptop,829.74,4,3318.96,Kyle Escobar,10/29/2023,18,Credit Card,4
+Japan,Camera,1588.13,5,7940.65,Emily Reed,8/7/2024,27,Credit Card,3
+Japan,Smartphone,1271.61,4,5086.44,Colleen Young,9/24/2024,43,Debit Card,1
+Uk,Camera,1357.51,6,8145.06,Sierra Waller,11/2/2024,61,Credit Card,5
+Uk,Tablet,803.08,2,1606.16,Anna Richardson,6/8/2024,49,Paypal,1
+Australia,Smartwatch,206.55,9,1858.95,Crystal Allen,12/13/2023,43,Credit Card,1
+France,Camera,1819.97,5,9099.85,Wendy Bailey,4/4/2024,43,Wire Transfer,2
+China,Smartphone,548.21,1,548.21,Hannah Martin,1/19/2025,37,Cash,3
+France,Headphones,800.47,7,5603.29,Derek Cobb,7/2/2024,43,Wire Transfer,1
+Usa,Smartphone,190.47,8,1523.76,Courtney Simmons,11/8/2023,43,Wire Transfer,1
+Germany,Smartphone,749.93,3,2249.79,Caroline Thomas,6/8/2025,38,Cash,2
+Brazil,Tablet,972.9,2,1945.8,Dr. Terry Gutierrez,5/2/2025,51,Cash,2
+China,Smartphone,712.21,5,3561.05,Bernard Velasquez,12/31/2023,43,Debit Card,3
+Uk,Smartphone,1716.32,8,13730.56,Henry Moran,4/6/2024,37,Credit Card,5
+Japan,Smartwatch,1004.08,3,3012.24,Jessica Hoffman,12/16/2023,43,Paypal,2
+China,Tablet,1853.84,8,14830.72,Jennifer Hatfield,9/7/2024,43,Paypal,3
+China,Smartwatch,1394.08,6,8364.48,Tracey Craig,6/9/2024,70,Credit Card,1
+Australia,Smartwatch,520.13,3,1560.39,Leslie Meadows,5/30/2024,43,Wire Transfer,4
+Australia,Camera,65.66,6,393.96,Tasha Cummings,11/6/2024,43,Cash,2
+Canada,Headphones,322.26,1,322.26,Ryan Bowers,6/2/2024,43,Debit Card,5
+Canada,Headphones,1779.05,9,16011.45,Heather Carlson,6/16/2024,43,Debit Card,1
+Canada,Smartwatch,1214.62,10,12146.2,Laura Griffin,3/22/2024,43,Debit Card,5
+Uk,Camera,1473.45,8,11787.6,Stephanie Martin,3/1/2024,43,Debit Card,4
+Germany,Laptop,749.41,4,2997.64,David Espinoza,10/4/2023,26,Credit Card,3
+Usa,Laptop,1191.47,7,8340.29,Margaret Velasquez,10/17/2024,55,Wire Transfer,5
+Brazil,Camera,457.72,2,915.44,Curtis Scott,11/20/2023,48,Credit Card,2
+China,Laptop,511.2,10,5112,Leah Martin,2/3/2024,43,Cash,2
+Usa,Headphones,1634.47,10,16344.7,Catherine Chen,10/9/2023,58,Debit Card,1
+Usa,Headphones,558.46,4,2233.84,Dylan Norton,2/9/2025,31,Debit Card,5
+China,Camera,265.07,2,530.14,Tiffany Pena,7/18/2024,43,Credit Card,1
+Canada,Camera,715.23,2,1430.46,Harold Stark,5/30/2025,43,Paypal,2
+Uk,Tablet,1755.86,7,12291.02,Richard Moore,4/1/2025,43,Wire Transfer,3
+Germany,Smartwatch,1629.81,5,8149.05,Nicole Gonzalez,5/27/2025,43,Paypal,5
+India,Laptop,497.16,6,2982.96,Ryan Deleon,12/29/2023,43,Debit Card,1
+Uk,Laptop,99.92,5,499.6,Michael Norman,8/24/2024,43,Cash,3
+Brazil,Laptop,494.2,6,2965.2,Joseph Stephenson,3/26/2025,43,Wire Transfer,5
+Canada,Headphones,1286.68,5,6433.4,Tonya Cameron,11/1/2024,43,Wire Transfer,5
+Usa,Smartphone,1524.98,7,10674.86,Gregory Scott,11/22/2024,43,Cash,2
+Uk,Laptop,1130.54,8,9044.32,Amy Huffman,7/19/2024,43,Debit Card,4
+Uk,Camera,548.04,7,3836.28,Paula Mckay,8/20/2024,43,Paypal,2
+Australia,Headphones,1126.28,10,11262.8,Mary Sloan,2/5/2025,26,Cash,1
+Usa,Camera,1365.03,4,5460.12,Samuel Russell,8/13/2023,43,Wire Transfer,4
+Japan,Smartphone,1057.25,3,3171.75,Thomas Winters,9/7/2024,43,Credit Card,3
+Brazil,Laptop,1406.36,2,2812.72,Austin Gray,6/6/2024,27,Cash,4
+Brazil,Camera,417.95,9,3761.55,Barry Stokes,6/9/2025,43,Cash,5
+Japan,Camera,1233.55,9,11101.95,Gabriel Cisneros,9/7/2023,27,Cash,4
+Australia,Smartwatch,1959.13,9,17632.17,Lauren Silva,3/30/2024,43,Credit Card,2
+Usa,Smartphone,330.3,9,2972.7,Brandon Johnson,12/3/2024,43,Debit Card,5
+India,Laptop,847.65,2,1695.3,William Murphy,3/15/2025,43,Paypal,3
+China,Camera,1004.25,10,10042.5,Michael Price,7/2/2025,39,Paypal,4
+Canada,Laptop,983.57,3,2950.71,Andrew Harris,8/18/2023,43,Cash,1
+Australia,Headphones,975.21,6,5851.26,Gerald Anderson,10/17/2024,43,Paypal,2
+Uk,Smartphone,118.19,7,827.33,Amber Williams,1/24/2024,43,Cash,1
+Usa,Tablet,707.75,1,707.75,Paige Lopez,7/30/2024,43,Cash,5
+India,Smartwatch,1942.87,2,3885.74,Lisa Green,8/14/2023,34,Cash,1
+France,Headphones,939.18,2,1878.36,Carmen Carter,8/11/2023,43,Debit Card,1
+Brazil,Smartwatch,1296.44,10,12964.4,Brian Gonzales,3/23/2024,54,Debit Card,1
+Canada,Smartwatch,866.93,1,866.93,Robert Williams,4/14/2024,59,Credit Card,3
+Japan,Headphones,1984.93,3,5954.79,Yolanda Patrick,11/21/2023,48,Paypal,1
+Usa,Laptop,310.03,10,3100.3,Gregory Jimenez,4/19/2025,43,Debit Card,2
+France,Smartphone,252.74,4,1010.96,Samuel Rose,6/20/2024,43,Wire Transfer,2
+Japan,Smartphone,1457.51,2,2915.02,Meredith Cruz,12/26/2023,43,Wire Transfer,2
+Usa,Laptop,1736.1,4,6944.4,Joshua Warner,10/17/2023,42,Debit Card,4
+Usa,Camera,1409.12,7,9863.84,James Smith,11/19/2023,61,Wire Transfer,4
+Australia,Smartphone,1837,5,9185,Barbara Moore,3/19/2025,31,Credit Card,4
+France,Smartwatch,713.46,9,6421.14,Joan Thomas,6/23/2024,43,Wire Transfer,4
+Australia,Headphones,1415.65,6,8493.9,Charles Harris,10/18/2024,43,Wire Transfer,1
+Germany,Tablet,673.19,10,6731.9,Lisa Maddox,11/30/2023,43,Paypal,4
+Uk,Smartwatch,382.28,3,1146.84,Timothy Barajas,2/12/2025,43,Paypal,3
+India,Smartwatch,169.6,3,508.8,Jason Smith,7/14/2024,43,Debit Card,2
+Japan,Camera,1466.74,1,1466.74,Suzanne Ingram,8/23/2024,43,Wire Transfer,3
+Germany,Camera,1018.1,6,6108.6,Lisa Davis,6/5/2025,43,Wire Transfer,5
+India,Tablet,1071.08,8,8568.64,Toni Foster,1/17/2024,54,Debit Card,2
+Japan,Headphones,162.88,10,1628.8,Kayla Hall,5/5/2024,69,Wire Transfer,1
+Brazil,Laptop,1226.47,2,2452.94,Tammy Thomas,7/12/2025,43,Cash,1
+Canada,Smartphone,1346.52,10,13465.2,Matthew Jones,6/1/2025,43,Credit Card,2
+Uk,Smartwatch,405.74,6,2434.44,Christopher Russell,2/7/2024,27,Debit Card,3
+Germany,Laptop,658.74,8,5269.92,Amy Quinn,8/24/2023,43,Paypal,2
+China,Laptop,273.16,5,1365.8,Nathan Ellis,5/24/2025,44,Cash,2
+Germany,Laptop,811.28,7,5678.96,Chris Jensen,3/4/2025,62,Paypal,4
+India,Tablet,925.86,5,4629.3,Mary Fox,6/20/2025,30,Paypal,5
+Uk,Headphones,672.27,10,6722.7,Joseph Barker,1/5/2024,43,Paypal,2
+Germany,Laptop,1203.97,3,3611.91,Mitchell Gould,8/22/2024,43,Cash,2
+Germany,Laptop,221.78,6,1330.68,Marissa Johnson,6/24/2024,43,Credit Card,2
+Australia,Smartwatch,1122.02,5,5610.1,David James,6/5/2025,44,Debit Card,1
+Usa,Tablet,889.12,6,5334.72,April Leon,12/14/2023,43,Credit Card,4
+Canada,Smartphone,1533.1,7,10731.7,Lori Odom,2/8/2025,25,Cash,2
+India,Smartwatch,445.79,3,1337.37,Peggy Robinson,10/1/2023,65,Credit Card,1
+Japan,Laptop,528.79,2,1057.58,Nicole Bradley,1/7/2024,43,Paypal,5
+Brazil,Headphones,1546.8,8,12374.4,Paul Richards,12/14/2024,51,Cash,5
+Germany,Smartphone,1134.23,7,7939.61,Kevin Doyle,3/28/2024,43,Debit Card,3
+France,Camera,53.02,10,530.2,Gregory Johnson,8/21/2024,40,Paypal,4
+Uk,Headphones,57.49,5,287.45,Jennifer Molina,4/7/2024,63,Credit Card,2
+Japan,Headphones,903.13,6,5418.78,Amanda Morales,1/8/2025,59,Debit Card,5
+France,Tablet,1901.92,8,15215.36,Charles Wilcox,12/22/2023,43,Cash,2
+China,Smartphone,171.84,5,859.2,Leslie Mcmahon,9/27/2024,43,Debit Card,5
+Uk,Laptop,349.46,5,1747.3,Alexander Reyes,11/18/2023,66,Paypal,3
+Japan,Laptop,223.47,8,1787.76,Molly Schaefer,2/5/2025,35,Debit Card,2
+Uk,Laptop,824.84,7,5773.88,Patricia Hill,12/24/2023,47,Paypal,1
+Australia,Headphones,1032.15,1,1032.15,Patrick Rose,7/28/2024,46,Wire Transfer,2
+India,Tablet,1807.95,6,10847.7,Jason Frank,5/25/2024,49,Debit Card,2
+Germany,Smartwatch,681.23,2,1362.46,Stacey Brown,2/20/2025,63,Credit Card,2
+India,Headphones,805.97,6,4835.82,Katie Cruz,5/20/2024,57,Paypal,3
+Australia,Smartwatch,644.9,7,4514.3,Sean Kane,5/12/2025,43,Wire Transfer,2
+Australia,Tablet,1397.59,4,5590.36,Derrick Rodriguez,3/2/2025,34,Paypal,1
+Australia,Smartphone,888.25,9,7994.25,Sean Gray,7/2/2025,43,Debit Card,2
+China,Tablet,1899.52,1,1899.52,Kayla Hernandez,3/6/2024,43,Credit Card,2
+India,Camera,1115.78,2,2231.56,David Harris,11/30/2023,46,Debit Card,2
+Germany,Smartwatch,1249.41,7,8745.87,Tara Mora,2/13/2024,44,Debit Card,2
+Japan,Camera,1231.68,4,4926.72,Mark Lloyd,9/10/2023,43,Cash,4
+Usa,Tablet,1923.81,10,19238.1,Tony Holloway,3/28/2025,26,Wire Transfer,4
+Japan,Smartphone,1042.82,10,10428.2,Ronald Bell,9/20/2024,58,Wire Transfer,2
+Uk,Headphones,579.36,8,4634.88,Kevin Lloyd,12/18/2024,50,Debit Card,5
+Brazil,Camera,50.41,8,403.28,Andrew Martin,1/25/2025,35,Cash,1
+Uk,Camera,1362.5,9,12262.5,Anthony Campbell,8/17/2023,43,Paypal,2
+Canada,Tablet,827.73,1,827.73,Michelle Scott,12/13/2024,18,Wire Transfer,2
+Canada,Tablet,1454.23,6,8725.38,Jamie Lyons,12/24/2023,68,Paypal,2
+Germany,Smartphone,1625.04,7,11375.28,Austin Flores,7/12/2024,49,Credit Card,2
+Usa,Camera,346.34,2,692.68,Kristi Copeland,1/23/2024,43,Credit Card,5
+Japan,Laptop,1880.28,9,16922.52,Alejandro Williams,8/15/2023,43,Cash,4
+Australia,Tablet,1142.48,3,3427.44,Shannon Reynolds,9/2/2023,43,Paypal,1
+Usa,Smartwatch,1794.3,4,7177.2,Ryan Chan,10/28/2023,63,Credit Card,3
+China,Headphones,1340.95,7,9386.65,Cheryl Pierce,11/24/2023,43,Wire Transfer,1
+Uk,Camera,1949.81,7,13648.67,Shannon Thomas,10/25/2023,43,Cash,4
+India,Tablet,144.2,9,1297.8,Reginald Roberts,3/11/2024,69,Debit Card,5
+Uk,Smartphone,1030.16,3,3090.48,Kimberly Pierce,3/27/2024,43,Debit Card,5
+Canada,Headphones,472.81,9,4255.29,Mrs. Brooke Fisher,6/1/2024,23,Paypal,4
+Usa,Camera,1216.07,1,1216.07,Michael Robles,1/31/2024,66,Wire Transfer,2
+France,Tablet,1096.17,6,6577.02,John Smith,10/11/2024,43,Cash,1
+Japan,Smartphone,841.96,1,841.96,Vicki Anderson,4/5/2024,57,Cash,2
+Uk,Smartphone,1064.84,3,3194.52,Charles Woods,7/9/2025,23,Paypal,2
+China,Smartwatch,624.7,5,3123.5,Steven Le,7/17/2024,59,Wire Transfer,4
+India,Headphones,211.02,10,2110.2,Brian Arias,9/16/2024,66,Credit Card,4
+Germany,Tablet,1049.8,7,7348.6,David Harris,12/27/2024,43,Paypal,2
+Usa,Tablet,63.99,1,63.99,Amy Mcneil,1/2/2025,39,Cash,5
+Usa,Camera,998.9,1,998.9,Stephanie Richards,1/15/2025,47,Debit Card,2
+Japan,Smartphone,795.89,3,2387.67,Samuel Russell,2/14/2025,38,Wire Transfer,5
+India,Camera,1928.08,10,19280.8,April Sanchez,5/19/2024,43,Cash,5
+Australia,Laptop,1130.72,9,10176.48,Nathan Benitez,7/29/2025,69,Wire Transfer,4
+Uk,Camera,1452.15,7,10165.05,John Cunningham,1/26/2024,43,Credit Card,5
+Australia,Smartphone,1444.66,6,8667.96,Timothy Jones,12/9/2024,43,Paypal,3
+Usa,Smartphone,742.87,1,742.87,Paige Chandler,10/23/2024,59,Paypal,2
+Brazil,Smartwatch,1697.39,3,5092.17,Justin Boone,6/16/2025,43,Wire Transfer,5
+France,Tablet,606.02,1,606.02,Cynthia Butler,7/16/2025,43,Credit Card,3
+Uk,Tablet,121.16,7,848.12,David Howard,11/24/2024,43,Paypal,2
+Brazil,Camera,383,5,1915,Barbara Nichols,3/15/2024,54,Debit Card,3
+Usa,Laptop,1418,8,11344,Jennifer Rodriguez,7/21/2024,32,Cash,4
+Canada,Camera,564.09,5,2820.45,Jessica Burton,8/24/2023,43,Debit Card,2
+Uk,Camera,600.49,1,600.49,Jennifer Wilson,1/27/2025,43,Paypal,4
+Uk,Camera,883.32,8,7066.56,Bruce Cox,6/3/2024,43,Wire Transfer,2
+France,Smartphone,424.87,5,2124.35,Robert Levine,9/29/2023,33,Paypal,1
+China,Laptop,946.02,3,2838.06,Karen Wright,8/25/2023,49,Debit Card,2
+Germany,Smartphone,651.75,2,1303.5,Steven Wallace,7/13/2025,20,Cash,4
+Japan,Tablet,568.48,2,1136.96,Karen Howe,9/18/2023,43,Credit Card,3
+Canada,Smartwatch,1493.16,9,13438.44,Olivia Johnson,6/22/2025,49,Credit Card,2
+Canada,Smartwatch,1824.16,7,12769.12,Melissa Hansen,12/26/2024,43,Paypal,2
+Usa,Tablet,1985.06,3,5955.18,Lisa Burgess,7/24/2025,43,Credit Card,2
+China,Camera,1002.36,2,2004.72,Spencer Bean,8/13/2024,64,Debit Card,1
+Canada,Headphones,733.83,9,6604.47,Richard Smith,3/10/2025,43,Cash,2
+Germany,Laptop,1290.11,7,9030.77,Timothy Brown,6/6/2025,53,Wire Transfer,2
+Japan,Headphones,322.67,6,1936.02,Justin Leon,11/12/2024,70,Wire Transfer,2
+China,Laptop,692.19,5,3460.95,Timothy Mccoy,10/16/2024,43,Paypal,5
+Uk,Smartphone,1657.67,10,16576.7,Latoya Richards,4/5/2024,26,Credit Card,4
+Usa,Camera,1980.58,8,15844.64,Andrew Stephenson,9/21/2024,43,Debit Card,2
+France,Camera,489.53,3,1468.59,Christopher Roach,4/8/2025,43,Paypal,1
+Canada,Laptop,1543.59,2,3087.18,Monique Carlson,3/24/2024,43,Wire Transfer,4
+Brazil,Camera,533.13,5,2665.65,Jared Hunt,5/28/2024,43,Cash,1
+France,Camera,1176.8,10,11768,Gary Roth,2/3/2024,21,Debit Card,2
+Germany,Smartwatch,621.86,8,4974.88,Mark Lane,9/12/2023,28,Paypal,5
+Usa,Headphones,1973.52,3,5920.56,Nancy Mueller,11/11/2023,43,Debit Card,1
+Germany,Tablet,1026.54,2,2053.08,Taylor Sanders,11/8/2024,43,Cash,2
+Uk,Smartphone,336.61,8,2692.88,Andrew Huffman,5/10/2025,58,Credit Card,4
+India,Camera,961.59,10,9615.9,Marc Hicks,12/3/2023,24,Credit Card,1
+Japan,Laptop,1350.44,9,12153.96,Thomas Young,2/21/2024,43,Credit Card,1
+Japan,Smartphone,286.44,5,1432.2,Lauren Hudson,7/28/2025,43,Debit Card,4
+Canada,Smartwatch,1624.87,10,16248.7,Garrett Washington,7/10/2024,27,Debit Card,1
+Australia,Smartphone,311.04,2,622.08,Tracy Jenkins,1/21/2025,56,Debit Card,5
+Usa,Tablet,1625.04,3,4875.12,Ryan Harris,4/6/2025,43,Wire Transfer,1
+Germany,Laptop,830.61,8,6644.88,Theresa Weiss,10/17/2024,27,Cash,5
+Japan,Laptop,1394.07,6,8364.42,Julie Gutierrez,9/5/2023,65,Credit Card,4
+India,Headphones,1995.96,9,17963.64,Christina Campbell,4/18/2025,43,Wire Transfer,3
+Canada,Smartwatch,1964.15,1,1964.15,Justin Barnes,7/29/2024,43,Paypal,4
+Brazil,Smartphone,549.37,6,3296.22,Lori Martinez,8/31/2024,47,Debit Card,4
+India,Camera,721.9,3,2165.7,Theresa Cole,3/22/2024,70,Cash,4
+India,Headphones,1525.81,2,3051.62,Andre Jones,6/8/2025,43,Paypal,4
+China,Smartwatch,529.11,9,4761.99,Charles Thompson,6/13/2025,35,Credit Card,2
+Germany,Laptop,1667.37,4,6669.48,Natasha Baker,2/1/2025,43,Cash,2
+France,Camera,1564.58,8,12516.64,Lori Solomon,9/2/2023,37,Cash,5
+Brazil,Headphones,1148.7,8,9189.6,Sharon Mckee,7/31/2024,20,Paypal,2
+Uk,Headphones,407.91,4,1631.64,Derek Meadows,3/10/2025,49,Paypal,5
+Australia,Camera,1382.56,3,4147.68,Dale Craig Dds,5/31/2025,62,Debit Card,5
+Canada,Smartwatch,1405.81,5,7029.05,Carlos Duran,3/16/2024,67,Credit Card,5
+India,Tablet,1733.24,9,15599.16,Paul Francis,6/19/2025,43,Cash,1
+Brazil,Laptop,471.75,10,4717.5,Benjamin Johnson,11/8/2023,38,Credit Card,4
+China,Smartwatch,678.31,10,6783.1,Logan Kelly,1/17/2025,43,Credit Card,5
+Usa,Smartphone,1081.71,3,3245.13,Darius Mays,10/24/2024,43,Debit Card,4
+Usa,Headphones,1478.84,7,10351.88,Eric Long,9/26/2023,31,Paypal,2
+India,Laptop,1182.94,5,5914.7,Joseph Phillips,3/1/2025,27,Paypal,2
+Brazil,Tablet,138.7,8,1109.6,Victor Bailey,9/11/2023,51,Paypal,2
+France,Laptop,1798.22,2,3596.44,Heather Castillo,2/6/2024,43,Credit Card,2
+Germany,Camera,624.62,9,5621.58,William Alexander,2/17/2024,67,Credit Card,2
+Uk,Camera,1177.18,7,8240.26,Robert Lewis,1/20/2024,64,Cash,4
+Uk,Tablet,1454.74,10,14547.4,David Gallegos,2/3/2024,18,Credit Card,2
+France,Camera,635.32,1,635.32,Kayla Taylor,12/4/2023,43,Credit Card,5
+Germany,Camera,1620.4,5,8102,Joseph Lee,8/4/2023,43,Wire Transfer,2
+Germany,Headphones,1583.52,6,9501.12,David Johnston,10/8/2023,65,Paypal,3
+Germany,Camera,662.82,5,3314.1,Angela Hutchinson,3/2/2025,27,Debit Card,3
+Germany,Laptop,1517.57,3,4552.71,Rebecca Wallace,7/10/2024,43,Credit Card,3
+China,Tablet,185.81,2,371.62,Tammy Harmon,6/22/2025,43,Cash,2
+France,Laptop,1722.65,7,12058.55,Clayton Morton,2/4/2024,22,Credit Card,2
+France,Laptop,1954.35,2,3908.7,Nicholas Sparks,9/18/2023,43,Wire Transfer,2
+Japan,Smartphone,1843.48,1,1843.48,Dr. Robert Bryant,1/15/2024,37,Wire Transfer,1
+Canada,Tablet,980.95,5,4904.75,Donna Gibson,4/20/2025,58,Credit Card,4
+Australia,Camera,1918.23,8,15345.84,Jamie Pena,12/3/2024,43,Cash,1
+India,Tablet,1128.52,8,9028.16,Evelyn Carlson,9/7/2023,19,Wire Transfer,1
+India,Smartwatch,1122.41,4,4489.64,Alicia Flores,3/11/2024,26,Cash,2
+China,Smartwatch,1157.41,9,10416.69,Randall Robertson,1/1/2024,43,Paypal,1
+Brazil,Smartphone,552.84,10,5528.4,Cynthia Atkinson,1/24/2025,18,Cash,1
+China,Headphones,1194.45,5,5972.25,Douglas Patel,1/5/2024,43,Wire Transfer,2
+Brazil,Laptop,697.98,8,5583.84,Chelsea Skinner,10/22/2024,43,Wire Transfer,3
+Uk,Camera,983.09,7,6881.63,Melanie Miller,1/27/2024,43,Credit Card,5
+Japan,Tablet,92.73,7,649.11,John Tate,2/26/2025,43,Paypal,2
+France,Smartphone,1286.47,7,9005.29,Melanie Wiley,3/28/2025,46,Paypal,4
+China,Smartphone,474.82,3,1424.46,Alec Doyle,8/2/2024,43,Debit Card,2
+Japan,Smartwatch,1565.05,1,1565.05,Jared Higgins,9/10/2024,43,Debit Card,1
+Brazil,Headphones,102.19,1,102.19,Brooke Singh,10/11/2024,70,Credit Card,5
+Brazil,Smartwatch,94.64,4,378.56,Steven Osborn,7/26/2024,43,Wire Transfer,5
+Uk,Camera,648.18,9,5833.62,Mark Davis,12/19/2023,25,Wire Transfer,2
+Usa,Headphones,627.88,8,5023.04,Steven Walsh,1/17/2025,35,Wire Transfer,2
+Brazil,Smartphone,1222.85,1,1222.85,William Hill,12/2/2023,29,Cash,2
+Canada,Headphones,955.61,4,3822.44,Michael Sanchez,11/20/2023,43,Credit Card,4
+Brazil,Camera,676.93,3,2030.79,Judy Mcpherson,8/6/2024,43,Wire Transfer,3
+Canada,Camera,1786.32,4,7145.28,Eric Padilla,3/27/2024,46,Wire Transfer,2
+Uk,Headphones,509.35,6,3056.1,Sharon Jackson,2/26/2025,66,Paypal,4
+China,Smartwatch,1983.25,7,13882.75,Scott Romero,7/22/2024,18,Cash,1
+Germany,Headphones,1341.44,1,1341.44,Mark Davis,12/2/2024,43,Debit Card,1
+Usa,Laptop,374.55,7,2621.85,Dr. Rachel Rivas,1/31/2025,60,Cash,2
+Brazil,Smartwatch,943.19,6,5659.14,Stacey Ellis,5/27/2025,43,Paypal,2
+France,Headphones,161.21,8,1289.68,Kelly Barr,11/3/2023,43,Paypal,2
+India,Tablet,777.31,1,777.31,Lauren Miller,9/30/2024,20,Debit Card,1
+Canada,Smartphone,58.42,8,467.36,Patrick Rice,6/10/2025,21,Credit Card,5
+Brazil,Camera,410.54,4,1642.16,Daniel Wise,9/4/2024,43,Debit Card,3
+Australia,Smartphone,112.53,3,337.59,Kayla Robles,10/3/2023,57,Credit Card,4
+Uk,Headphones,824.84,10,8248.4,Marcia Orr,6/12/2024,43,Debit Card,4
+Usa,Headphones,1101.89,10,11018.9,Rachel Hood,1/8/2024,43,Wire Transfer,5
+Usa,Smartphone,1816.41,6,10898.46,Chris Harrison,1/27/2024,63,Wire Transfer,5
+India,Headphones,1329.49,1,1329.49,John Carpenter,5/5/2024,33,Cash,5
+India,Headphones,1472.55,4,5890.2,Mr. Nicholas Taylor,7/23/2024,43,Wire Transfer,3
+Australia,Smartwatch,1098.41,7,7688.87,Jorge Blair,11/10/2023,70,Credit Card,1
+Usa,Headphones,1995.83,3,5987.49,Nicholas Davis,4/29/2025,43,Credit Card,2
+China,Headphones,1672.72,9,15054.48,Jason Brady,2/15/2024,62,Paypal,2
+Brazil,Smartphone,1062.95,7,7440.65,Jessica Logan,4/17/2024,24,Credit Card,5
+India,Tablet,1111.69,6,6670.14,Brendan Moore,5/9/2024,56,Debit Card,2
+Japan,Laptop,1746.35,8,13970.8,Jane Good,6/16/2025,43,Credit Card,1
+Japan,Smartwatch,1687.32,3,5061.96,Mr. Stephen Hernandez,1/25/2024,43,Wire Transfer,2
+France,Smartphone,1904.73,9,17142.57,David Henry,7/23/2024,43,Paypal,2
+Canada,Smartphone,1447.72,8,11581.76,Angela Ramirez,2/11/2024,43,Wire Transfer,2
+Germany,Headphones,1393.29,4,5573.16,Michael Deleon Jr.,8/5/2023,28,Paypal,4
+Uk,Smartwatch,804.12,7,5628.84,Kathy Hall,3/12/2024,43,Wire Transfer,5
+Australia,Smartwatch,1511.98,9,13607.82,George Taylor,9/22/2024,43,Paypal,2
+India,Laptop,1537.74,6,9226.44,Christina Davis,5/11/2024,47,Wire Transfer,2
+Usa,Camera,137.14,2,274.28,Nicholas Richard,1/26/2025,54,Credit Card,4
+Japan,Smartwatch,980.15,8,7841.2,Teresa Parsons,12/15/2024,43,Paypal,3
+Germany,Smartphone,1521.81,5,7609.05,Hunter Peterson,11/12/2023,31,Wire Transfer,2
+India,Tablet,1985.7,8,15885.6,Andrew Riley,2/13/2025,33,Credit Card,1
+France,Laptop,916.8,1,916.8,John Stein,5/9/2025,43,Wire Transfer,1
+Australia,Smartphone,1964.76,6,11788.56,Michael Clark,7/2/2024,35,Paypal,1
+Japan,Laptop,1597.93,8,12783.44,Dr. Samantha Caldwell,6/13/2024,43,Paypal,4
+Uk,Smartphone,1761.49,8,14091.92,Elizabeth Gross,12/16/2024,43,Paypal,3
+Uk,Tablet,391.48,5,1957.4,Mrs. Jacqueline Guerra,2/1/2025,43,Cash,2
+Canada,Laptop,563.58,10,5635.8,Nichole Mitchell,8/13/2023,31,Wire Transfer,5
+India,Smartphone,1102.87,6,6617.22,Glen Conner,11/23/2023,43,Cash,3
+Brazil,Camera,1122.47,9,10102.23,Melissa Holmes,8/16/2023,43,Cash,3
+Brazil,Tablet,1888.67,4,7554.68,Wendy Bennett,1/21/2025,20,Cash,2
+Brazil,Headphones,1879.22,2,3758.44,Timothy Macias,4/11/2024,43,Debit Card,4
+Uk,Smartwatch,55.95,9,503.55,Jordan Collins,9/4/2024,60,Wire Transfer,2
+India,Smartwatch,816.1,2,1632.2,William Fernandez,2/4/2024,19,Cash,2
+Uk,Camera,647.68,6,3886.08,Dana Gomez,1/15/2025,43,Paypal,1
+Uk,Smartwatch,349.23,9,3143.07,Ronald Mayer,4/12/2025,66,Credit Card,2
+France,Tablet,1771.54,2,3543.08,Emily Martinez,9/2/2023,43,Wire Transfer,2
+Brazil,Headphones,342.43,6,2054.58,Michelle Jones,3/17/2025,55,Credit Card,2
+Uk,Headphones,893.14,5,4465.7,Brent Taylor,10/27/2024,65,Wire Transfer,5
+Uk,Smartphone,1836.42,3,5509.26,Vincent Green,9/17/2024,20,Paypal,4
+Uk,Headphones,1506.96,1,1506.96,Max Hughes,12/19/2024,65,Paypal,2
+Japan,Headphones,1613.15,8,12905.2,Kari Delacruz,6/22/2024,43,Cash,2
+Brazil,Smartphone,185.14,3,555.42,Jerry Taylor,5/3/2025,43,Debit Card,2
+Uk,Smartwatch,59.02,7,413.14,Mason Fitzpatrick,8/21/2023,47,Credit Card,2
+Canada,Smartphone,497.87,4,1991.48,Joshua Hunter,2/24/2025,43,Wire Transfer,4
+Uk,Camera,1997.98,1,1997.98,Caleb Conner,6/3/2025,49,Cash,3
+Canada,Camera,969.77,9,8727.93,Zachary Young,12/8/2023,43,Debit Card,2
+Brazil,Camera,1848.14,1,1848.14,Bryan Orozco,3/29/2024,43,Paypal,3
+Japan,Headphones,76.2,5,381,David Flores,2/22/2025,38,Cash,5
+China,Smartwatch,1372.48,1,1372.48,Nicholas Mendoza,1/4/2024,43,Credit Card,2
+Australia,Tablet,839.18,7,5874.26,Deborah Brown,11/26/2023,39,Credit Card,3
+China,Tablet,519.6,4,2078.4,Kathleen Turner,10/2/2023,43,Cash,5
+Brazil,Tablet,1197.84,1,1197.84,Mary Hardin,10/1/2024,23,Credit Card,2
+Germany,Tablet,599.34,3,1798.02,Jeremy Vazquez,7/27/2024,36,Paypal,2
+Brazil,Laptop,445.61,7,3119.27,Jennifer Bryant,12/13/2024,56,Credit Card,3
+Usa,Smartphone,1219.53,9,10975.77,Brenda Silva,2/28/2025,43,Cash,3
+Germany,Smartwatch,353.66,1,353.66,Elizabeth Hunt,9/2/2024,64,Wire Transfer,2
+Usa,Headphones,1339.2,6,8035.2,Hannah Summers,3/28/2024,27,Debit Card,3
+Australia,Headphones,1540.07,1,1540.07,Danielle Schultz,8/21/2023,43,Debit Card,1
+India,Smartwatch,210.69,4,842.76,Mary Farmer,7/24/2024,43,Wire Transfer,3
+Usa,Smartphone,954.17,6,5725.02,Gary Steele,11/4/2024,43,Wire Transfer,2
+China,Smartwatch,593.31,10,5933.1,Stephen Romero,3/11/2024,42,Wire Transfer,4
+Australia,Headphones,1199.85,8,9598.8,Becky Martin,5/6/2025,43,Paypal,5
+Usa,Tablet,1977.83,5,9889.15,Justin Hill,1/22/2024,25,Paypal,2
+Japan,Laptop,1460.44,1,1460.44,Nathan Wright,2/15/2024,28,Wire Transfer,2
+Brazil,Headphones,264.65,9,2381.85,Miss Elizabeth Khan,3/31/2024,18,Debit Card,5
+India,Headphones,352.5,1,352.5,Christopher Haynes,12/2/2024,68,Cash,1
+Japan,Smartwatch,1967.1,7,13769.7,Adam Barnes,5/9/2024,43,Wire Transfer,4
+Japan,Tablet,206.68,5,1033.4,Justin Clayton,1/8/2025,39,Debit Card,5
+Uk,Headphones,1378.02,8,11024.16,Randy Richards,5/20/2025,59,Credit Card,3
+Canada,Camera,1067.22,2,2134.44,Marvin Lee,4/1/2025,58,Credit Card,2
+Japan,Headphones,1212.33,9,10910.97,Steven Franco,4/7/2025,41,Credit Card,4
+Usa,Laptop,1456.86,4,5827.44,Danielle Matthews,6/8/2025,43,Credit Card,2
+Canada,Tablet,1565.17,9,14086.53,Stephanie Stephenson,2/13/2025,26,Paypal,4
+Germany,Smartwatch,1739.07,1,1739.07,Ryan Jenkins Md,10/15/2023,38,Credit Card,3
+Germany,Tablet,1947.63,2,3895.26,Taylor Mahoney,2/11/2025,25,Cash,1
+Japan,Headphones,553.68,10,5536.8,Sean Smith,7/29/2024,43,Cash,1
+India,Tablet,1069.72,3,3209.16,Wyatt Campbell,5/23/2024,43,Wire Transfer,5
+Canada,Smartphone,416.23,1,416.23,Edward Phillips,12/2/2023,43,Cash,2
+Australia,Camera,568.08,4,2272.32,Crystal Mueller,4/6/2025,26,Debit Card,2
+India,Smartphone,1218.73,3,3656.19,Heather Hoffman,1/5/2025,43,Wire Transfer,3
+China,Smartphone,1005.42,1,1005.42,Casey Stevenson,12/27/2024,43,Debit Card,4
+India,Smartwatch,1787.39,9,16086.51,Jeffery Hall,5/12/2024,43,Wire Transfer,1
+China,Laptop,1425.03,8,11400.24,Robert Salazar,9/17/2024,35,Debit Card,1
+France,Tablet,1759.26,4,7037.04,David White,4/25/2025,43,Debit Card,4
+Brazil,Camera,334.15,8,2673.2,Kenneth Moore,1/9/2024,43,Paypal,5
+Uk,Smartwatch,622.91,5,3114.55,Maria Lowe,2/19/2025,43,Credit Card,1
+India,Smartphone,1794.53,6,10767.18,Todd Harmon,11/3/2023,43,Debit Card,2
+France,Smartphone,866.52,7,6065.64,Mark Martinez,4/22/2025,43,Debit Card,3
+Australia,Smartwatch,1877.11,1,1877.11,Desiree Berry,7/19/2024,43,Paypal,2
+Japan,Camera,685.26,1,685.26,Jessica Barber,2/17/2025,43,Credit Card,4
+Australia,Tablet,647.01,1,647.01,Anthony Mitchell,12/6/2023,43,Debit Card,2
+France,Smartwatch,963.92,1,963.92,Bryan Hartman,9/30/2024,43,Paypal,1
+Australia,Smartphone,1033.67,8,8269.36,Bill Campbell,9/11/2023,43,Debit Card,4
+India,Laptop,1029.78,2,2059.56,Stephen Harrison,2/20/2025,63,Debit Card,2
+India,Laptop,1211,10,12110,John Lyons,5/16/2024,29,Debit Card,2
+France,Laptop,100.01,10,1000.1,Linda Vasquez,5/17/2025,69,Credit Card,1
+Uk,Tablet,1740.88,4,6963.52,Nicole Brooks,5/8/2025,43,Paypal,5
+Australia,Camera,1786.53,7,12505.71,Samuel Anderson,10/24/2023,43,Paypal,4
+India,Laptop,470.64,4,1882.56,Julia Yoder,2/10/2025,43,Cash,4
+India,Headphones,954.19,10,9541.9,Courtney Williams,10/23/2023,43,Wire Transfer,1
+India,Camera,88.03,6,528.18,Terri Fisher,9/23/2023,49,Paypal,2
+France,Camera,1873.35,1,1873.35,Sarah Brooks,7/31/2024,43,Credit Card,3
+Japan,Camera,139.77,2,279.54,Charles Kirby,7/2/2025,32,Wire Transfer,4
+Brazil,Smartwatch,1836.15,7,12853.05,Richard Carlson,1/11/2024,70,Wire Transfer,1
+France,Smartwatch,1063.56,10,10635.6,Anne Ochoa,2/17/2025,69,Wire Transfer,2
+Usa,Headphones,1211.34,7,8479.38,Shannon Savage,5/6/2025,43,Cash,3
+India,Tablet,1293.98,5,6469.9,Rachel Lopez,9/4/2023,43,Cash,4
+China,Smartphone,131.36,8,1050.88,John Thompson,1/29/2025,50,Credit Card,1
+Brazil,Tablet,983.42,10,9834.2,Curtis Chapman,3/23/2025,33,Wire Transfer,1
+Usa,Headphones,149.51,3,448.53,Andrea Collins,12/25/2023,43,Credit Card,5
+Uk,Smartphone,873.1,8,6984.8,Kimberly Mejia,1/23/2024,18,Debit Card,1
+India,Smartwatch,818.65,4,3274.6,Bradley Rodriguez,5/30/2025,43,Wire Transfer,4
+China,Smartwatch,56.37,4,225.48,Margaret Farmer,12/29/2023,52,Cash,5
+India,Smartwatch,230.11,10,2301.1,Kevin Johnson,5/4/2024,43,Debit Card,2
+France,Smartphone,1968.69,7,13780.83,Grant Ross,12/6/2023,51,Debit Card,1
+Australia,Tablet,945.28,4,3781.12,Charles Lambert,7/30/2024,22,Credit Card,2
+Australia,Headphones,1564.89,4,6259.56,James Peterson,2/17/2024,43,Cash,1
+France,Laptop,1135.72,2,2271.44,Rodney White,3/8/2025,30,Wire Transfer,2
+India,Smartphone,1197.06,5,5985.3,Jose Bryant,9/22/2023,43,Cash,1
+Australia,Laptop,863.31,6,5179.86,Kelly Wood,10/24/2024,43,Cash,5
+Uk,Headphones,212.91,4,851.64,Emma Haynes,4/17/2025,24,Paypal,2
+Canada,Headphones,874.27,5,4371.35,Jacob Stein,12/6/2023,43,Paypal,2
+Canada,Smartwatch,1371.29,6,8227.74,Sarah Young,6/7/2025,43,Wire Transfer,2
+Usa,Headphones,1465.03,8,11720.24,Eric Harris,4/8/2024,43,Debit Card,1
+China,Smartphone,206.8,1,206.8,Jacqueline Newman,5/4/2025,41,Debit Card,3
+Australia,Smartphone,1691.2,8,13529.6,Ricky Mora,1/11/2024,43,Paypal,4
+Uk,Tablet,692.92,6,4157.52,Mark Bean,12/3/2024,21,Cash,4
+Canada,Smartphone,1093.53,7,7654.71,Mr. Christopher Payne,2/9/2024,32,Paypal,2
+Japan,Laptop,940.78,4,3763.12,Matthew Gomez,9/30/2024,52,Debit Card,5
+Brazil,Laptop,1897.36,2,3794.72,Kevin Mitchell,1/10/2025,33,Debit Card,3
+Usa,Tablet,431.62,2,863.24,Daniel Martin,12/26/2023,43,Credit Card,4
+Japan,Tablet,1912.7,7,13388.9,Anthony Moore,9/29/2023,52,Cash,5
+India,Tablet,62.03,1,62.03,Donald Hughes,2/27/2025,50,Debit Card,3
+India,Smartphone,376.98,8,3015.84,Alexandra Archer,12/23/2023,43,Wire Transfer,1
+Germany,Smartwatch,827.47,1,827.47,Rodney Anthony,10/17/2023,31,Paypal,2
+Uk,Headphones,1215.95,10,12159.5,Margaret Park,4/23/2025,65,Debit Card,2
+Uk,Smartphone,994.13,2,1988.26,Taylor Davis,5/10/2025,37,Credit Card,2
+India,Headphones,799.79,2,1599.58,Michelle Hernandez,3/8/2024,43,Cash,3
+France,Tablet,607.51,7,4252.57,Jonathan Bell,2/21/2025,43,Cash,2
+Canada,Tablet,1348.6,1,1348.6,Meghan Weber,6/22/2025,43,Debit Card,4
+Usa,Headphones,307.94,5,1539.7,John Caldwell,4/12/2024,43,Cash,5
+Germany,Laptop,83.45,2,166.9,Kenneth Simmons,11/14/2024,35,Wire Transfer,2
+Canada,Tablet,387.1,1,387.1,Barbara Christensen,10/19/2023,43,Credit Card,2
+Usa,Headphones,974.57,1,974.57,Shawn Miller,11/18/2024,43,Wire Transfer,3
+France,Camera,505.06,1,505.06,Jeffrey Davis,5/16/2025,23,Credit Card,5
+Japan,Laptop,730.74,9,6576.66,Wesley Robinson,7/20/2025,43,Wire Transfer,1
+Brazil,Smartphone,101.93,2,203.86,Stefanie Phillips,6/26/2024,43,Debit Card,2
+China,Smartwatch,841.24,10,8412.4,Alfred Ford,8/17/2023,68,Wire Transfer,1
+Australia,Smartphone,1131.34,7,7919.38,Sandra Wood,7/29/2025,44,Debit Card,1
+Usa,Tablet,1445.53,9,13009.77,Eduardo Miles,2/2/2024,44,Paypal,2
+France,Laptop,1718.12,10,17181.2,Latoya Ortega,3/31/2025,43,Debit Card,5
+China,Smartwatch,1077.46,5,5387.3,Andrew Morton,2/3/2025,47,Cash,3
+Australia,Camera,1414.88,10,14148.8,Ashley Holmes,10/6/2023,23,Cash,1
+Usa,Tablet,392.63,7,2748.41,Virginia Hamilton,12/23/2023,18,Wire Transfer,2
+Japan,Headphones,442.79,4,1771.16,Russell Chen,7/31/2024,43,Paypal,3
+Australia,Laptop,218.06,5,1090.3,Darlene Robinson,5/23/2024,29,Wire Transfer,4
+India,Headphones,827.74,6,4966.44,Christina Allison,10/17/2024,43,Paypal,1
+Usa,Laptop,1171.83,7,8202.81,Jennifer Hubbard,9/28/2023,43,Credit Card,4
+China,Tablet,1264.17,5,6320.85,Samantha Lindsey,5/30/2024,43,Wire Transfer,4
+China,Camera,1164.37,1,1164.37,Sandra Moore,10/13/2024,43,Credit Card,3
+Brazil,Headphones,1671.69,9,15045.21,Dr. Jessica Smith,12/15/2023,43,Paypal,1
+Usa,Tablet,753.94,3,2261.82,Matthew King,6/18/2024,43,Cash,3
+Usa,Smartwatch,1826.22,2,3652.44,Mrs. Jessica Holland,8/6/2024,43,Credit Card,3
+Canada,Smartwatch,1923.76,9,17313.84,Kevin Bell,8/12/2024,35,Debit Card,3
+Germany,Tablet,1284.41,3,3853.23,Luke Chavez,4/20/2024,56,Debit Card,5
+Canada,Laptop,525.85,6,3155.1,Fernando Walker,5/19/2025,69,Paypal,1
+Japan,Tablet,132.73,10,1327.3,Patricia Hensley,3/22/2025,43,Debit Card,1
+Brazil,Smartphone,1781.63,10,17816.3,Hannah Marsh,6/17/2025,43,Paypal,2
+Usa,Smartphone,1211.39,9,10902.51,Paul Hanna,2/25/2025,36,Credit Card,3
+China,Tablet,707.05,10,7070.5,Adrienne Gibson,5/13/2025,43,Debit Card,2
+Canada,Tablet,861.38,5,4306.9,Linda Henderson,8/23/2024,43,Debit Card,2
+Japan,Smartphone,1967.85,1,1967.85,Alexandria Arellano,10/25/2024,43,Wire Transfer,3
+Canada,Tablet,1544.9,4,6179.6,Sara Miranda,1/10/2024,40,Debit Card,2
+Brazil,Smartphone,312.73,6,1876.38,Jennifer Nelson,1/27/2024,39,Cash,2
+Brazil,Smartwatch,1432.71,6,8596.26,Haley Gilbert,8/16/2024,43,Cash,5
+China,Camera,1356.16,4,5424.64,Joan Mays,9/1/2023,43,Wire Transfer,4
+Brazil,Smartphone,1116.73,7,7817.11,Michael Diaz,1/27/2025,43,Paypal,2
+Canada,Smartwatch,1632.09,7,11424.63,Jennifer Wiley,4/16/2024,43,Paypal,2
+Japan,Camera,1564.77,9,14082.93,Sarah Mercer,11/6/2023,43,Paypal,3
+Brazil,Camera,632.01,3,1896.03,Monica Franklin,1/15/2025,43,Debit Card,2
+Usa,Laptop,1130.3,2,2260.6,Wendy Mcpherson,3/9/2025,27,Debit Card,5
+Usa,Smartphone,1346.74,10,13467.4,Megan Herring,5/14/2024,68,Wire Transfer,3
+Germany,Camera,1152.06,3,3456.18,Sandra Medina,5/22/2024,60,Cash,5
+Japan,Headphones,1039.09,1,1039.09,Amber Johnson,7/25/2024,48,Paypal,5
+Germany,Headphones,891.44,2,1782.88,Thomas Anthony,4/11/2024,43,Paypal,1
+Australia,Headphones,987.88,1,987.88,Samantha Thompson,1/8/2024,43,Cash,2
+Germany,Headphones,83.67,10,836.7,Mitchell Cabrera,6/21/2024,46,Cash,3
+Australia,Camera,600.99,4,2403.96,Matthew Shelton,1/20/2024,40,Debit Card,2
+Germany,Laptop,204.3,5,1021.5,Grace Gomez,8/1/2024,43,Cash,5
+Uk,Laptop,1852.23,4,7408.92,Miss Rachel Roberts,12/15/2023,30,Cash,3
+Usa,Camera,993.95,1,993.95,Charles Martin,8/4/2023,43,Debit Card,2
+Uk,Laptop,1188.73,10,11887.3,Caitlin Ortega,11/15/2023,43,Debit Card,2
+China,Smartphone,772.37,8,6178.96,Jacqueline Rodriguez,4/3/2024,28,Paypal,4
+Brazil,Laptop,1045.02,4,4180.08,Karen Hernandez,8/18/2023,43,Cash,3
+Australia,Tablet,1089.95,10,10899.5,Dennis Mitchell,5/23/2025,28,Debit Card,3
+Brazil,Smartwatch,976.05,2,1952.1,Luis Garcia,10/27/2023,62,Paypal,2
+Germany,Headphones,853.35,2,1706.7,Megan Glenn,4/7/2025,22,Cash,2
+Germany,Smartphone,1009.18,4,4036.72,Benjamin Jordan,6/13/2025,62,Credit Card,5
+Canada,Laptop,1248.61,5,6243.05,Robert Banks,8/3/2023,43,Cash,5
+Australia,Headphones,1470.26,5,7351.3,Michael Moore,7/27/2024,26,Cash,2
+India,Smartwatch,1806.16,3,5418.48,Lindsay Norris,4/23/2024,43,Credit Card,3
+China,Tablet,1210.67,10,12106.7,Tim Anderson,10/1/2023,52,Wire Transfer,2
+Uk,Camera,813.43,9,7320.87,Rachel Espinoza,6/18/2025,43,Credit Card,4
+France,Tablet,1569.82,6,9418.92,Logan Roberts,6/10/2025,43,Credit Card,3
+Canada,Tablet,496.6,8,3972.8,Debra Allen,12/13/2024,43,Wire Transfer,1
+Usa,Smartwatch,420.42,4,1681.68,Rachel Morgan,2/28/2024,43,Cash,4
+Usa,Tablet,704.03,8,5632.24,Crystal Butler,10/7/2023,54,Credit Card,5
+Uk,Smartwatch,1930.57,5,9652.85,Nathan Jackson,4/10/2024,43,Wire Transfer,5
+China,Smartphone,383.55,4,1534.2,Alexis Lopez,2/19/2024,44,Credit Card,2
+India,Tablet,1949.21,9,17542.89,Ryan Hart,9/25/2024,43,Wire Transfer,5
+Brazil,Camera,1999.75,3,5999.25,Tamara Moore,8/11/2024,54,Debit Card,3
+Australia,Camera,472.32,10,4723.2,Thomas Burns,11/16/2024,47,Paypal,2
+Usa,Smartwatch,485.84,8,3886.72,Victor Sanders,9/16/2024,43,Debit Card,4
+Japan,Smartwatch,1486.89,5,7434.45,Jennifer Morales,7/4/2024,43,Paypal,1
+Japan,Headphones,199.68,4,798.72,Bradley Taylor,8/12/2024,43,Wire Transfer,4
+Australia,Laptop,469.21,6,2815.26,Michael Powell,6/5/2025,43,Paypal,2
+France,Headphones,1093.36,6,6560.16,Anna Taylor,4/15/2025,43,Cash,4
+India,Headphones,1084.3,9,9758.7,Mary Kennedy,12/19/2024,25,Paypal,3
+Canada,Tablet,1339.29,10,13392.9,Mary Martin Md,5/23/2025,43,Cash,4
+Brazil,Tablet,1042.94,5,5214.7,Raymond Tapia,7/18/2024,43,Debit Card,2
+China,Smartwatch,329.09,10,3290.9,Tina Kelley,10/28/2023,52,Paypal,1
+India,Tablet,425.1,1,425.1,Karen Miller,2/10/2024,43,Credit Card,2
+Brazil,Smartwatch,1165.75,2,2331.5,Lindsey Gross Md,2/7/2025,59,Credit Card,2
+Australia,Tablet,1519.15,4,6076.6,Michael Porter,5/8/2025,43,Debit Card,4
+Brazil,Smartwatch,335.46,7,2348.22,Beth Harris,8/2/2023,66,Credit Card,2
+Uk,Headphones,809.65,4,3238.6,Monica Luna,9/11/2024,41,Cash,2
+Canada,Laptop,546.81,10,5468.1,Kenneth Robinson,3/24/2025,70,Cash,5
+China,Camera,751.46,6,4508.76,Nicholas Jackson,11/28/2024,43,Wire Transfer,2
+Uk,Headphones,1761.39,10,17613.9,Victoria Mcdonald,10/14/2024,43,Debit Card,1
+France,Smartphone,537.53,9,4837.77,Tina Meyer,8/22/2024,69,Wire Transfer,2
+Brazil,Smartphone,1810.22,1,1810.22,Andrew Freeman,10/16/2024,42,Paypal,4
+China,Camera,1037.82,9,9340.38,Brittany Gordon,3/19/2025,43,Debit Card,5
+Germany,Smartphone,333.15,7,2332.05,David Ramirez,2/7/2024,70,Wire Transfer,2
+India,Laptop,308.32,5,1541.6,Micheal White,9/22/2023,43,Paypal,1
+Canada,Headphones,487.96,1,487.96,Carla Underwood,2/7/2024,43,Paypal,4
+China,Smartwatch,199.51,5,997.55,Amanda Patel,5/30/2024,23,Wire Transfer,1
+Brazil,Smartphone,1117.38,5,5586.9,Teresa Powell,10/30/2023,24,Debit Card,5
+Australia,Tablet,1478.14,2,2956.28,John Gonzales,6/3/2025,43,Wire Transfer,1
+India,Camera,993.77,5,4968.85,Katrina Barron,6/29/2024,43,Paypal,5
